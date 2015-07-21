@@ -22,3 +22,5 @@ The flower stalks can be put in a distillery to make Agave Syrup.
 For blue agave and maguey, the hearts must then be heated in a distillery, which will leave the cooked heart. If blue agave hearts are used, the fluid must then be put in a kettle, and then distilled once more to create Tequilla. If one wants to age it, one must put it in a barrel.
 
 If one uses maguey hearts, the fluid can be put into a barrel to ferment into Pulque.
+
+Pulque, as well as applying usual tipsy effects, also applies strength.
