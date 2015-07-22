@@ -6,7 +6,9 @@ This mod adds several crops, touted for their health benefits, plus a juicer, th
 
 Wheatgrass: A small variety of wheat, it has to be bred from wheat, and can only be cultivated in pots, due to its size. When it is large enough, the player can cut it back with a knife or sword, giving the player some wheatgrass stalks. Putting it in a juicer will let the player make Wheatgrass juice.
 
-Tea: A small tree grown for its leaves, it can be made into well, tea. However, tea leaves can simply be put into a juicer, and then boiled in a furnace.
+Tea: A small tree grown for its leaves, it can be made into well, tea. However, tea leaves can simply be put into a juicer, and then boiled in a furnace. Tea seeds can be obtained by trading with villagers, or by destroying grass.
+
+Acai Palm: A large palm found rarely in jungles, it is yet another fruit tree added to this mod. However, one must climb up to get the fruit. The fruit can be juiced, or eaten raw.
 
 [WIP]
 
