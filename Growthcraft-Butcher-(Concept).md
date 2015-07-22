@@ -10,4 +10,4 @@ And finally, we have the turkey. They can be bred with seeds, and are very commo
 
 (Perhaps more mobs will be added to this later, but, for now, this is good enough)
 
-It also adds a few new items. For one thing, you can create meat hooks, which can be used to hang meat. You can also create a pair of spurs, which can be equipped to any pair of boots. Shift-clicking while riding a mount will cause it to move faster with the spurs, but, it has a cooldown period.
+It also adds a few new items. For one thing, you can create meat hooks, which can be used to hang meat. You can also create a pair of spurs, which can be equipped to any pair of boots. Shift-clicking while riding a mount will cause it to move faster with the spurs, but, it has a cooldown period, and it will only go in the direction it is facing.
