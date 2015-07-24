@@ -12,6 +12,8 @@ Acai Palm: A large palm found rarely in jungles, it is yet another fruit tree ad
 
 Gac: An odd vine, it can be obtained by bashing vines for seeds. The plants have to grow up a surface, and will bear fruit that resemble red durians. It can be cooked with rice to make a dish called xôi gac.
 
+Lucuma: Also known as the eggfruit, this tree must be obtained from seeds found in jungle temples. It is very dry when eaten on its own, but, it can be put into various juices and smoothies in the juicer.
+
 [WIP]
 
 #Machines:
