@@ -6,4 +6,6 @@ Gristmill: A large mill used for grinding grains and tubers into flour.
 
 #New crops:
 
-To be worked on later.
+Corn: Also known as maize, this crop grows two blocks tall, and is used to make various food items, such as cornbread. It can be ground up into flour in the gristmill. It can be turned into moonshine in the distillery.
+
+[WIP]
