@@ -22,3 +22,5 @@ Setup for releasing by modules
 Compile growthcraft and test with forge
 
 ###Coding Standards
+
+###Release Process
