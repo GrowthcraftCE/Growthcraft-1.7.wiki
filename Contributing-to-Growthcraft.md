@@ -1,26 +1,35 @@
 
 _Welcome, eventually this document will contain all that you need to contribute to Growthcraft._
 
-###Setting up your environment
+##Setting up your environment
 
-Download Forge
+###Download Forge
 
-Setup forge
+Go to the Forge website and download Forge 1448 for contributing to Growthcraft 2.
 
-IDE
+###Setup forge
 
-Eclipse
+Extract the Forge bundle and run the following:
+```shell
+gradlew setupDecompWorkspace
+```
 
-IntelliJ
+##IDE
 
-Compile the example mod
+###Eclipse
 
-Download the Growthcraft repo
+###IntelliJ
 
-Setup for releasing by modules
+##Compile the example mod
 
-Compile growthcraft and test with forge
+## Growthcraft
 
-###Coding Standards
+###Download the Growthcraft repo
 
-###Release Process
+###Setup for releasing by modules
+
+###Compile growthcraft and test with forge
+
+##Coding Standards
+
+
