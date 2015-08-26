@@ -20,6 +20,11 @@ gradlew setupDecompWorkspace
 
 ###IntelliJ
 
+```
+gradlew setupDecompWorkspace
+gradlew ideaModule
+```
+
 ##Compile the example mod
 
 ## Growthcraft
