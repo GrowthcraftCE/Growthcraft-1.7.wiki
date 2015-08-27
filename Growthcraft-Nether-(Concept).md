@@ -2,6 +2,8 @@ The Nether, despite too hot for most plants from the overworld, is home to its o
 
 #Contents#
 
+Ectoplasm: A slimy substance shed and dropped by spiritual entities. Blazes, Ghasts, Endermen, and The Wither all drop it. It can be used as fertilizer for nether crops.
+
 Netherrash: A fungus-like organism that can infect humans, it can be afflicted upon the player by digging up the "plants" of the nether. It can be purposely cultivated by inoculating animals with it, and it provides twice the harvest from animals. Infected animals and humans, when they die, drop some of the spores. Having the spores in your inventory too long WILL infect you. A healing potion or milk can stop it. Inspiration: http://s1.zetaboards.com/Conceptual_Evolution/single/?p=1150116&t=5694942
 
 Moloch's Compass: A small, flower-like fungus that spawns randomly, it points towards the nearest source of lava, which might prove useful. It can be cultivated using ectoplasm, which is dropped from various spiritual beings (Blazes, Ghasts, Endermen)
@@ -15,3 +17,5 @@ Cinderrot: A fairly common fungus, it can grow on netherrack, and it can hang fr
 Fire lilies: These plants grow on lava. They cannot be cultivated, but, they can be used to craft a lava raft.
 
 Knifebushes: These knife-like fungi grow on netherrack, and when approach, deal large amounts of damage to the player. They spread slowly, and can be used to create makeshift daggers, in case you run out of any usable weapons.
+
+Strangleroot: A fungus that grows upside from the ceiling of the nether, it entraps flying creatures near it, including players, and slowly digests them. After digesting them, it produces a large, edible mushroom. They can be farmed, if you know what you are doing, and have a source of flying animals for it to eat. They also spread slowly.
