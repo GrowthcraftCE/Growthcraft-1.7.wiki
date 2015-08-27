@@ -21,3 +21,5 @@ Knifebushes: These knife-like fungi grow on netherrack, and when approached, dea
 Strangleroot: A fungus that grows upside from the ceiling of the nether, it entraps flying creatures near it, including players, and slowly digests them. After digesting them, it produces a large, edible mushroom. They can be farmed, if you know what you are doing, and have a source of flying animals for it to eat. They also spread slowly.
 
 Baal's Rot: A fungus that grows on soulsand, stepping on it inflicts wither, and it can be turned into wither potions. It spawns very rarely, but, spreads slowly.
+
+Muertecap: A very common fungus in the nether, it resembles cinderrot, but, can only be used in potent poison potions (Tier III and IV). If a player ingests this fungus, they will die instantly. Inspiration: https://en.wikipedia.org/wiki/Destroying_angel
