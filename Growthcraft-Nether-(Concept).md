@@ -16,6 +16,6 @@ Cinderrot: A fairly common fungus, it can grow on netherrack, and it can hang fr
 
 Fire lilies: These plants grow on lava. They cannot be cultivated, but, they can be used to craft a lava raft.
 
-Knifebushes: These knife-like fungi grow on netherrack, and when approach, deal large amounts of damage to the player. They spread slowly, and can be used to create makeshift daggers, in case you run out of any usable weapons.
+Knifebushes: These knife-like fungi grow on netherrack, and when approached, deal large amounts of damage to the player. They spread slowly, and can be used to create makeshift daggers, in case you run out of any usable weapons.
 
 Strangleroot: A fungus that grows upside from the ceiling of the nether, it entraps flying creatures near it, including players, and slowly digests them. After digesting them, it produces a large, edible mushroom. They can be farmed, if you know what you are doing, and have a source of flying animals for it to eat. They also spread slowly.
