@@ -4,6 +4,8 @@ The Nether, despite too hot for most plants from the overworld, is home to its o
 
 Ectoplasm: A slimy substance shed and dropped by spiritual entities. Blazes, Ghasts, Endermen, and The Wither all drop it. It can be used as fertilizer for nether crops. It can also be created as a byproduct by placing nether fruits into the fruit press.
 
+Lava paddy: These can be created by using a shovel on soulsand, and then filled using lava buckets, or nearby bodies of lava. Nether crops planted in these grow faster, as they receive the essential heat they need to grow.
+
 Netherrash: A fungus-like organism that can infect humans, it can be afflicted rarely upon the player by digging up the "plants" of the nether. At other times, inert spores may be harvested, which will allow for intentional infection of animals. It can be purposely cultivated by inoculating animals with it, and it provides twice the harvest from animals. Infected animals and humans, when they die, drop some of the spores. Having the spores in your inventory too long WILL infect you. A healing potion or milk can stop it. Inspiration: http://s1.zetaboards.com/Conceptual_Evolution/single/?p=1150116&t=5694942
 
 Moloch's Compass: A small, flower-like fungus that spawns randomly, it points towards the nearest source of lava, which might prove useful. It can be cultivated using ectoplasm, which is dropped from various spiritual beings (Blazes, Ghasts, Endermen)
