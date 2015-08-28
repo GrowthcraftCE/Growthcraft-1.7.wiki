@@ -10,7 +10,7 @@ Netherrash: A fungus-like organism that can infect humans, it can be afflicted r
 
 Moloch's Compass: A small, flower-like fungus that spawns randomly, it points towards the nearest source of lava, which might prove useful. It can be cultivated using ectoplasm, which is dropped from various spiritual beings (Blazes, Ghasts, Endermen)
 
-Ghost Peppers: A pepper, per se, that can be found in the chests of Nether Fortresses, and cultivated in soul sand. Its fruit can be fermented to make Narakan Wine, which gets the player horribly drunk, and provides fire resistance.
+Ghost Peppers: A pepper, per se, that can be found in the chests of Nether Fortresses, and cultivated in soul sand. Its fruit can be made into incendiary splash potions, which light the radius around the splash on fire.
 
 Soul Squash: This organism grows in a fashion similar to the pumpkins and melons of the overworld. However, they grow attached to stalks, under soulsand. They can be cultivated, to create a hanging farm of sorts. Very rarely, the stems will drop Ectoplasm, which can be used as fertilizer for all nether "plants". The fruit can be turned into potions of leaping in 1.7, and in 1.8, potions of leaping III and IV.
 
