@@ -2,13 +2,13 @@ The Nether, despite too hot for most plants from the overworld, is home to its o
 
 #Contents#
 
-Ectoplasm: A slimy substance shed and dropped by spiritual entities. Blazes, Ghasts, Endermen, and The Wither all drop it. It can be used as fertilizer for nether crops.
+Ectoplasm: A slimy substance shed and dropped by spiritual entities. Blazes, Ghasts, Endermen, and The Wither all drop it. It can be used as fertilizer for nether crops. It can also be created as a byproduct by placing nether fruits into the fruit press.
 
 Netherrash: A fungus-like organism that can infect humans, it can be afflicted rarely upon the player by digging up the "plants" of the nether. At other times, inert spores may be harvested, which will allow for intentional infection of animals. It can be purposely cultivated by inoculating animals with it, and it provides twice the harvest from animals. Infected animals and humans, when they die, drop some of the spores. Having the spores in your inventory too long WILL infect you. A healing potion or milk can stop it. Inspiration: http://s1.zetaboards.com/Conceptual_Evolution/single/?p=1150116&t=5694942
 
 Moloch's Compass: A small, flower-like fungus that spawns randomly, it points towards the nearest source of lava, which might prove useful. It can be cultivated using ectoplasm, which is dropped from various spiritual beings (Blazes, Ghasts, Endermen)
 
-Blazing Peppers: A pepper, per se, that can be found in the chests of Nether Fortresses, and cultivated in soul sand. Its fruit can be fermented to make Narakan Wine, which gets the player horribly drunk, and provides fire resistance.
+Blazing Peppers: A pepper, per se, that can be found in the chests of Nether Fortresses, and cultivated in soul sand. Its fruit can be fermented to make Narakan Wine, which gets the player horribly drunk, and provides fire resistance. The fruit can also be turned into Fire Resistance III and IV potions.
 
 Soul Squash: This organism grows in a fashion similar to the pumpkins and melons of the overworld. However, they grow attached to stalks, under soulsand. They can be cultivated, to create a hanging farm of sorts. Very rarely, the stems will drop Ectoplasm, which can be used as fertilizer for all nether "plants".
 
@@ -23,3 +23,5 @@ Strangleroot: A fungus that grows upside from the ceiling of the nether, it entr
 Baal's Rot: A fungus that grows on soulsand, stepping on it inflicts wither, and it can be turned into wither potions. It spawns very rarely, but, spreads slowly.
 
 Muertecap: A very common fungus in the nether, it resembles cinderrot, but, can only be used in potent poison potions (Tier III and IV). If a player ingests this fungus, they will die instantly. Inspiration: https://en.wikipedia.org/wiki/Destroying_angel
+
+Malice Tree: This tree's bark resembles a patchwork of eyes, and is very fire resistant. The fruit resemble eyeballs, and can be turned into Strength III and IV potions. If the fruit are eaten however, they will give the player weakness IV for 20 seconds, as well as nausea for 40 seconds. They are safe to ingest if fermented into Malice Cider.
