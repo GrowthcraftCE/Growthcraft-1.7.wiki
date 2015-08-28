@@ -15,3 +15,5 @@ Switch-Bush: A bush that may teleport randomly if the player attempts to harvest
 Endshroom: A fairly common fungus that can be used to create Resistance III and IV potions. It can also be cooked, but, eating it is ill advised, as it inflicts random effects on the player if ingested. They spread rapidly.
 
 Dragon Eyes: These spawn on the obsidian pillars that the healing crystals are situated on. The dragon cannot destroy these, and can be farmed by planting them on obsidian, endstone, or endsand. They can be used to create Regeneration III and IV potions. They resemble large, unblinking eyes, planted on stalks.
+
+Note: To create higher tier potions, you need to first create a tier II potion, and then add the ingredient that will make it more potent. Then, to extend your new tier III potion to tier IV, add glowstone dust.
