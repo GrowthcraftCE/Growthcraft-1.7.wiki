@@ -28,4 +28,8 @@ Muertecap: A very common fungus in the nether, it resembles cinderrot, but, can 
 
 Malice Tree: This tree's bark resembles a patchwork of eyes, and is very fire resistant. The fruit resemble eyeballs, and can be turned into Strength III and IV potions. If the fruit are eaten however, they will give the player weakness IV for 20 seconds, as well as nausea for 40 seconds. They are safe to ingest if fermented into Malice Cider. Malice Cider gives the player a large regeneration buff and a minor strength buff, but, also renders them heavily drunk.
 
+Mara's Lotus: This plant spawns around Nether Fortresses, and grows a flower every so often, that can be harvested and used for the creation of a lava raft, as well as being crafted into hyper-extended water-breathing potions.
+
+Lava Raft: Crafted with obsidian, lava lilies, and a mara's lotus flower, it allows one to travel across lava without being burned.
+
 Note: To create higher tier potions, you need to first create a tier II potion, and then add the ingredient that will make it more potent. Then, to extend your new tier III potion to tier IV, add glowstone dust.
