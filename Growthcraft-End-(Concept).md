@@ -16,4 +16,6 @@ Endshroom: A fairly common fungus that can be used to create Resistance III and 
 
 Dragon Eyes: These spawn on the obsidian pillars that the healing crystals are situated on. The dragon cannot destroy these, and can be farmed by planting them on obsidian, endstone, or endsand. They can be used to create Regeneration III and IV potions. They resemble large, unblinking eyes, planted on stalks.
 
+Alice's Glass: This shimmering substance is actually the mycelium of a fungus, that covers quite a bit of the end. It can be harvested, and turned into hyper-extended potions of night vision.
+
 Note: To create higher tier potions, you need to first create a tier II potion, and then add the ingredient that will make it more potent. Then, to extend your new tier III potion to tier IV, add glowstone dust.
