@@ -8,7 +8,7 @@ End Sand: This block has the physics of sand, and is created by right clicking o
 
 Magic Vines: A vine that grows off the sides of random asteroids, they can be cultivated in the overworld, and made into a solution that gives the player a bit of experience, but, also inflicts a hallucination potion effect. Inspiration: https://en.wikipedia.org/wiki/Ayahuasca
 
-Scaly Bark: A tree with a bark that resembles the scales of a lizard, it has edible fruit, but, they have a chance of inflicting nausea if eaten. They can be fermented into Ender Ale, which provides resistance and strength, but, makes you heavily drunk and nauseous. The wood of this tree is very durable compared to mundane wood, but, it is not fire resistant. Due to its strength however, it requires an axe to make anything, such as chests, or sticks, out of it.
+Scaly Bark: A tree with a bark that resembles the scales of a lizard, it has edible fruit, but, they have a chance of inflicting nausea if eaten. They can be fermented into Ender Ale, which provides resistance and strength, but, makes you heavily drunk and nauseous. The wood of this tree is very durable compared to mundane wood, but, it is not fire resistant. Due to its strength however, it requires an axe to make anything, such as chests, or sticks, out of it. The fruit can be turned into hyper-extended invisibility potions.
 
 Switch-Bush: A bush that may teleport randomly if the player attempts to harvest it, if you can get it, it has small edible berries, which can be planted to grow another switch bush. The berries can be used to create Ender Solution, as well as Ender Salad, which uses fruit from Switch Bushes, Scaly Bark trees, and the leaves of Magic Vines. The fruit can be used to create Haste potions.
 
