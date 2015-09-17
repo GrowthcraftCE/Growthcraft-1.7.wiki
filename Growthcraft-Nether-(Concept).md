@@ -32,4 +32,6 @@ Mara's Lotus: This plant spawns around Nether Fortresses, and grows a flower eve
 
 Lava Raft: Crafted with obsidian, lava lilies, and a mara's lotus flower, it allows one to travel across lava without being burned.
 
+Phantasm: A ghost, this mob spawns pretty much everywhere at night, or always in the nether and end. They drop ectoplasm.
+
 Note: To create higher tier potions, you need to first create a tier II potion, and then add the ingredient that will make it more potent. Then, to extend your new tier III potion to tier IV, add glowstone dust.
