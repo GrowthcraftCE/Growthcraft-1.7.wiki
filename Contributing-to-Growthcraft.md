@@ -34,7 +34,7 @@ gradlew ideaModule
 ###Compile growthcraft and test with forge
 
 ###Submit Your Pull Request for Review
-After you have a working copy of your feature or bugfix commit your changes and then submit a pull request from your branch to the development branch. You changes do not need to be production ready as this starts our code review process. It is recommended though that your code is near production ready as it will speed up the review process and get your changes committed sooner rather than later. If you branch will not compile, we will close out your pull request and you will need to submit another PR after you have your code compiling.
+After you have a working copy of your feature or bugfix, commit your changes and submit a pull request from your branch to the development branch. Your changes do not need to be production ready, as the pull request will start our code review process. It is recommended though that your code is near production ready as it will speed up the review process and get your changes committed sooner rather than later. If your branch will not compile, we will close out your pull request and you will need to submit another PR after you have your code compiling.
 
 ###Review Process
 Our review process requires that at least two contributors review and vet your changes. During this time the contributors will provide feedback and identify any problematic code. Expect to make changes during this process.
