@@ -31,10 +31,15 @@ gradlew ideaModule
 
 ###Download the Growthcraft repo
 
-###Setup for releasing by modules
-
 ###Compile growthcraft and test with forge
 
-##Coding Standards
+###Submit Your Pull Request for Review
+After you have a working copy of your feature or bugfix commit your changes and then submit a pull request from your branch to the development branch. You changes do not need to be production ready as this starts our code review process. It is recommended though that your code is near production ready as it will speed up the review process and get your changes committed sooner rather than later. If you branch will not compile, we will close out your pull request and you will need to submit another PR after you have your code compiling.
+
+###Review Process
+Our review process requires that at least two contributors review and vet your changes. During this time the contributors will provide feedback and identify any problematic code. Expect to make changes during this process.
+
+After you have full filled the needed changes identified by the contributors, the Pull Request will be marked for merging and tagged with a milestone. At this point your changes should show up in the next release.
+
 
 
