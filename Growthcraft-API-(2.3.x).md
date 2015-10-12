@@ -1,6 +1,5 @@
 > Warning, this document is a WIP
 
-# Growthcraft API (2.3.x)
 The Growthcraft API has undergone a minor refactor, where the `CellarRegistry` was split into smaller classes.
 
 ## Ferment Barrel / Booze
