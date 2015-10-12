@@ -1,4 +1,4 @@
-#Growthcraft CE 2.2.3 Release Notes
+#Growthcraft CE 2.3.0 Release Notes
 
 ##New Features
 - New Apiarist design
