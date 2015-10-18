@@ -6,4 +6,6 @@ Prickly pears: A cactus found in deserts naturally, its leaves can be cooked as 
 
 Ocotillo: A plant found in deserts, the stems can be dried to be made into sticks, and the flowers are edible. The flowers can also be turned into regeneration potions. The plant is propagated via cuttings.
 
+Cactus juice: Made by squeezing cacti in a presser, it can be fermented in Colonche. Or ingested on its own.
+
 [WIP]
