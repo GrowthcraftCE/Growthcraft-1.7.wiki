@@ -18,4 +18,10 @@ Dragon Eyes: These spawn on the obsidian pillars that the healing crystals are s
 
 Alice's Glass: This shimmering substance is actually the mycelium of a fungus, that covers quite a bit of the end. It can be harvested, and turned into hyper-extended potions of night vision.
 
+Elder Thing: A being native to the end, they drop Alice's Glass, and Ender Eyes when killed. http://kingovrats.deviantart.com/art/Lovecraft-Elder-Thing-300599855
+
+Eldritch Abomination: Another inhabitant of the end, they drop Ender Eyes, and Eldritch Blood, a solution that can be fermented into a substance that inflicts horrible hallucinations and gives the player un-natural strength.
+
+Eldritch Fluid: A drink created by fermenting Eldritch Blood, it inflicts horrible hallucinations on the player, and gives the player a massive strength bonus.
+
 Note: To create higher tier potions, you need to first create a tier II potion, and then add the ingredient that will make it more potent. Then, to extend your new tier III potion to tier IV, add glowstone dust.
