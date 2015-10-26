@@ -6,6 +6,12 @@ Prickly pears: A cactus found in deserts naturally, its leaves can be cooked as 
 
 Ocotillo: A plant found in deserts, the stems can be dried to be made into sticks, and the flowers are edible. The flowers can also be turned into regeneration potions. The plant is propagated via cuttings.
 
-Cactus juice: Made by squeezing cacti in a presser, it can be fermented in Colonche. Or ingested on its own.
+Cactus juice: Made by squeezing cacti in a presser, it can be fermented into Colonche. Or ingested on its own.
+
+Red Thumb: A plant found in deserts, this plant is actually parasitic, but, the flowerhead that appears on the surface can be eaten as a quick meal. Or turned into red dye.
+
+Date palm: A rather tall palm tree, date fruit can be found around the top. They can grow on sand, dirt, and grass.
+
+Shasta Ground Sloth: A large, herbivorous sloth found in deserts, it is aggressive if attacked, and its claws can pierce armor. They drop meat when killed. It can be bred using any piece of plant matter.
 
 [WIP]
