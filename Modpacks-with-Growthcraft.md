@@ -1,5 +1,38 @@
-A list of modpacks which include Growthcraft
+A list of modpacks which include Growthcraft.
+All modpacks list here have been granted permission, and their links will will lead to their github project pages, project pages, OR their mod list.
 
-* []
-* []
-* []
+If you would like to have a change to your modpack link, name, etc. Please open an [issue](https://github.com/Alatyami/Growthcraft-1.7/issues), it will be fixed. Any permission requests should also attract an issue.
+
+## Named
+* [ProjectRETv8](https://github.com/BakermanLP/ProjectRETv8) 
+
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/127)
+
+* [Back to Basics 2](https://github.com/MyM-ModpackTeam/B2B)
+  
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/86)
+
+* [Complexity](https://docs.google.com/spreadsheets/d/1yExCzGrqqdEXioG_94wx7h4M9PxfQ6-ZV6C8Vmntb70/edit#gid=0)
+
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/120)
+
+* [Mechanical Haven](https://github.com/Spydog123/Mechanical-Haven)
+
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/64)
+
+* [Ultimate HarvestCraft](http://www.technicpack.net/modpack/ultimate-harvestcraft.566785)
+
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/63)
+
+* [Compitum Magia](http://www.technicpack.net/modpack/compitum-magia.647447)
+
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/62)
+
+## * Names are Unknown, they will be listed by Author
+* [Cealian](http://pastebin.com/N2Jw70gw)
+
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/83)
+
+* [spannerman79](https://github.com/Alatyami/Growthcraft-1.7/issues/57)
+
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/57)
