@@ -2,6 +2,7 @@ A list of modpacks which include Growthcraft.
 All modpacks list here have been granted permission, and their links will will lead to their github project pages, project pages, OR their mod list.
 
 If you would like to have a change to your modpack link, name, etc. Please open an [issue](https://github.com/Alatyami/Growthcraft-1.7/issues), it will be fixed. 
+
 Any permission requests should also attract an issue.
 
 ## Named
