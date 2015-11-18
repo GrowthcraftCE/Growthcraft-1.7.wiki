@@ -6,14 +6,18 @@ Prickly pears: A cactus found in deserts naturally, its leaves can be cooked as 
 
 Ocotillo: A plant found in deserts, the stems can be dried to be made into sticks, and the flowers are edible. The flowers can also be turned into regeneration potions. The plant is propagated via cuttings.
 
-Cactus juice: Made by squeezing cacti in a presser, it can be fermented into Colonche. Or ingested on its own.
+Cactus juice: Made by squeezing cacti in a presser, it can be fermented into Colonche. Or ingested on its own. Creating cactus juice has a chance of outputting cactus green dye.
 
 Red Thumb: A plant found in deserts, this plant is actually parasitic, but, the flowerhead that appears on the surface can be eaten as a quick meal. Or turned into red dye.
 
 Date palm: A rather tall palm tree, date fruit can be found around the top. They can grow on sand, dirt, and grass.
 
-Shasta Ground Sloth: A large, herbivorous sloth found in deserts, it is aggressive if attacked, and its claws can pierce armor. They drop meat when killed. It can be bred using Joshua Tree Fruit.
+Shasta Ground Sloth: A large, herbivorous sloth found in deserts, it is aggressive if attacked, and its claws can pierce armor. They drop meat and leather when killed. It can be bred using any fruit.
 
 Joshua Tree: A rather odd tree-like yucca found in deserts, its fruit can be used to breed Ground Sloths. The fruit and flowers are edible, though not very desirable to humans. The seeds can be roasted.
+
+Jojoba: A small, inconspicuous plant native to deserts, they can be pressed to make Jojoba Oil. This oil is very versatile, and can be used as fuel, though it is not very effective compared to other fuels. They can be used to fuel Oil Lamps.
+
+Oil Lamp: Made from iron, wood, and stone, these lamps can be fueled by Jojoba Oil, or oil from other mods, for light. They can be carried around, and they will generate light.
 
 [WIP]
