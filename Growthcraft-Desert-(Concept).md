@@ -22,4 +22,8 @@ Oil Lamp: Made from iron, wood, and stone, these lamps can be fueled by Jojoba O
 
 Desert Limes: A thorny shrub, this shrub bears small, lime-like fruit. They can be turned into Succade (Candied Citrus), and Citrus Wine. https://en.wikipedia.org/wiki/Citrus_glauca
 
+Desert Lime Wine: A wine made from desert limes. Color: 10997042
+
+Colonche: A beverage made from prickly pears. Color: 13369395
+
 [WIP]
