@@ -12,7 +12,7 @@ Red Thumb: A plant found in deserts, this plant is actually parasitic, but, the 
 
 Date palm: A rather tall palm tree, date fruit can be found around the top. They can grow on sand, dirt, and grass.
 
-Shasta Ground Sloth: A large, herbivorous sloth found in deserts, it is aggressive if attacked, and its claws can pierce armor. They drop meat and leather when killed. It can be bred using any fruit.
+Shasta Ground Sloth: A large, herbivorous sloth found in deserts, it is aggressive if attacked, and its claws can pierce armor. They drop meat and leather when killed. It can be bred using any fruit. https://en.wikipedia.org/wiki/Nothrotheriops
 
 Joshua Tree: A rather odd tree-like yucca found in deserts, its fruit can be used to breed Ground Sloths. The fruit and flowers are edible, though not very desirable to humans. The seeds can be roasted.
 
