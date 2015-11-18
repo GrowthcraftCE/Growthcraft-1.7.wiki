@@ -18,6 +18,6 @@ Joshua Tree: A rather odd tree-like yucca found in deserts, its fruit can be use
 
 Jojoba: A small, inconspicuous plant native to deserts, they can be pressed to make Jojoba Oil. This oil is very versatile, and can be used as fuel, though it is not very effective compared to other fuels. They can be used to fuel Oil Lamps.
 
-Oil Lamp: Made from iron, wood, and stone, these lamps can be fueled by Jojoba Oil, or oil from other mods, for light. They can be carried around, and they will generate light.
+Oil Lamp: Made from iron, wood, and stone, these lamps can be fueled by Jojoba Oil, or oil from other mods, for light. They can be carried around, and they will generate light. They can be placed as well. They can also be dyed all 16 colors.
 
 [WIP]
