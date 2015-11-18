@@ -26,4 +26,6 @@ Desert Lime Wine: A wine made from desert limes. Color: 10997042
 
 Colonche: A beverage made from prickly pears. Color: 13369395
 
+Cushaw Squash: A rather prolific squash, the seeds for it can be obtained by destroying dead bushes in deserts. They grow like vines, except on the ground, and fruit will spring up here and there. However, uprooting the plant will kill it. They can be cut back a bit with shears. They can grow up blocks as well. They can be turned into pies.
+
 [WIP]
