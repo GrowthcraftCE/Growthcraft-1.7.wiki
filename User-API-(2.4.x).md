@@ -1,14 +1,22 @@
 This section will explain how to use the User JSON api to define recipes or curve the behaviour of growthcraft beyond the basic configuration options provided.
 
+# TOC
+* [Heat Sources](#heat-sources)
+* [Pressing Recipes](#pressing-recipes)
+
 From here on, basic understanding of how to write JSON files is needed, if you have no idea what JSON is, you probably shouldn't be reading this yet.
 
 From this point on `$MINECRAFT` will refer to your minecraft installation directory (normally `~/.minecraft` for *nix users, and `%APPDATA%\.minecraft` for Windows)
+`$CONFIG` will refer to `$MINECRAFT/config`, and `$GRC_CONFIG` will refer to `$CONFIG/growthcraft`
+
+All paths will use UNIX, `/` instead of Windows `\`, because 2 out of 3 OSes are UNIX based, so `(⌐■_■) Deal With It™`
 
 ## Heat Sources
-Heat sources may be added via the `$MINECRAFT/config/growthcraft/cellar/heatsources.json`
-The file's type can be defined as `Array<UserHeatSourceEntry>`
+Heat sources may be added via the `$GRC_CONFIG/cellar/heatsources.json`
 
-Where `UserHeatSourceEntry` is:
+The JSON structure is `Array<UserHeatSourceEntry>`
+
+[UserHeatSourceEntry](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/heatsource/UserHeatSources.java) 
 
 ```
 UserHeatSourceEntry {
@@ -56,6 +64,62 @@ As of this writing (2015/11/21) the default entries are:
     "states": {
       "32767": 0.7
     }
+  }
+]
+```
+
+## Pressing Recipes
+Pressing Recipes may be added via the `$GRC_CONFIG/cellar/pressing.json`
+
+The JSON structure is `Array<UserPressingRecipe>`
+
+[UserPressingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/pressing/UserPressingRecipes.java) 
+
+```
+ItemKeySchema {
+  "mod_id": String,
+  "name": String,
+  "meta": Integer,
+  "amount": Integer
+}
+
+FluidStackSchema {
+  "name": String,
+  "amount": Integer
+}
+
+ResidueSchema extends ItemKeySchema {
+  "pomace": Float
+}
+
+UserPressingRecipe {
+  "item": ItemKeySchema,
+  "fluid": FluidStackSchema,
+  "time": Integer,
+  "residue": ResidueSchema
+}
+```
+
+### Example
+
+```json
+[
+  {
+    "item": {
+       "mod_id": "minecraft",
+       "name": "apple",
+       "amount": 1,
+       "meta": 0
+    },
+    "fluid": { "name": "grc.appleCider0", "amount": 40 },
+    "time": 40,
+    "residue": { 
+      "mod_id": "minecraft",
+      "name": "dye",
+      "amount": 1,
+      "meta": 15,
+      "pomace": 0.3
+    },
   }
 ]
 ```
