@@ -10,6 +10,6 @@ Cheese: Can be created from milk. However, this is a little bit complicated. Fir
 
 Cheese vat: A device, used for the creation of cheese.
 
-Water Buffalo: A large bovine found in swamps, its milk can be used in the creation of a few types of cheese, such as mozzarella.
+Water Buffalo: A large bovine found in swamps, its milk can be used in the creation of a few types of cheese, such as mozzarella. It can be bred using wheat.
 
 Starter Culture: [WIP]
