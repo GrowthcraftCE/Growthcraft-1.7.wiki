@@ -19,7 +19,7 @@ All paths will use UNIX, `/` instead of Windows `\`, because 2 out of 3 OSes are
 If Growthcraft does strange things, or you feel something is missing, try removing the json config files and allow Growthcraft to rebuild them, then re-apply your edits and test again.
 
 Growthcraft WILL skip any invalid items, blocks, entries to the best of its ability.
-If you think something is broken, or missing, try toggling the "debug" option in `$GRC_CONFIG/core.conf` and watching the console output.
+If you think something is broken, or missing, try setting the "debug" option in `$GRC_CONFIG/*.conf` and watching the console output, where * is the module you wish to debug.
 
 ## Timing
 Growthcraft will load all User config files during **PRE-INIT**, all registration will be done **POST-INIT**, this means your game will **FAIL** early, if your config files have syntax or structural errors.
