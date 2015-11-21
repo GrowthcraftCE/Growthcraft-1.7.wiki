@@ -4,6 +4,7 @@ This section will explain how to use the User JSON api to define recipes or curv
 * [Troubleshoot](#troubleshoot)
 * [Timing](#timing)
 * [Common Schemas](#common-schemas)
+* [Brewing Recipes](#brewing-recipes)
 * [Heat Sources](#heat-sources)
 * [Pressing Recipes](#pressing-recipes)
 * [Yeast Generation](#yeast-generation)
@@ -44,6 +45,56 @@ FluidStackSchema {
 ResidueSchema extends ItemKeySchema {
   "pomace": Float
 }
+```
+
+## Brewing Recipes
+Brewing Recipes may be added via the `$GRC_CONFIG/cellar/brewing.json`
+
+The JSON structure is `Array<UserBrewingRecipe>`
+
+[UserBrewingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/pressing/UserBrewingRecipes.java) 
+
+**NOTE** The `input_fluid` amount is ignored and only the `output_fluid` amount is used.
+
+```
+UserBrewingRecipe {
+  "item": ItemKeySchema,
+  "input_fluid": FluidStackSchema,
+  "output_fluid": FluidStackSchema,
+  "residue": ResidueSchema,
+  "time": Integer
+}
+```
+
+### Example
+
+```json
+[
+  {
+    "item": {
+      "mod_id": "Growthcraft|Rice",
+      "name": "grc.rice",
+      "amount": 1,
+      "meta": 0
+    },
+    "input_fluid": {
+      "name": "water",
+      "amount": 20
+    },
+    "output_fluid": {
+      "name": "grc.sake0",
+      "amount": 20
+    },
+    "residue": { 
+      "mod_id": "minecraft",
+      "name": "dye",
+      "amount": 1,
+      "meta": 15,
+      "pomace": 0.3
+    },
+    "time": 20
+  }
+]
 ```
 
 ## Heat Sources
