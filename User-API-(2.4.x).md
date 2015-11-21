@@ -1,8 +1,10 @@
 This section will explain how to use the User JSON api to define recipes or curve the behaviour of growthcraft beyond the basic configuration options provided.
 
 # TOC
+* [Common Schemas](#common-schemas)
 * [Heat Sources](#heat-sources)
 * [Pressing Recipes](#pressing-recipes)
+* [Yeast Generation](#yeast-generation)
 
 From here on, basic understanding of how to write JSON files is needed, if you have no idea what JSON is, you probably shouldn't be reading this yet.
 
@@ -10,6 +12,27 @@ From this point on `$MINECRAFT` will refer to your minecraft installation direct
 `$CONFIG` will refer to `$MINECRAFT/config`, and `$GRC_CONFIG` will refer to `$CONFIG/growthcraft`
 
 All paths will use UNIX, `/` instead of Windows `\`, because 2 out of 3 OSes are UNIX based, so `(⌐■_■) Deal With It™`
+
+## Common Schemas
+Throughout this document, you will encounter certain common schemas types:
+
+```
+ItemKeySchema {
+  "mod_id": String,
+  "name": String,
+  "meta": Integer,
+  "amount": Integer
+}
+
+FluidStackSchema {
+  "name": String,
+  "amount": Integer
+}
+
+ResidueSchema extends ItemKeySchema {
+  "pomace": Float
+}
+```
 
 ## Heat Sources
 Heat sources may be added via the `$GRC_CONFIG/cellar/heatsources.json`
@@ -76,22 +99,6 @@ The JSON structure is `Array<UserPressingRecipe>`
 [UserPressingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/pressing/UserPressingRecipes.java) 
 
 ```
-ItemKeySchema {
-  "mod_id": String,
-  "name": String,
-  "meta": Integer,
-  "amount": Integer
-}
-
-FluidStackSchema {
-  "name": String,
-  "amount": Integer
-}
-
-ResidueSchema extends ItemKeySchema {
-  "pomace": Float
-}
-
 UserPressingRecipe {
   "item": ItemKeySchema,
   "fluid": FluidStackSchema,
@@ -120,6 +127,57 @@ UserPressingRecipe {
       "meta": 15,
       "pomace": 0.3
     },
+  }
+]
+```
+
+## Yeast Generation
+Yeast items can be registered to biomes via the `$GRC_CONFIG/cellar/yeast.json`
+
+The JSON structure is `Array<UserYeastEntry>`
+
+[UserYeastEntry](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/fermenting/UserYeastEntries.java) 
+
+```
+UserYeastEntry {
+  "item": ItemKeySchema,
+  "biomes": Array<String>
+}
+```
+
+### Example
+
+As of (2015/11/21), these are the default entries
+```json
+[
+  {
+    "item": {
+      "mod_id": "Growthcraft|Cellar",
+      "name": "grc.yeast",
+      "amount": 1,
+      "meta": 0
+    },
+    "biomes": ["HOT", "SPARSE", "DENSE", "WET", "DRY", "SAVANNA", "CONIFEROUS", "JUNGLE", "SPOOKY",
+      "DEAD", "LUSH", "NETHER", "END", "OCEAN", "RIVER", "WATER", "MESA", "FOREST", "PLAINS", "MOUNTAIN",
+      "HILLS", "SWAMP", "SANDY", "SNOWY", "WASTELAND", "BEACH", "DESERT", "FROZEN"]
+  },
+  {
+    "item": {
+      "mod_id": "Growthcraft|Cellar",
+      "name": "grc.yeast",
+      "amount": 1,
+      "meta": 1
+    },
+    "biomes": ["COLD"]
+  },
+  {
+    "item": {
+      "mod_id": "Growthcraft|Cellar",
+      "name": "grc.yeast",
+      "amount": 1,
+      "meta": 3
+    },
+    "biomes": ["MUSHROOM", "MAGICAL"]
   }
 ]
 ```
