@@ -1,6 +1,8 @@
 This section will explain how to use the User JSON api to define recipes or curve the behaviour of growthcraft beyond the basic configuration options provided.
 
 # TOC
+* [Troubleshoot](#troubleshoot)
+* [Timing](#timing)
 * [Common Schemas](#common-schemas)
 * [Heat Sources](#heat-sources)
 * [Pressing Recipes](#pressing-recipes)
@@ -12,6 +14,15 @@ From this point on `$MINECRAFT` will refer to your minecraft installation direct
 `$CONFIG` will refer to `$MINECRAFT/config`, and `$GRC_CONFIG` will refer to `$CONFIG/growthcraft`
 
 All paths will use UNIX, `/` instead of Windows `\`, because 2 out of 3 OSes are UNIX based, so `(⌐■_■) Deal With It™`
+
+## Troubleshoot
+If Growthcraft does strange things, or you feel something is missing, try removing the json config files and allow Growthcraft to rebuild them, then re-apply your edits and test again.
+
+Growthcraft WILL skip any invalid items, blocks, entries to the best of its ability.
+If you think something is broken, or missing, try toggling the "debug" option in `$GRC_CONFIG/core.conf` and watching the console output.
+
+## Timing
+Growthcraft will load all User config files during **PRE-INIT**, all registration will be done **POST-INIT**, this means your game will fail early, if your config files have syntax or structural errors.
 
 ## Common Schemas
 Throughout this document, you will encounter certain common schemas types:
