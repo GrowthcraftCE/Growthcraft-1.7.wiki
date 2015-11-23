@@ -6,6 +6,10 @@ If you would like to have a change to your modpack link, name, etc. Please open 
 Any permission requests should also attract an issue.
 
 ## Named
+* [Tame the World](http://forum.feed-the-beast.com/threads/1-7-10-tame-the-world-magic-and-tech-exploration-and-pain.127218/)
+  
+  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/148)
+
 * [ProjectRETv8](https://github.com/BakermanLP/ProjectRETv8) 
 
   Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/127)
