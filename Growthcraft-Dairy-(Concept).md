@@ -10,6 +10,6 @@ Cheese: Can be created from milk. However, this is a little bit complicated. Fir
 
 Cheese vat: A device, used for the creation of cheese.
 
-Water Buffalo: A large bovine found in swamps, its milk can be used in the creation of a few types of cheese, such as mozzarella. It can be bred using wheat.
+Water Buffalo: A large bovine found in swamps, its milk can be used in the creation of a few types of cheese, such as mozzarella. It can be bred using wheat. They are rather adept at swimming, and can graze on many aquatic plants from various mods (I.E Plant Mega Pack, Growthcraft Marine Module (when I get to writing this), Biomes O' Plenty). They can also be used as pack animals to carry stuff around as well.
 
 Starter Culture: [WIP]
