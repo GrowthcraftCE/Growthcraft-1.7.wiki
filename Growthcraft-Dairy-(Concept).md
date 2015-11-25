@@ -14,4 +14,6 @@ Water Buffalo: A large bovine found in swamps, its milk can be used in the creat
 
 Starter Culture: [WIP]
 
-Rennet: Various enzymes found in the stomachs of certain animals, it might be obtained by killing cows or pigs.
+Rennet: Various enzymes found in the stomachs of certain animals, it might be obtained by killing cows or pigs, or by putting gunpowder and 2 leather in a cauldron.
+
+Thistle: Probably the only plant in this module. It grows pretty much everywhere, and spreads slowly, like a weed. They have thorns, and can damage the player. However, they may be boiled into vegetable rennet. First, the flowerhead must start to turn brown. Then it must be dried by letting it sit out, and then it must be placed in a kettle, to be boiled into vegetable rennet. http://www.ehow.com/how_5728718_make-thistle-flower-rennet.html
