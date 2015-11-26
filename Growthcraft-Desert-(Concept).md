@@ -28,4 +28,6 @@ Colonche: A beverage made from prickly pears. Color: 13369395
 
 Cushaw Squash: A rather prolific squash, the seeds for it can be obtained by destroying dead bushes in deserts. They grow like vines, except on the ground, and fruit will spring up here and there. However, uprooting the plant will kill it. They can be cut back a bit with shears. They can grow up blocks as well. They can be turned into pies.
 
+Genie: The first, and so far, only easter egg mob. One can be summoned by rubbing an enchanted oil lamp named "Genie". They can be traded with to gain some powerful loot. However, they will become hostile if a player equips iron or copper weaponry near them, as they fear iron. They are also very weak to iron.
+
 [WIP]
