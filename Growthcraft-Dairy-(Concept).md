@@ -19,3 +19,5 @@ Rennet: Various enzymes found in the stomachs of certain animals, it might be ob
 Thistle: Probably the only plant in this module. It grows pretty much everywhere, and spreads slowly, like a weed. When the flowerhead opens up all the way, a new plant will spawn near it. They have thorns, and can damage the player. However, they may be boiled into vegetable rennet. First, the flowerhead must start to turn brown (but not be open yet). Then it must be dried by letting it sit out, and then it must be placed in a kettle, to be boiled into vegetable rennet. http://www.ehow.com/how_5728718_make-thistle-flower-rennet.html
 
 Goats: Instead of going in the butcher module, they will be in here. They can be milked, and drop meat. There are two variants, mountain goats, which drop meat, and can be milked, and the cashmere goat, which, as well as being milkable and dropping meat, can also be sheared for wool. They spawn in deserts, and mountainous regions.
+
+Vanilla changes: Horses and sheep can now be milked.
