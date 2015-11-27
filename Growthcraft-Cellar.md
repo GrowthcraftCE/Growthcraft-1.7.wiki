@@ -8,7 +8,7 @@
 
 ### Items
 
-| Registered Name    | Name           | Subtypes                               |
+| Registered Name    | Name           | Sub-Items                              |
 | ------------------ | -------------- | -------------------------------------- |
 | grc.yeast          | Yeast          | 0 - Brewers Yeast                      |
 |                    |                | 1 - Lager Yeast                        |
@@ -37,7 +37,7 @@
 
 ### Blocks
 
-| Registered Name    | Name           | Subtypes                               |
+| Registered Name    | Name           | Sub-Types                              |
 | ------------------ | -------------- | -------------------------------------- |
 | grc.fruitPress     | Fruit Press    |                                        |
 | grc.brewKettle     | Brew Kettle    |                                        |
