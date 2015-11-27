@@ -6,6 +6,10 @@ If you would like to have a change to your modpack link, name, etc. Please open 
 Any permission requests should also attract an issue.
 
 ## Named
+* [Project Pear](http://docs.google.com/spreadsheets/d/1MpN4Hp8ey0AQtOkfzz4eMX25SizyNOYakVuVvDYjhAQ/edit?usp=sharing)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/155)
+
 * [Tame the World](http://forum.feed-the-beast.com/threads/1-7-10-tame-the-world-magic-and-tech-exploration-and-pain.127218/)
   
   Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/148)
