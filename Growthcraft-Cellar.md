@@ -1,5 +1,8 @@
 
-**Mod ID**: Growthcraft|Cellar
+**Mod ID** Growthcraft|Cellar
+
+**Dependencies**
+* Growthcraft
 
 ## Objects
 
