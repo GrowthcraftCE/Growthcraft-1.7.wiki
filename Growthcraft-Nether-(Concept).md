@@ -34,4 +34,6 @@ Lava Raft: Crafted with obsidian, lava lilies, and a mara's lotus flower, it all
 
 Phantasm: A ghost, this mob spawns pretty much everywhere at night, or always in the nether and end. They drop ectoplasm.
 
+Soul Bricks: Created by smushing 4 soulsand together, these bricks can be used as a building material, though they are not as strong as nether bricks. Sometimes, they scream when stepped on...
+
 Note: To create higher tier potions, you need to first create a tier II potion, and then add the ingredient that will make it more potent. Then, to extend your new tier III potion to tier IV, add glowstone dust.
