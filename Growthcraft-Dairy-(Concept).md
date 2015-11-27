@@ -10,10 +10,12 @@ Cheese: Can be created from milk. However, this is a little bit complicated. Fir
 
 Cheese vat: A device, used for the creation of cheese.
 
-Water Buffalo: A large bovine found in swamps, its milk can be used in the creation of a few types of cheese, such as mozzarella. It can be bred using wheat. They are rather adept at swimming, and can graze on many aquatic plants from various mods (I.E Plant Mega Pack, Growthcraft Marine Module (when I get to writing this), Biomes O' Plenty). They can also be used as pack animals to carry stuff around as well.
+Water Buffalo: A large bovine found in swamps, its milk can be used in the creation of a few types of cheese, such as mozzarella. It can be bred using wheat. They are rather adept at swimming, and can graze on many aquatic plants from various mods (I.E Plant Mega Pack, Growthcraft Marine Module (when I get to writing this), Biomes O' Plenty). They can also be used as pack animals to carry stuff around as well. They drop meat and leather.
 
-Starter Culture: [WIP]
+Starter Culture: Various bacteria used to start the fermentation of cheese. They can be created by putting milk in a fermentation jar.
 
 Rennet: Various enzymes found in the stomachs of certain animals, it might be obtained by killing cows or pigs, or by putting gunpowder and 2 leather in a cauldron.
 
 Thistle: Probably the only plant in this module. It grows pretty much everywhere, and spreads slowly, like a weed. When the flowerhead opens up all the way, a new plant will spawn near it. They have thorns, and can damage the player. However, they may be boiled into vegetable rennet. First, the flowerhead must start to turn brown (but not be open yet). Then it must be dried by letting it sit out, and then it must be placed in a kettle, to be boiled into vegetable rennet. http://www.ehow.com/how_5728718_make-thistle-flower-rennet.html
+
+Goats: Instead of going in the butcher module, they will be in here. They can be milked, and drop meat. There are two variants, mountain goats, which drop meat, and can be milked, and the cashmere goat, which, as well as being milkable and dropping meat, can also be sheared for wool. They spawn in deserts, and mountainous regions.
