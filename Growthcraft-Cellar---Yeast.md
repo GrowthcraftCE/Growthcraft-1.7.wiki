@@ -29,7 +29,7 @@
 
 * Lager
 
-  Brewing ale with lager yeast will create lager. 
+  Brewing ale with lager yeast will create lager. Hops can be added, but, it is not required. It is brewed in the same way as ale, but, with lager yeast instead of brewers yeast.
 
   **Color** 10451025
 
