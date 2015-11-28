@@ -1,9 +1,12 @@
 # TOC
 * [Core Registry](#core-registry)
+  * [IEffect API](#ieffect-api)
 * [Bees Registry](#bees-registry)
 * [Cellar Registry](#cellar-registry)
   * [Booze API](#booze-api)
-  * [IEffect API](#ieffect-api)
+  * [Brewing Registry](#brewing-registry)
+  * [Fermenting Registry](#fermenting-registry)
+  * [Pressing Registry](#pressing-registry)
 * [Dairy Registry](#dairy-registry)
 * [Fishtrap Registry](#fishtrap-registry)
 
@@ -176,6 +179,38 @@ For example, `Growthcraft|Nether` has Vile Slop, which is considered a `POISONED
 
 All in, the Booze API is only 1 layer of the Growthcraft Cellar APIs.
 
+### Brewing Registry
+TODO
+
+### Fermenting Registry
+TODO
+
+### Pressing Registry
+
+Adding new recipes for the Fruit Press is done via the Pressing Registry, accessible via:
+
+```java
+import growthcraft.api.cellar.CellarRegistry;
+import growthcraft.api.cellar.pressing.IPressingRegistry;
+
+final IPressingRegistry reg = CellarRegistry.instance().pressing();
+```
+
+`IPressingRegistry` has 3 methods
+
+```java
+// New recipes are added via this method
+void addPressingRecipe(ItemStack src, FluidStack result, int time, Residue residue);
+
+// You obtain a pressing recipe result using this method
+PressingResult getPressingResult(ItemStack src);
+
+// You can check if there is a pressing recipe available for this ItemStack
+boolean hasPressingRecipe(ItemStack src);
+```
+
+**NOTE** `getPressingResult` and `hasPressingRecipe` **WILL IGNORE STACK SIZE**.
+You must enforce the proper stack size checks in your code, the registry is meant only for retrieval of these results without much interference checks.
 
 ## Dairy Registry
 For the upcoming Growthcraft|Dairy module, you'll be able to add cheese, LOTS and LOTS of CHEESE!
