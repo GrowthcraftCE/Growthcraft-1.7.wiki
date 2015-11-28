@@ -34,4 +34,6 @@ Miracinonyx: https://en.wikipedia.org/wiki/American_cheetah A large, cheetah-lik
 
 Agave: See the agave page
 
+Sorghum: A crop that can be obtained by breaking bushes in deserts, this plant grows as tall as sugar cane, but, must be cultivated like any other crop. Their stalks can be turned into sugar, and can be made into two beverages. Sorghum Beer (created by fermenting it like any other beverage) and Baijiu, which must be distilled. They can also be made into flour, and pair well with the granary module.
+
 [WIP]
