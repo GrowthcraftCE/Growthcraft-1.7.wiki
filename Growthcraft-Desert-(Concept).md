@@ -32,4 +32,6 @@ Genie: The first, and so far, only easter egg mob. One can be summoned by rubbin
 
 Miracinonyx: https://en.wikipedia.org/wiki/American_cheetah A large, cheetah-like animal, native to deserts. This animal is very fast, and can outrun the player to hunt them down. They will kill any passive mob, including villagers. When killed, they drop leather and bones. They can be tamed, but, are fairly skittish, and will cautiously approach the player if they are carrying sloth meat. One wrong move during the taming process, and you will be killed. They can be healed with any meat, but, only bred by sloth meat.
 
+Agave: See the agave page
+
 [WIP]
