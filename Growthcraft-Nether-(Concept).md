@@ -36,6 +36,6 @@ Phantasm: A ghost, this mob spawns pretty much everywhere at night, or always in
 
 Soul Bricks: Created by smushing 4 soulsand together, these bricks can be used as a building material, though they are not as strong as nether bricks. Sometimes, they scream when stepped on...
 
-Buer's Fruit: A small, fruiting bush with bush capable of being used as fuel. The fuel is fairly weak, but, very renewable.
+Buer's Fruit: A small, fruiting bush with bush capable of being used as fuel. The fuel is fairly weak, but, very renewable. The fruit can be pressed to make a liquid fuel 3 times as strong as coal.
 
 Note: To create higher tier potions, you need to first create a tier II potion, and then add the ingredient that will make it more potent. Then, to extend your new tier III potion to tier IV, add glowstone dust.
