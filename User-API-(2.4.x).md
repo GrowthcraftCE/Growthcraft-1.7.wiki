@@ -73,7 +73,7 @@ To specify an Item, use the ItemStackSchema form:
 
 ```json
 {
-  "mod_id": "Growthcraft|Cellar"
+  "mod_id": "Growthcraft|Cellar",
   "name": "grc.yeast",
   "meta": 0,
   "amount": 1
