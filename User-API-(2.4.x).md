@@ -4,7 +4,9 @@ This section will explain how to use the User JSON api to define recipes or curv
 * [Troubleshoot](#troubleshoot)
 * [Timing](#timing)
 * [Common Schemas](#common-schemas)
+* [Item Key Schemas](#item-key-schemas)
 * [Brewing Recipes](#brewing-recipes)
+* [Fermenting Recipes](#fermenting-recipes)
 * [Heat Sources](#heat-sources)
 * [Pressing Recipes](#pressing-recipes)
 * [Yeast Generation](#yeast-generation)
@@ -30,20 +32,75 @@ And no, we won't "catch" these errors, deal with them like decent users.
 Throughout this document, you will encounter certain common schemas types:
 
 ```
-ItemKeySchema {
+ItemStackSchema { 
+  "comment": String,
   "mod_id": String,
   "name": String,
   "meta": Integer,
   "amount": Integer
 }
 
-FluidStackSchema {
+OreItemSchema {
+  "comment": String,
   "name": String,
   "amount": Integer
 }
 
-ResidueSchema extends ItemKeySchema {
+// Allows you to specify either or both an item and ore dictionary name
+ItemKeySchema extends ItemStackSchema {
+  "ore": String
+}
+
+FluidStackSchema {
+  "comment": String,
+  "name": String,
+  "amount": Integer
+}
+
+ResidueSchema extends ItemStackSchema {
   "pomace": Float
+}
+```
+
+You may notice the inclusion of a comment field, this is completely optional and does nothing.
+
+## Item Key Schemas
+Previously mentioned, ItemKeySchemas are a combined version of the OreItemSchema and ItemStackSchema
+This allows you to specify an item OR an ore dictionary name to use in place of the item, you may
+specify both, but its recommended only to use one or the other.
+
+To specify an Item, use the ItemStackSchema form:
+
+```json
+{
+  "mod_id": "Growthcraft|Cellar"
+  "name": "grc.yeast",
+  "meta": 0,
+  "amount": 1
+}
+```
+
+To specify an OreDictionary item, use this:
+
+```json
+{
+  "ore": "yeast",
+  "amount": 1
+}
+```
+
+**NOTE** Notice the use of "ore" instead of "name", name is specific to the ItemStackSchema, the only thing shared is the amount.
+
+
+If you want, you can specify both, all items found will be registered for the recipe, IF supported (all recipes have been updated to support this so far)
+
+```json
+{
+  "mod_id": "Growthcraft|Cellar"
+  "name": "grc.yeast",
+  "meta": 0,
+  "ore": "yeast",
+  "amount": 1
 }
 ```
 
@@ -52,12 +109,14 @@ Brewing Recipes may be added via the `$GRC_CONFIG/cellar/brewing.json`
 
 The JSON structure is `Array<UserBrewingRecipe>`
 
-[UserBrewingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/pressing/UserBrewingRecipes.java) 
+[UserBrewingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/brewing/UserBrewingRecipes.java) 
 
-**NOTE** The `input_fluid` amount is ignored and only the `output_fluid` amount is used.
+~~**NOTE** The `input_fluid` amount is ignored and only the `output_fluid` amount is used.~~
+As of the latest commits to development, this is no longer valid, `input_fluid` amount can vary from the `output_fluid` amount
 
 ```
 UserBrewingRecipe {
+  "comment": String,
   "item": ItemKeySchema,
   "input_fluid": FluidStackSchema,
   "output_fluid": FluidStackSchema,
@@ -97,6 +156,46 @@ UserBrewingRecipe {
 ]
 ```
 
+## Fermenting Recipes
+Fermenting Recipes may be added via the `$GRC_CONFIG/cellar/fermenting.json`
+
+[UserFermentingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/fermenting/UserFermentingRecipes.java) 
+
+**Note** Fermenting recipes will **IGNORE** any fluid `amount` specified. unless you specified zero, in which case the behaviour is undefined, to be safe just set it as 1 and leave it be.
+
+```
+UserFermentingRecipe {
+  "comment": String,
+  "item": ItemKeySchema,
+  "input_fluid": FluidStackSchema,
+  "output_fluid": FluidStackSchema,
+  "time": Integer
+}
+```
+
+### Example
+
+```json
+{
+  "item": {
+    "comment": "Brewers Yeast",
+    "mod_id": "Growthcraft|Cellar",
+    "name": "grc.yeast",
+    "meta": 0,
+    "amount": 1
+  },
+  "input_fluid": {
+    "name": "grc.sake0",
+    "amount": 1
+  },
+  "output_fluid": {
+    "name": "grc.sake1",
+    "amount": 1
+  },
+  "time": 12000
+}
+```
+
 ## Heat Sources
 Heat sources may be added via the `$GRC_CONFIG/cellar/heatsources.json`
 
@@ -106,6 +205,7 @@ The JSON structure is `Array<UserHeatSourceEntry>`
 
 ```
 UserHeatSourceEntry {
+  "comment": String,
   "mod_id": String,
   "block_name": String,
   "states": Map<Integer, Float> { 
@@ -163,6 +263,7 @@ The JSON structure is `Array<UserPressingRecipe>`
 
 ```
 UserPressingRecipe {
+  "comment": String,
   "item": ItemKeySchema,
   "fluid": FluidStackSchema,
   "time": Integer,
@@ -203,6 +304,7 @@ The JSON structure is `Array<UserYeastEntry>`
 
 ```
 UserYeastEntry {
+  "comment": String,
   "item": ItemKeySchema,
   "biomes": Array<String>
 }
