@@ -8,6 +8,6 @@ Ivory: Fossilized mammoths have left their mark, and ivory can be found embedded
 
 Mammoth: Large, hairy elephant-like animals, they are passive unless attacked, and drop meat, brown wool, leather, and ivory.
 
-Musk Ox: Large bovids, these bovines are fairly social, and will gang up on the player if attacked. However, they may be tamed with any grain. https://en.wikipedia.org/wiki/Muskox They drop black wool, leather, and meat.
+Musk Ox: Large bovids, these bovines are fairly social, and will gang up on the player if attacked. However, they may be tamed with any grain. https://en.wikipedia.org/wiki/Muskox They drop black wool, leather, and meat. You may milk them, but, their milk is fairly useless.
 
 [WIP]
