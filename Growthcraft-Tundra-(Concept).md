@@ -6,7 +6,7 @@ Labrador Tea: A small bush found throughout cold biomes, the leaves can be boile
 
 Ivory: Fossilized mammoths have left their mark, and ivory can be found embedded near the surface in rocks. Ivory is very decorative. However, some mammoths might still remain...
 
-Mammoth: Large, hairy elephant-like animals, they are passive unless attacked, and drop meat, leather, and ivory.
+Mammoth: Large, hairy elephant-like animals, they are passive unless attacked, and drop meat, brown wool, leather, and ivory.
 
 Musk Ox: Large bovids, these bovines are fairly social, and will gang up on the player if attacked. However, they may be tamed with any grain. https://en.wikipedia.org/wiki/Muskox They drop black wool, leather, and meat.
 
