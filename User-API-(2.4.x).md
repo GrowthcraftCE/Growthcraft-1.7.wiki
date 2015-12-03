@@ -159,6 +159,8 @@ UserBrewingRecipe {
 ## Fermenting Recipes
 Fermenting Recipes may be added via the `$GRC_CONFIG/cellar/fermenting.json`
 
+The JSON structure is `Array<UserFermentingRecipe>`
+
 [UserFermentingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/fermenting/UserFermentingRecipes.java) 
 
 **Note** Fermenting recipes will **IGNORE** any fluid `amount` specified. unless you specified zero, in which case the behaviour is undefined, to be safe just set it as 1 and leave it be.
