@@ -96,7 +96,7 @@ If you want, you can specify both, all items found will be registered for the re
 
 ```json
 {
-  "mod_id": "Growthcraft|Cellar"
+  "mod_id": "Growthcraft|Cellar",
   "name": "grc.yeast",
   "meta": 0,
   "ore": "yeast",
