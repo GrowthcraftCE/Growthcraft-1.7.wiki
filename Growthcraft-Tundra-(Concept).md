@@ -10,4 +10,6 @@ Mammoth: Large, hairy elephant-like animals, they are passive unless attacked, a
 
 Musk Ox: Large bovids, these bovines are fairly social, and will gang up on the player if attacked. However, they may be tamed with any grain. https://en.wikipedia.org/wiki/Muskox They drop black wool, leather, and meat. You may milk them, but, their milk is fairly useless.
 
+Cranberries: Found in some cold biomes as long as it does not have snow, it is a small, creeping bush that grows along the ground, and can be cultivated. One easy way to harvest their fruit is to flood them, though it is not required.
+
 [WIP]
