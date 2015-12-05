@@ -6,43 +6,47 @@ If you would like to have a change to your modpack link, name, etc. Please open 
 Any permission requests should also attract an issue.
 
 ## Named
+* [Interchange](https://docs.google.com/spreadsheets/d/1RruPGkLy4y2dLPN0s6kZQ4DP5buQCA7vKZ_ME2gQbs4/edit?usp=sharing)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/162)
+
 * [Project Pear](http://docs.google.com/spreadsheets/d/1MpN4Hp8ey0AQtOkfzz4eMX25SizyNOYakVuVvDYjhAQ/edit?usp=sharing)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/155)
 
 * [Tame the World](http://forum.feed-the-beast.com/threads/1-7-10-tame-the-world-magic-and-tech-exploration-and-pain.127218/)
   
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/148)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/148)
 
 * [ProjectRETv8](https://github.com/BakermanLP/ProjectRETv8) 
 
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/127)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/127)
 
 * [Back to Basics 2](https://github.com/MyM-ModpackTeam/B2B)
   
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/86)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/86)
 
 * [Complexity](https://docs.google.com/spreadsheets/d/1yExCzGrqqdEXioG_94wx7h4M9PxfQ6-ZV6C8Vmntb70/edit#gid=0)
 
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/120)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/120)
 
 * [Mechanical Haven](https://github.com/Spydog123/Mechanical-Haven)
 
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/64)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/64)
 
 * [Ultimate HarvestCraft](http://www.technicpack.net/modpack/ultimate-harvestcraft.566785)
 
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/63)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/63)
 
 * [Compitum Magia](http://www.technicpack.net/modpack/compitum-magia.647447)
 
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/62)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/62)
 
 ## * Names are Unknown, they will be listed by Author
 * [Cealian](http://pastebin.com/N2Jw70gw)
 
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/83)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/83)
 
-* [spannerman79](https://github.com/Alatyami/Growthcraft-1.7/issues/57)
+* [spannerman79](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/57)
 
-  Request [here](https://github.com/Alatyami/Growthcraft-1.7/issues/57)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/57)
