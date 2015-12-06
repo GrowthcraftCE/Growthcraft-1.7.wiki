@@ -20,6 +20,12 @@ Thistle: Probably the only plant in this module. It grows pretty much everywhere
 
 Goats: Instead of going in the butcher module, they will be in here. They can be milked, and drop meat. There are two variants, mountain goats, which drop meat, and can be milked, and the cashmere goat, which, as well as being milkable and dropping meat, can also be sheared for wool. They spawn in deserts, and mountainous regions.
 
+Yak: Large bovines native to mountainous and cold regions, they can be sheared for their wool, and their milk can be made into a certain form of butter that can be used in tea.
+
+Butter Tea: https://en.wikipedia.org/wiki/Butter_tea Made from Yak Butter.
+
+Camel: Weird ungulates native to deserts, they, like goats, can eat pretty much everything, and are fairly easy to tame. Their milk inflicts regeneration, but, is fairly useless otherwise, as it cannot coagulate. They can be saddled and ridden though.
+
 Cream: [WIP]
 
 Salt: A substance that can be mined or created, it is used either as a flavoring, or an ingredient in many items.
