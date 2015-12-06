@@ -6,7 +6,11 @@ Gristmill: A large mill used for grinding grains and tubers into flour.
 
 Scythe: A tool that can be used to cut down mass quantities of crops at the same time. They also deal quite a bit of damage, and can be enchanted with various enchantments applicable to weapons.
 
-Oven: A small multiblock structure made from cobble, bricks, and a furnace. It can be used to smelt food-related items faster.
+Oven: A small multiblock structure made from cobble, bricks, and a furnace. It can be used to smelt food-related items faster. Using netherbricks instead of bricks makes it smelt even faster.
+
+Thresher: A machine used to separate grains from straw.
+
+Winnowing: A process to separate grains from chaff. 
 
 #New crops:
 
