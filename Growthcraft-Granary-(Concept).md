@@ -4,6 +4,8 @@ This addon adds a gristmill, which allows the player to grind up various tubers 
 
 Gristmill: A large mill used for grinding grains and tubers into flour.
 
+Scythe: A tool that can be used to cut down mass quantities of crops at the same time. They also deal quite a bit of damage, and can be enchanted with various enchantments applicable to weapons.
+
 #New crops:
 
 Corn: Also known as maize, this crop grows two blocks tall, and is used to make various food items, such as cornbread. It can be ground up into flour in the gristmill. It can be turned into moonshine in the distillery.
