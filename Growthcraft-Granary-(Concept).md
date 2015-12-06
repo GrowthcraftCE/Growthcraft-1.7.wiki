@@ -12,6 +12,8 @@ Thresher: A machine used to separate grains from straw.
 
 Winnowing: A process to separate grains from chaff. 
 
+Grim Reaper's Scythe: Yet another Easter egg. Created by naming a scythe "Grim Reaper" in an anvil, it deals bonus damage to undead, as well as players. It is useless for harvesting crops though. Unless your crops are souls.
+
 #New crops:
 
 Corn: Also known as maize, this crop grows two blocks tall, and is used to make various food items, such as cornbread. It can be ground up into flour in the gristmill. It can be turned into moonshine in the distillery.
