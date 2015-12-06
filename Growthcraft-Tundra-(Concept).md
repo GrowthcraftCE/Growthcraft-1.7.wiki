@@ -14,4 +14,6 @@ Cranberries: Found in some cold biomes as long as it does not have snow, it is a
 
 Fur: Dropped by many animals, this can be crafted into all sorts of clothing. If Enviromine is installed, it provides quite a bit of protection against cold.
 
+Cranberry Cider: A form of wine created from cranberries.
+
 [WIP]
