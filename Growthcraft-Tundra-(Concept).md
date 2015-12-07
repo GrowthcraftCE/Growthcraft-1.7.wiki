@@ -12,7 +12,7 @@ Musk Ox: Large bovids, these bovines are fairly social, and will gang up on the 
 
 Cranberries: Found in some cold biomes as long as it does not have snow, it is a small, creeping bush that grows along the ground, and can be cultivated. One easy way to harvest their fruit is to flood them, though it is not required.
 
-Fur: Dropped by many animals, this can be crafted into all sorts of clothing. If Enviromine is installed, it provides quite a bit of protection against cold. It can be dyed. It is slightly weaker than leather, but, lasts longer.
+Fur: Dropped by many animals, this can be crafted into all sorts of clothing. If Enviromine is installed, it provides quite a bit of protection against cold. It can be dyed. It is weaker than leather in terms of durability and strength, but, is easily repairable.
 
 Cranberry Cider: A form of wine created from cranberries.
 
