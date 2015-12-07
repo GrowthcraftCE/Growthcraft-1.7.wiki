@@ -2,7 +2,7 @@ The cold wastes of Minecraft are not all that horrible...
 
 #Concepts:
 
-Labrador Tea: A small bush found throughout cold biomes, the leaves can be boiled to make tea. The tea has a small chance of inflicting nausea. The seeds can be used to cultivate more, and it grows faster in cold biomes.
+Labrador Tea: A small bush found throughout cold biomes, the leaves can be boiled to make tea. The tea has a small chance of inflicting nausea. The seeds can be used to cultivate more, and it grows faster in cold biomes. https://en.wikipedia.org/wiki/Labrador_tea
 
 Ivory: Fossilized mammoths have left their mark, and ivory can be found embedded near the surface in rocks. Ivory is very decorative. However, some mammoths might still remain...
 
