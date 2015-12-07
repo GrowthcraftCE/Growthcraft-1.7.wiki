@@ -18,4 +18,6 @@ Cranberry Cider: A form of wine created from cranberries.
 
 Walruses: Yet another source of ivory, they also drop meat, leather, and blubber. They spawn on cold beach biomes.
 
+Blubber: A substance obtained from walruses, this layer of fat helps them keep warm in the cold weather. However, it is fairly useful to humans. It is edible, and can be pressed into oil, which can be used as a source of fuel for some devices. Blubber can be placed like string, and used as a crude fuse, due to its flammability. 
+
 [WIP]
