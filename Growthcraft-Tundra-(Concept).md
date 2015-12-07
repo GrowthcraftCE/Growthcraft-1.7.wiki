@@ -12,7 +12,7 @@ Musk Ox: Large bovids, these bovines are fairly social, and will gang up on the 
 
 Cranberries: Found in some cold biomes as long as it does not have snow, it is a small, creeping bush that grows along the ground, and can be cultivated. One easy way to harvest their fruit is to flood them, though it is not required.
 
-Fur: Dropped by many animals, this can be crafted into all sorts of clothing. If Enviromine is installed, it provides quite a bit of protection against cold.
+Fur: Dropped by many animals, this can be crafted into all sorts of clothing. If Enviromine is installed, it provides quite a bit of protection against cold. It can be dyed. It is slightly weaker than leather, but, lasts longer.
 
 Cranberry Cider: A form of wine created from cranberries.
 
@@ -24,8 +24,8 @@ Right Whale: Large whales native to oceans, they drop large amounts of blubber, 
 
 Cable-backed Bow: A more durable bow created by using baleen in place of string, it also hits harder.
 
-Ushanka: A fur hat created by crafting a fur chestplate upside down, it provides a bit more protection than a normal fur hat.
+Ushanka: A fur hat created by crafting a fur chestplate upside down, it provides a bit more protection than a normal fur hat. It can be dyed.
 
-Ornate Iron Armor: Created by adding fur tufts to iron armor, it is slightly more durable, and the fur tufts can be dyed.
+Ornate Armor: Created by adding fur tufts to iron, gold, diamond, or leather armor, it is slightly more durable, and the fur tufts can be dyed.
 
 [WIP]
