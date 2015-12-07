@@ -34,4 +34,6 @@ Ornate Armor: Created by adding fur tufts to iron, gold, diamond, or leather arm
 
 Cloudberry: A small shrub with fruit that resemble orange blackberries, it is found in fairly cool climates, and can be cultivated. https://en.wikipedia.org/wiki/Rubus_chamaemorus
 
+Ivory tools: Ivory can be crafted into tools that, while weaker than stone, can be dyed. Instead of a sword, the ivory weapon is a spear.
+
 [WIP]
