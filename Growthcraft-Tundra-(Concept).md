@@ -18,7 +18,9 @@ Cranberry Cider: A form of wine created from cranberries.
 
 Walruses: Yet another source of ivory, they also drop meat, leather, and blubber. They spawn on cold beach biomes.
 
-Blubber: A substance obtained from walruses, this layer of fat helps them keep warm in the cold weather. However, it is fairly useful to humans. It is edible, and can be pressed into oil, which can be used as a source of fuel for some devices. Blubber can be placed like string, and used as a crude fuse, due to its flammability. 
+Blubber: A substance obtained from walruses, this layer of fat helps them keep warm in the cold weather. However, it is fairly useful to humans. It is edible, and can be pressed into oil, which can be used as a source of fuel for some devices. Blubber can be placed like string, and used as a crude fuse, due to its flammability. However, unlike an actual fuse, blubber cannot send a redstone signal, instead, it relies on the fire reaching the target.
+
+Fuse: Created from blubber, gunpowder, string, and redstone, it can be placed like blubber. It does not have the risk of burning out half way, and can send a redstone signal if it is lit by a redstone torch instead.
 
 Right Whale: Large whales native to oceans, they drop large amounts of blubber, meat, and baleen. However, their tails can knock players down and briefly inflict nausea and pierce armor. So try and hit them from a range.
 
