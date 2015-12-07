@@ -20,4 +20,10 @@ Walruses: Yet another source of ivory, they also drop meat, leather, and blubber
 
 Blubber: A substance obtained from walruses, this layer of fat helps them keep warm in the cold weather. However, it is fairly useful to humans. It is edible, and can be pressed into oil, which can be used as a source of fuel for some devices. Blubber can be placed like string, and used as a crude fuse, due to its flammability. 
 
+Right Whale: Large whales native to oceans, they drop large amounts of blubber, meat, and baleen. However, their tails can knock players down and briefly inflict nausea and pierce armor. So try and hit them from a range.
+
+Cable-backed Bow: A more durable bow created by using baleen in place of string, it also hits harder.
+
+Ushanka: A fur hat created by crafting a fur chestplate upside down, it provides a bit more protection than a normal fur hat.
+
 [WIP]
