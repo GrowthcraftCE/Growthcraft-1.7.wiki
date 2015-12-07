@@ -38,4 +38,8 @@ Cloudberry: A small shrub with fruit that resemble orange blackberries, it is fo
 
 Ivory tools: Ivory can be crafted into tools that, while weaker than stone, can be dyed. Instead of a sword, the ivory weapon is a spear.
 
+Cranberry sauce: Created by boiling cranberries in a crucible.
+
+Multekrem: A desert item created by mixing whipped cream with cloudberries.
+
 [WIP]
