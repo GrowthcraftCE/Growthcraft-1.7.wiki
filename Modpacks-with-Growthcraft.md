@@ -6,6 +6,10 @@ If you would like to have a change to your modpack link, name, etc. Please open 
 Any permission requests should also attract an issue.
 
 ## Named
+* [Botanic Adventures](http://sandbox.devnull.name/minecraft/MCUpdater/botanicadv/dev-mods.html)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/166)
+
 * [Interchange](https://docs.google.com/spreadsheets/d/1RruPGkLy4y2dLPN0s6kZQ4DP5buQCA7vKZ_ME2gQbs4/edit?usp=sharing)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/162)
