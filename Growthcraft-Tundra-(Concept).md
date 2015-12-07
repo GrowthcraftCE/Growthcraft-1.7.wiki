@@ -6,7 +6,7 @@ Labrador Tea: A small bush found throughout cold biomes, the leaves can be boile
 
 Ivory: Fossilized mammoths have left their mark, and ivory can be found embedded near the surface in rocks. Ivory is very decorative. However, some mammoths might still remain...
 
-Mammoth: Large, hairy elephant-like animals, they are passive unless attacked, and drop meat, brown wool, leather, and ivory.
+Mammoth: Large, hairy elephant-like animals, they are passive unless attacked, and drop meat, brown wool, leather, and ivory. Their tusks can pierce armor.
 
 Musk Ox: Large bovids, these bovines are fairly social, and will gang up on the player if attacked. However, they may be tamed with any grain. https://en.wikipedia.org/wiki/Muskox They drop black wool, leather, and meat. You may milk them, but, their milk is fairly useless.
 
@@ -15,5 +15,7 @@ Cranberries: Found in some cold biomes as long as it does not have snow, it is a
 Fur: Dropped by many animals, this can be crafted into all sorts of clothing. If Enviromine is installed, it provides quite a bit of protection against cold.
 
 Cranberry Cider: A form of wine created from cranberries.
+
+Walruses: Yet another source of ivory, they also drop meat, leather, and blubber. They spawn on cold beach biomes.
 
 [WIP]
