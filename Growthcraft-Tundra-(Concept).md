@@ -22,12 +22,16 @@ Blubber: A substance obtained from walruses, this layer of fat helps them keep w
 
 Right Whale: Large whales native to oceans, they drop large amounts of blubber, meat, and baleen. However, their tails can knock players down and briefly inflict nausea and pierce armor. So try and hit them from a range.
 
+Baleen: The filter feeding system used by whales, if harvested, it can be put to use.
+
 Cable-backed Bow: A more durable bow created by using baleen in place of string, it also hits harder.
+
+Baskets: Can be made from sticks or baleen, they have very small storage space, but, are fairly decorative, and can be dyed into many complex patterns.
 
 Ushanka: A fur hat created by crafting a fur chestplate upside down, it provides a bit more protection than a normal fur hat. It can be dyed.
 
 Ornate Armor: Created by adding fur tufts to iron, gold, diamond, or leather armor, it is slightly more durable, and the fur tufts can be dyed.
 
-Cloudberry: A small shrub with fruit that resemble orange blackberries, it is found in fairly cool climates, and can be cultivated.
+Cloudberry: A small shrub with fruit that resemble orange blackberries, it is found in fairly cool climates, and can be cultivated. https://en.wikipedia.org/wiki/Rubus_chamaemorus
 
 [WIP]
