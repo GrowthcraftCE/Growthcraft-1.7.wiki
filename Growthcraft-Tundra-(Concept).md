@@ -28,4 +28,6 @@ Ushanka: A fur hat created by crafting a fur chestplate upside down, it provides
 
 Ornate Armor: Created by adding fur tufts to iron, gold, diamond, or leather armor, it is slightly more durable, and the fur tufts can be dyed.
 
+Cloudberry: A small shrub with fruit that resemble orange blackberries, it is found in fairly cool climates, and can be cultivated.
+
 [WIP]
