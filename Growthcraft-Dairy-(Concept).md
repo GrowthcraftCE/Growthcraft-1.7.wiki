@@ -26,7 +26,9 @@ Butter Tea: https://en.wikipedia.org/wiki/Butter_tea Made from Yak Butter.
 
 Camel: Weird ungulates native to deserts, they, like goats, can eat pretty much everything, and are fairly easy to tame. Their milk inflicts regeneration, but, is fairly useless otherwise, as it cannot coagulate. They can be saddled and ridden though.
 
-Cream: [WIP]
+Cream: Created by boiling milk, this will float to the top of the milk.
+
+Whipped Cream: Used in all kinds of deserts, created by mixing up cream a bit.
 
 Salt: A substance that can be mined or created, it is used either as a flavoring, or an ingredient in many items.
 
