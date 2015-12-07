@@ -26,4 +26,6 @@ Cable-backed Bow: A more durable bow created by using baleen in place of string,
 
 Ushanka: A fur hat created by crafting a fur chestplate upside down, it provides a bit more protection than a normal fur hat.
 
+Ornate Iron Armor: Created by adding fur tufts to iron armor, it is slightly more durable, and the fur tufts can be dyed.
+
 [WIP]
