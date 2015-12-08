@@ -39,6 +39,8 @@ Fish Leather can be produced from Fish placed in the Tanning Barrel  same speed 
 
 Sinew: An animal-based alternative to string. Drops from most animals.
 
+Swivel knife: Used for the creation of saddles. Crafted from iron, sticks, sinew, and leather.
+
 # Interaction with other modules:
 
 If a module is installed that has an animal that drops fur, fur can be used in the creation of leather.
