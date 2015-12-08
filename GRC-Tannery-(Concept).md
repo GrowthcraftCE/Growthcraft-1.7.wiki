@@ -1,5 +1,7 @@
 Tannery expands the world of leather adding a bit more related content.
 
+#Content
+
 New Items:
 Tannin = A liquid made out of leaves, seeds, saplings, grass and soft plants (not wood or bark). Is used in treating animal skins. Is made from 1 Water Bucket and enough soft plant material in the crafting grid shapeless. Leaves are the best to use. 4 leaves 1 water bucket. Or something like that. 
 
@@ -35,5 +37,8 @@ Rotten Flesh can also be converted to leather but much slower pretty much same a
 
 Fish Leather can be produced from Fish placed in the Tanning Barrel  same speed as regular hide processing although 4 fish will be consumed when 1 leather is produced.  If not enough fish nothing happens. 
 
+Sinew: An animal-based alternative to string. Drops from most animals.
 
-What do you think? Good? Bad?
+# Interaction with other modules:
+
+If a module is installed that has an animal that drops fur, fur can be used in the creation of leather.
