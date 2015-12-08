@@ -26,7 +26,7 @@ Right Whale: Large whales native to oceans, they drop large amounts of blubber, 
 
 Baleen: The filter feeding system used by whales, if harvested, it can be put to use.
 
-Cable-backed Bow: A more durable bow created by using baleen in place of string, it also hits harder.
+Cable-backed Bow: A more durable bow created by using baleen, sticks, and string, it also hits harder.
 
 Baskets: Can be made from sticks or baleen, they have very small storage space, but, are fairly decorative, and can be dyed into many complex patterns.
 
@@ -37,6 +37,8 @@ Ornate Armor: Created by adding fur tufts to iron, gold, diamond, or leather arm
 Cloudberry: A small shrub with fruit that resemble orange blackberries, it is found in fairly cool climates, and can be cultivated. https://en.wikipedia.org/wiki/Rubus_chamaemorus
 
 Ivory tools: Ivory can be crafted into tools that, while weaker than stone, can be dyed. Instead of a sword, the ivory weapon is a spear.
+
+Ivory Bow: Like ivory tools, it can be dyed. A cable-backed variant can also be created. Ivory bows are more durable than wooden bows, though cable-backed variants don't deal much more damage than wooden counterparts.
 
 Cranberry sauce: Created by boiling cranberries in a crucible.
 
