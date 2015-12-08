@@ -2,15 +2,25 @@ Tannery expands the world of leather adding a bit more related content.
 
 New Items:
 Tannin = A liquid made out of leaves, seeds, saplings, grass and soft plants (not wood or bark). Is used in treating animal skins. Is made from 1 Water Bucket and enough soft plant material in the crafting grid shapeless. Leaves are the best to use. 4 leaves 1 water bucket. Or something like that. 
+
 Hide = Sheep, Horses, Pigs will now also drop Hide when killed which must be processed into leather using Tannin before being useable.  By default hide is not useable in anything other than making Rawhide and Sheep Rug. 
+
 Rawhide = Decorative item crafted from Hide. Rawhide can also be used to craft a drum using wood.
+
 Sheep Rug = Decorative item crafted from White Wool and Hide in a TNT like pattern. 
+
 Fish Leather = This is leather processed from fish skin. It is considered ore:leather so anything using leather will be able to use Fish Leather.
+
 Treated Leather = an improved leather that is made using Leather and Tannin. It can be crafted into armour that is as durable as leather but as protective as Iron.
+
 Drum = Three different sized drums each with their own pitch. Crafted from wood and rawhide.
+
 Tanning Barrel = A sideways barrel like block used in the tanning process. It has an input, a liquid and an output slot.  Right clicking on it with a tannin bucket will fill it up with tannin. Right clicking on it will open it's GUI showing input, how much tanning is inside and output. The tannin is 2 buckets worth.
+
 Saddles = Can now be crafted using Treated Leather and Rope.
+
 Coracle (Leather Boat) = a lightweight boat that can easily be picked back up by hitting it as it drops itself. It does not break on impact like wood boats. It is crafted using sticks and Treated Leather.
+
 Bedroll = A portable sleeping bed that is can be used to sleep anywhere by right clicking on it but does not reset spawn point. If monsters are nearby you will not be able to sleep. It is crafted from  sheep skin, raw hide and rope. 
 
 Process
