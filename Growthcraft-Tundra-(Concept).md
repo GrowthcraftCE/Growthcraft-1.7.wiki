@@ -42,6 +42,6 @@ Cranberry sauce: Created by boiling cranberries in a crucible.
 
 Multekrem: A desert item created by mixing whipped cream with cloudberries.
 
-Harpoon: A tool crafted from iron, string and flint, this device launches a harpoon at a target, and drags it closer to you, as well as dealing damage to them. It is very useful against aquatic mobs, and has a chance of dredging up some fish if it is used in water. Enables itself if this module or the marine module are turned on.
+Harpoon: A tool crafted from iron, string, gunpowder and flint, this device launches a harpoon at a target, and drags it closer to you, as well as dealing damage to them. It is very useful against aquatic mobs, and has a chance of dredging up some fish if it is used in water. Enables itself if this module, the marine module, or both if they are enabled.
 
 [WIP]
