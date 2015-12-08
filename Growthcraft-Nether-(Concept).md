@@ -38,4 +38,8 @@ Soul Bricks: Created by smushing 4 soulsand together, these bricks can be used a
 
 Buer's Fruit: A small, fruiting bush with bush capable of being used as fuel. The fuel is fairly weak, but, very renewable. The fruit can be pressed to make a liquid fuel 3 times as strong as coal.
 
+Baqar: A very weak demon, this being resembles a large insect with a bull's head. It drops meat, and chitin.
+
+Chitin: Used in a form of armor between leather and iron. Also can be smushed for bonemeal.
+
 Note: To create higher tier potions, you need to first create a tier II potion, and then add the ingredient that will make it more potent. Then, to extend your new tier III potion to tier IV, add glowstone dust.
