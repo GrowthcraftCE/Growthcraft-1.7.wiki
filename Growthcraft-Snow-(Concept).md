@@ -48,4 +48,12 @@ Harpoon: A tool crafted from iron, string, gunpowder and flint, this device laun
 
 Lakka: Liqueur made from Cloudberries. Color: 16747597
 
+Refiner: A crude block, used for refining oil from blubber.
+
+# Misc tweaks:
+
+You can boil ice for water in a cauldron. First, you must take a piece of ice, and shove it in the cauldron. But it needs a heat source placed underneath it.
+
+Snow, when it falls in a cauldron, will slowly pile up. When enough snow is collected, you can boil it for water.
+
 [WIP]
