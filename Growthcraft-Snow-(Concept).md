@@ -50,6 +50,8 @@ Lakka: Liqueur made from Cloudberries. Color: 16747597
 
 Refiner: A crude block, used for refining oil from blubber. It takes a while to refine oil, but, there are whispers that certain fruit from the nether can speed up the process...
 
+Decorative ice and snow blocks: In order to create any decorative blocks from ice, you must craft a knife, and then carve the ice into 9 parts, which will yield cut ice. Cut ice, in an emergency, can be used as a one-time weapon. Now, in order to craft decorative ice blocks, you must obtain some snowballs, and craft them together in specific patterns. Uncut ice can also be used in ice-carving patterns. As for snow, you must craft a frame from wood and wooden sticks. Then, place snowballs inside, and carve specific patterns with a small shovel.
+
 # Misc tweaks:
 
 You can boil ice for water in a cauldron. First, you must take a piece of ice, and shove it in the cauldron. But it needs a heat source placed underneath it in order to melt.
