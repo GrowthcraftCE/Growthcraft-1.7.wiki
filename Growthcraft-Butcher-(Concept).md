@@ -6,7 +6,15 @@ Turkey: A plump gamebird with a distinctive wattle. Drops meat and feathers. Fou
 
 Boar: A wild pig. Fairly aggressive, and drops pork and hide. Cannot be tamed easily.
 
-Aurochs: https://en.wikipedia.org/wiki/Aurochs The wild ancestor of the cow. Neutral until attacked, and deals armor-piercing damage. Drops meat and hide.
+Aurochs: https://en.wikipedia.org/wiki/Aurochs The wild ancestor of the cow. Neutral until attacked, and deals armor-piercing damage. Drops meat and hide. Can be bred to cattle to create Heck Cattle.
+
+Heck Cattle: Not actually that similar to real world heck cattle. They drop twice as much meat and hide as a normal cow.
+
+Zebu: Bred rarely from Aurochsen, these cattle are sortof... unusual. https://en.wikipedia.org/wiki/Zebu
+
+Duck: Waterfowl found in swamps and rivers, they drop feathers, meat, and eggs.
+
+Quail: [WIP]
 
 (Perhaps more mobs will be added to this later, but, for now, this is good enough)
 
