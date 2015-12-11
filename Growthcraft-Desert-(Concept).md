@@ -4,6 +4,8 @@ Note: This page will be merged with Agave later.
 
 Prickly pears: A cactus found in deserts naturally, its leaves can be cooked as a vegetable, and its fruit are edible, and can be fermented into Colonche. If Entomophagy is installed, the leaves can be used to farm Cochineal bugs, which are used for red dye. It can grow in sand, dirt and grass.
 
+Prickly Pear leaves: These can be harvested from young growth on a prickly pear plant using a set of shears. If you try it with your hands, you will take damage. The leaves can then be steamed in a furnace for food.
+
 Ocotillo: A plant found in deserts, the stems can be dried to be made into sticks, and the flowers are edible. The flowers can also be turned into regeneration potions. The plant is propagated via cuttings.
 
 Cactus juice: Made by squeezing cacti in a presser, it can be fermented into Colonche. Or ingested on its own. Creating cactus juice has a chance of outputting cactus green dye.
