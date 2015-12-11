@@ -38,6 +38,6 @@ Sorghum: A crop that can be obtained by breaking bushes in deserts, this plant g
 
 # Misc tweaks:
 
-Cacti can be pressed for water, but, not without being processed first. First, you must hack the skin of the plant with a knife, and then only then can you extract water from the meat.
+Cacti can be pressed for water, but, not without being processed first. First, you must hack the skin of the plant off with a knife, and then only then can you extract water from the meat.
 
 [WIP]
