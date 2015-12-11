@@ -48,7 +48,7 @@ Harpoon: A tool crafted from iron, string, gunpowder and flint, this device laun
 
 Lakka: Liqueur made from Cloudberries. Color: 16747597
 
-Refiner: A crude block, used for refining oil from blubber.
+Refiner: A crude block, used for refining oil from blubber. It takes a while to refine oil, but, there are whispers that certain fruit from the nether can speed up the process...
 
 # Misc tweaks:
 
