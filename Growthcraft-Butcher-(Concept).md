@@ -12,9 +12,11 @@ Heck Cattle: Not actually that similar to real world heck cattle. They drop twic
 
 Zebu: Bred rarely from Aurochsen, these cattle are sortof... unusual. https://en.wikipedia.org/wiki/Zebu
 
-Duck: Waterfowl found in swamps and rivers, they drop feathers, meat, and eggs.
+Duck: Waterfowl found in swamps and rivers, they drop feathers and meat. They also lay eggs.
 
-Quail: [WIP]
+Quail: Small gamebirds found in forests, they drop feathers and meat.
+
+Deer: Ungulates found in forests, they drop horn, meat, hide, and fur
 
 (Perhaps more mobs will be added to this later, but, for now, this is good enough)
 
