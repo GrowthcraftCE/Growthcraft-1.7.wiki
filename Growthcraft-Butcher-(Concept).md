@@ -10,7 +10,7 @@ Aurochs: https://en.wikipedia.org/wiki/Aurochs The wild ancestor of the cow. Neu
 
 Heck Cattle: Not actually that similar to real world heck cattle. They drop twice as much meat and hide as a normal cow.
 
-Zebu: Bred rarely from Aurochsen, these cattle are sortof... unusual. https://en.wikipedia.org/wiki/Zebu
+Zebu: Bred rarely from Aurochsen, these cattle are sortof... unusual. They can be used as pack animals to carry goods, and drop meat, leather and hide. https://en.wikipedia.org/wiki/Zebu
 
 Duck: Waterfowl found in swamps and rivers, they drop feathers and meat. They also lay eggs.
 
