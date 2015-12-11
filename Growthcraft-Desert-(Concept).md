@@ -36,4 +36,8 @@ Agave: See the agave page. https://github.com/GrowthcraftCE/Growthcraft-1.7/wiki
 
 Sorghum: A crop that can be obtained by breaking bushes in deserts, this plant grows as tall as sugar cane, but, must be cultivated like any other crop. Their stalks can be turned into sugar, and can be made into two beverages. Sorghum Beer (created by fermenting it like any other beverage) and Baijiu, which must be distilled. They can also be made into flour, and pair well with the granary module.
 
+# Misc tweaks:
+
+Cacti can be pressed for water, but, not without being processed first. First, you must hack the skin of the plant with a knife, and then only then can you extract water from the meat.
+
 [WIP]
