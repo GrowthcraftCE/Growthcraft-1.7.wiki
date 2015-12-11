@@ -2,11 +2,11 @@
 
 This mod adds some new content to the animal aspect of farming. For one thing, there is the introduction of several new mobs.
 
-First off, we have the goat. They are found in mountains, and can be milked. They will attack when attacked, however. They can be bred with any plant. They also drop chevon when killed.
+Turkey: A plump gamebird with a distinctive wattle. Drops meat and feathers. Found in temperate forests, and can be bred and tamed with seeds.
 
-We also have the camel, a desert-dwelling inhabitant. The camel can be saddled, and ridden across the desert, not unlike a horse. They may also be milked, and can be bred in a fashion similar to horses. However, unlike horses, the young will eat any plant-based material.
+Boar: A wild pig. Fairly aggressive, and drops pork and hide. Cannot be tamed easily.
 
-And finally, we have the turkey. They can be bred with seeds, and are very common in forests. They drop meat and feathers when killed.
+Aurochs: https://en.wikipedia.org/wiki/Aurochs The wild ancestor of the cow. Neutral until attacked, and deals armor-piercing damage. Drops meat and hide.
 
 (Perhaps more mobs will be added to this later, but, for now, this is good enough)
 
