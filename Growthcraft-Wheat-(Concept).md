@@ -18,4 +18,6 @@ Grim Reaper's Scythe: Yet another Easter egg. Created by naming a scythe "Grim R
 
 Corn: Also known as maize, this crop grows two blocks tall, and is used to make various food items, such as cornbread. It can be ground up into flour in the gristmill. It can be turned into moonshine in the distillery.
 
+Sorghum: A crop that can be obtained by breaking bushes in deserts, this plant grows as tall as sugar cane, but, must be cultivated like any other crop. Their stalks can be turned into sugar, and can be made into two beverages. Sorghum Beer (created by fermenting it like any other beverage) and Baijiu, which must be distilled. They can also be made into flour using the girstmill.
+
 [WIP]
