@@ -36,8 +36,6 @@ Miracinonyx: https://en.wikipedia.org/wiki/American_cheetah A large, cheetah-lik
 
 Agave: See the agave page. https://github.com/GrowthcraftCE/Growthcraft-1.7/wiki/Growthcraft-Agave-(Concept)
 
-Sorghum: A crop that can be obtained by breaking bushes in deserts, this plant grows as tall as sugar cane, but, must be cultivated like any other crop. Their stalks can be turned into sugar, and can be made into two beverages. Sorghum Beer (created by fermenting it like any other beverage) and Baijiu, which must be distilled. They can also be made into flour, and pair well with the granary module.
-
 Aloe: A fleshy succulent found growing rarely in deserts. Aloe plants grow in a fashion similar to agave. When the plant grows, dead leaves accumulate around the base. New plants, called "pups", will grow around the base. It grows rather slowly, but, can be harvested for multiple products. For one thing, dead leaves can be used to make straw, and made into string. Live leaves can be eaten, though have a chance of inflicting nausea. They can be brewed into weak regeneration potions. They can also be pressed for a juice that can be applied to any food to have a chance of giving it a small regeneration buff.
 
 # Misc tweaks:
