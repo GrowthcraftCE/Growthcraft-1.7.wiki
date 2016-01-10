@@ -57,7 +57,13 @@ FluidStackSchema {
   "amount": Integer
 }
 
+// 2.4.1
 ResidueSchema extends ItemKeySchema {
+  "pomace": Float
+}
+
+// 2.4.0
+ResidueSchema extends ItemStackSchema {
   "pomace": Float
 }
 ```
