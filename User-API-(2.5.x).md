@@ -202,9 +202,7 @@ UserFermentingRecipe {
 ## Heat Sources
 Heat sources may be added via the `$GRC_CONFIG/cellar/heatsources.json`
 
-The JSON structure is `Array<UserHeatSourceEntry>`
-
-[UserHeatSourceEntry](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/heatsource/UserHeatSources.java) 
+The JSON structure is [UserHeatSourceEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/heatsource/user/UserHeatSourceEntries.java) 
 
 ```
 UserHeatSourceEntry {
@@ -214,6 +212,11 @@ UserHeatSourceEntry {
   "states": Map<Integer, Float> { 
     "metadata": Float
   }
+}
+
+UserHeatSourceEntries {
+  "comment": String,
+  "data": Array<UserHeatSourceEntry>
 }
 ```
 
@@ -229,32 +232,46 @@ Due to the JSON format, all keys must be `Strings`, and so metadata is written a
 ```
 
 ### Example
-As of this writing (2015/11/21) the default entries are:
+As of this writing (2016/01/30) the default entries are:
 
 ```json
-[
-  {
-    "mod_id": "minecraft",
-    "block_name": "fire",
-    "states": {
-      "32767": 1.0
+{
+  "comment": "",
+  "data": [
+    {
+      "comment": "Fire!",
+      "mod_id": "minecraft",
+      "block_name": "fire",
+      "states": {
+        "32767": 1.0
+      }
+    },
+    {
+      "comment": "We need to register both states of lava, this when its flowing",
+      "mod_id": "minecraft",
+      "block_name": "flowing_lava",
+      "states": {
+        "32767": 0.7
+      }
+    },
+    {
+      "comment": "And when its a still pool.",
+      "mod_id": "minecraft",
+      "block_name": "lava",
+      "states": {
+        "32767": 0.7
+      }
+    },
+    {
+      "comment": "This is Nitor.",
+      "mod_id": "Thaumcraft",
+      "block_name": "blockAiry",
+      "states": {
+        "1": 1.0
+      }
     }
-  },
-  {
-    "mod_id": "minecraft",
-    "block_name": "flowing_lava",
-    "states": {
-      "32767": 0.7
-    }
-  },
-  {
-    "mod_id": "minecraft",
-    "block_name": "lava",
-    "states": {
-      "32767": 0.7
-    }
-  }
-]
+  ]
+}
 ```
 
 ## Pressing Recipes
