@@ -6,9 +6,13 @@ If you would like to have a change to your modpack link, name, etc. Please open 
 Any permission requests should also attract an issue.
 
 ## Named
+* [The Feed the Creeper Pack](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/196)
+  
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/196)
+
 * [EnderGrowth](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/185)
 
-  Reques [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/185)
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/185)
 
 * [Botanic Adventures](http://sandbox.devnull.name/minecraft/MCUpdater/botanicadv/dev-mods.html)
 
