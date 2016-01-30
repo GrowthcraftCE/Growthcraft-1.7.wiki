@@ -373,6 +373,7 @@ UserFishTrapEntries {
 ```
 
 ### Example
+```json
 {
   "comment": "",
   "data": [
@@ -420,3 +421,4 @@ UserFishTrapEntries {
     },
   ]
 }
+```
