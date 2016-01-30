@@ -1,23 +1,35 @@
-This section will explain how to use the User JSON api to define recipes or curve the behaviour of growthcraft beyond the basic configuration options provided.
+This section displays the current Schemas for the User API (2.5.x) series.
+If you found an error or would like to make suggestions on how to improve the document, please open an issue.
 
-# TOC
+> # TOC
+## General Information
 * [Troubleshoot](#troubleshoot)
 * [Timing](#timing)
 * [Common Schemas](#common-schemas)
 * [Item Key Schemas](#item-key-schemas)
+>
+## Bees APIs
+* [Bees Entries](#bees-entries)
+* [Flowers Entries](#flowers-entries)
+>
+## Cellar APIs
 * [Brewing Recipes](#brewing-recipes)
 * [Fermenting Recipes](#fermenting-recipes)
 * [Heat Sources](#heat-sources)
 * [Pressing Recipes](#pressing-recipes)
 * [Yeast Generation](#yeast-generation)
+>
+## Fishtrap APIs
 * [Fish Trap Entries](#fish-trap-entries)
 
+## Introduction
 From here on, basic understanding of how to write JSON files is needed, if you have no idea what JSON is, you probably shouldn't be reading this yet.
 
-From this point on `$MINECRAFT` will refer to your minecraft installation directory (normally `~/.minecraft` for *nix users, and `%APPDATA%\.minecraft` for Windows)
+From this point on `$MINECRAFT` will refer to your minecraft installation directory (normally `~/.minecraft` for *nix users, and `%APPDATA%\.minecraft` for Windows).
+
 `$CONFIG` will refer to `$MINECRAFT/config`, and `$GRC_CONFIG` will refer to `$CONFIG/growthcraft`
 
-All paths will use UNIX, `/` instead of Windows `\`, because 2 out of 3 OSes are UNIX based, so `(⌐■_■) Deal With It™`
+All paths will be referred to using use UNIX, `/` instead of Windows `\`.
 
 ## Troubleshoot
 If Growthcraft does strange things, or you feel something is missing, try removing the json config files and allow Growthcraft to rebuild them, then re-apply your edits and test again.
@@ -33,6 +45,13 @@ And no, we won't "catch" these errors, deal with them like decent users.
 Throughout this document, you will encounter certain common schemas types:
 
 ```
+BlockKeySchema { 
+  "comment": String,
+  "mod_id": String,
+  "name": String,
+  "meta": Integer
+}
+
 ItemStackSchema { 
   "comment": String,
   "mod_id": String,
@@ -105,15 +124,95 @@ If you want, you can specify both, all items found will be registered for the re
 }
 ```
 
+
+## Bees Entries
+Valid Bee Box Bees may be added via the `$GRC_CONFIG/bees/bees.json`
+
+The JSON structure is [UserBeesEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/bees/user/UserBeesEntries.java) 
+
+```
+UserBeeEntry {
+  "comment": String,
+  "item": ItemKeySchema
+}
+
+UserBeesEntries {
+  "comment": String,
+  "data": Array<UserBeeEntry>
+}
+```
+
+### Example
+
+```json
+{
+  "comment": "",
+  "data": [
+    {
+      "comment": "Growthcraft's default bee",
+      "item": {
+        "comment": "Bee",
+        "mod_id": "Growthcraft|Bees",
+        "name": "grc.bee",
+        "amount": 1,
+        "meta": 0
+      }
+    }
+  ]
+}
+```
+
+## Flowers Entries
+Valid Bee Box flowers may be added via the `$GRC_CONFIG/bees/flowers.json`
+
+The JSON structure is [UserFlowersEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/bees/user/UserFlowersEntries.java) 
+
+```
+UserFlowerEntry {
+  "comment": String,
+  "block": BlockKeySchema
+}
+
+UserFlowersEntries {
+  "comment": String,
+  "data": Array<UserFlowerEntry>
+}
+```
+
+### Example
+
+```json
+{
+  "comment": "",
+  "data": [
+    {
+      "comment": "",
+      "block": {
+        "comment": "tile.flower2.name",
+        "mod_id": "minecraft",
+        "name": "red_flower",
+        "meta": 32767
+      }
+    },
+    {
+      "comment": "",
+      "block": {
+        "comment": "tile.flower1.name",
+        "mod_id": "minecraft",
+        "name": "yellow_flower",
+        "meta": 32767
+      }
+    }
+  ]
+}
+```
+
 ## Brewing Recipes
 Brewing Recipes may be added via the `$GRC_CONFIG/cellar/brewing.json`
 
 The JSON structure is `Array<UserBrewingRecipe>`
 
 [UserBrewingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/brewing/UserBrewingRecipes.java) 
-
-~~**NOTE** The `input_fluid` amount is ignored and only the `output_fluid` amount is used.~~
-As of the latest commits to development, this is no longer valid, `input_fluid` amount can vary from the `output_fluid` amount
 
 ```
 UserBrewingRecipe {
