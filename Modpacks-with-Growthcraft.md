@@ -6,6 +6,10 @@ If you would like to have a change to your modpack link, name, etc. Please open 
 Any permission requests should also attract an issue.
 
 ## Named
+* [Spilled Juice](https://www.atlauncher.com/pack/SpilledJuice)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/199)
+
 * [The Feed the Creeper Pack](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/196)
   
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/196)
