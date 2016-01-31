@@ -210,9 +210,7 @@ UserFlowersEntries {
 ## Brewing Recipes
 Brewing Recipes may be added via the `$GRC_CONFIG/cellar/brewing.json`
 
-The JSON structure is `Array<UserBrewingRecipe>`
-
-[UserBrewingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/brewing/UserBrewingRecipes.java) 
+The JSON structure is [UserBrewingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/brewing/user/UserBrewingRecipes.java) 
 
 ```
 UserBrewingRecipe {
@@ -222,6 +220,11 @@ UserBrewingRecipe {
   "output_fluid": FluidStackSchema,
   "residue": ResidueSchema,
   "time": Integer
+}
+
+UserBrewingRecipes {
+  "comment": String,
+  "data": Array<UserBrewingRecipe>
 }
 ```
 
@@ -259,9 +262,7 @@ UserBrewingRecipe {
 ## Fermenting Recipes
 Fermenting Recipes may be added via the `$GRC_CONFIG/cellar/fermenting.json`
 
-The JSON structure is `Array<UserFermentingRecipe>`
-
-[UserFermentingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/fermenting/UserFermentingRecipes.java) 
+The JSON structure is [UserFermentingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/fermenting/user/UserFermentingRecipes.java) 
 
 **Note** Fermenting recipes will **IGNORE** any fluid `amount` specified. unless you specified zero, in which case the behaviour is undefined, to be safe just set it as 1 and leave it be.
 
@@ -272,6 +273,11 @@ UserFermentingRecipe {
   "input_fluid": FluidStackSchema,
   "output_fluid": FluidStackSchema,
   "time": Integer
+}
+
+UserFermentingRecipes {
+  "comment": String,
+  "data": Array<UserFermentingRecipe>
 }
 ```
 
@@ -376,9 +382,7 @@ As of this writing (2016/01/30) the default entries are:
 ## Pressing Recipes
 Pressing Recipes may be added via the `$GRC_CONFIG/cellar/pressing.json`
 
-The JSON structure is `Array<UserPressingRecipe>`
-
-[UserPressingRecipe](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/pressing/UserPressingRecipes.java) 
+The JSON structure is [UserPressingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/pressing/user/UserPressingRecipes.java) 
 
 ```
 UserPressingRecipe {
@@ -387,6 +391,11 @@ UserPressingRecipe {
   "fluid": FluidStackSchema,
   "time": Integer,
   "residue": ResidueSchema
+}
+
+UserPressingRecipes {
+  "comment": String,
+  "data": Array<UserPressingRecipe>
 }
 ```
 
@@ -418,15 +427,19 @@ UserPressingRecipe {
 
 Yeast items can be registered to biomes via the `$GRC_CONFIG/cellar/yeast.json`
 
-The JSON structure is `Array<UserYeastEntry>`
-
-[UserYeastEntry](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/fermenting/UserYeastEntries.java) 
+The JSON structure is [UserYeastEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/yeast/user/UserYeastEntries.java) 
 
 ```
 UserYeastEntry {
   "comment": String,
   "item": ItemKeySchema,
-  "biomes": Array<String>
+  "biome_types": Array<String>,
+  "biome_names": Array<String>
+}
+
+UserYeastEntries {
+  "comment": String,
+  "data": Array<UserYeastEntry>
 }
 ```
 
