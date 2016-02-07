@@ -2,7 +2,8 @@
 So, Growthcraft isn't working correctly for you?
 This guide here will help you with some frequent problems that arise.
 
-## java.lang.NoSuchMethodError: net.minecraft.item.ItemStack.getItem()Lnet/minecraft/item/Item; Or similar
+## NoSuchMethodErrors
+java.lang.NoSuchMethodError: net.minecraft.item.ItemStack.getItem()Lnet/minecraft/item/Item; Or similar
 
 Question, are you using the individual jars?
 If your answer is YES, remove the API jar. It's already included in the core.
