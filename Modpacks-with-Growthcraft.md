@@ -5,6 +5,11 @@ If you would like to have a change to your modpack link, name, etc. Please open 
 
 Any permission requests should also attract an issue.
 
+If you received a in your issue:
+![Growthcraft Approved Modpack](https://raw.githubusercontent.com/GrowthcraftCE/Growthcraft-DesignDocs/master/imgs/GC_Modpack_Approved_128.png), or written permission.
+
+Then your modpack has been approved, and will be added to the list below.
+
 ## Named
 * [Bevo's Tech Pack Reborn](https://www.atlauncher.com/pack/BevosTechPack)
 
