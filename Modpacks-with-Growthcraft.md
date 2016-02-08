@@ -6,6 +6,10 @@ If you would like to have a change to your modpack link, name, etc. Please open 
 Any permission requests should also attract an issue.
 
 ## Named
+* [Bevo's Tech Pack Reborn](https://www.atlauncher.com/pack/BevosTechPack)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/203)
+
 * [Spilled Juice](https://www.atlauncher.com/pack/SpilledJuice)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/199)
