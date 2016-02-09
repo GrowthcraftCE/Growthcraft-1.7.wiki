@@ -17,3 +17,8 @@ gradle build
 ```
 
 This short guide assumes you're familiar with mod development, that way we don't have to explain what ForgeGradle commands to run.
+
+**Note** The regular build process will ONLY produce *complete* jars, not the modular versions.
+
+The modular jars are recreated from the *complete* jar via a [ruby script](https://github.com/GrowthcraftCE/Growthcraft-1.7/blob/development/tools/split_jars.rb).
+If you are a good at gradle and would like to fix that, that would be swell and well appreciated.
