@@ -3,14 +3,15 @@ All modpacks list here have been granted permission, and their links will will l
 
 If you would like to have a change to your modpack link, name, etc. Please open an [issue](https://github.com/Alatyami/Growthcraft-1.7/issues), it will be fixed. 
 
-Any permission requests should also attract an issue.
+Any permission requests should also attract an [issue](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues).
 
 If you received a in your issue:
 ![Growthcraft Approved Modpack](https://raw.githubusercontent.com/GrowthcraftCE/Growthcraft-DesignDocs/master/imgs/GC_Modpack_Approved_128.png), or written permission.
 
 Then your modpack has been approved, and will be added to the list below.
 
-## Named
+## Modpacks
+### Named
 * [Bevo's Tech Pack Reborn](https://www.atlauncher.com/pack/BevosTechPack)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/203)
@@ -67,7 +68,7 @@ Then your modpack has been approved, and will be added to the list below.
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/62)
 
-## * Names are Unknown, they will be listed by Author
+### * Names are Unknown, they will be listed by Author
 * [Ravin890](https://docs.google.com/spreadsheets/d/1hjUU7aHuc1bl9mysIfQtMYFeeV4WHuyOOSeQeAJAxfs/edit?usp=sharing)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/204)
@@ -79,3 +80,11 @@ Then your modpack has been approved, and will be added to the list below.
 * [spannerman79](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/57)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/57)
+
+
+
+## Your modpack has been approved
+If you are just reading this, then ignore it.
+If you were linked to this, then it applies to you :)
+
+Permission is hereby granted for you to use Growthcraft in your modpack, if you have any trouble, issues or general questions feel free to open an issue here on [github](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues), or leave us a message in the #Growthcraft irc channel on esper.net
