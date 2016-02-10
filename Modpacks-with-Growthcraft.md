@@ -68,6 +68,10 @@ Then your modpack has been approved, and will be added to the list below.
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/62)
 
 ## * Names are Unknown, they will be listed by Author
+* [Ravin890](https://docs.google.com/spreadsheets/d/1hjUU7aHuc1bl9mysIfQtMYFeeV4WHuyOOSeQeAJAxfs/edit?usp=sharing)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/204)
+
 * [Cealian](http://pastebin.com/N2Jw70gw)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/83)
