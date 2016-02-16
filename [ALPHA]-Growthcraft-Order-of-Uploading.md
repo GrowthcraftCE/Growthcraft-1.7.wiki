@@ -1,4 +1,4 @@
-Alpha is just a grecian numeral.
+Alpha is just a Grecian letter.
 
 However, this should be important for future reference, on how to upload this to curse.
 
