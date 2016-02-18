@@ -170,6 +170,7 @@ The JSON structure is [UserFlowersEntries](https://github.com/Alatyami/Growthcra
 ```
 UserFlowerEntry {
   "comment": String,
+  "entry_type": String,
   "block": BlockKeySchema
 }
 
@@ -179,6 +180,9 @@ UserFlowersEntries {
 }
 ```
 
+**Note** Flower entries have a `entry_type` field, this is used to control the type of Flower block registered,
+whether it be `"generic"` (uses canPlaceBlockAt to determine if the flower can be placed), OR `"forced"`, in which the block goes through common block placement checks, but never relies on the `canPlaceBlockAt` behaviour, use this entry_type for flowers from BiomesOPlenty or other mods where the flowers cannot be placed under normal circumstances. Please use `"forced"` with caution, as it can cause odd behavior with some flowers.
+
 ### Example
 
 ```json
@@ -187,6 +191,7 @@ UserFlowersEntries {
   "data": [
     {
       "comment": "",
+      "entry_type": "generic",
       "block": {
         "comment": "tile.flower2.name",
         "mod_id": "minecraft",
@@ -196,6 +201,7 @@ UserFlowersEntries {
     },
     {
       "comment": "",
+      "entry_type": "generic",
       "block": {
         "comment": "tile.flower1.name",
         "mod_id": "minecraft",
