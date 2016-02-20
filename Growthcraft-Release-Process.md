@@ -20,3 +20,9 @@ After all of the pull requests have been merged into the development branch, the
 
 ###Producing a Stable Release
 
+Tag the release. This is needed so the Travis-CI can push the artifacts back to github and place it into the correct release notes page.
+
+###Uploading to Curse Forge
+
+1. Upload the growthcraft-[version]-bundled.jar first.
+2. Then Upload the growthcraft-[version]-complete.jar.
