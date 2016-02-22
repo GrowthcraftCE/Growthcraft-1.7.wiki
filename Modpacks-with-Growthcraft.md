@@ -12,6 +12,10 @@ Then your modpack has been approved, and will be added to the list below.
 
 ## Modpacks
 ### Named
+* [PWoT Island](https://docs.google.com/spreadsheets/d/15rsN8NmqyhcXAgpQGiodSIXNMClqJcuvaCz6PSZBkcI/edit#gid=0)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/211)
+
 * [Bevo's Tech Pack Reborn](https://www.atlauncher.com/pack/BevosTechPack)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/203)
