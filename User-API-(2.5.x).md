@@ -24,6 +24,10 @@ If you found an error or would like to make suggestions on how to improve the do
 >
 ## Milk APIs
 * [Butter Churn Recipes](#butter-churn-recipes)
+>
+## Milk APIs
+* [Butter Churn Recipes](#butter-churn-recipes)
+
 
 ## Introduction
 From here on, basic understanding of how to write JSON files is needed, if you have no idea what JSON is, you probably shouldn't be reading this yet.
@@ -557,6 +561,57 @@ UserFishTrapEntries {
       "damage_variance": 0.0,
       "enchanted": false
     },
+  ]
+}
+```
+
+
+## Butter Churn Recipes
+Fish Trap entries can be registered via the `$GRC_CONFIG/milk/churn_recipes.json`
+
+The JSON structure is [UserChurnRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/milk/churn/user/UserChurnRecipes.java) 
+
+```
+UserChurnRecipe {
+  "comment": String,
+  "input_fluid": FluidStackSchema,
+  "output_fluid": FluidStackSchema,
+  "output_item": ItemKeySchema,
+  "churns": Integer
+}
+
+UserChurnRecipes {
+  "comment": String,
+  "data": Array<UserChurnRecipe>
+}
+```
+
+### Example
+```json
+{
+  "comment": "",
+  "data": [
+    {
+      "comment": "",
+      "input_fluid": {
+        "comment": "Cream",
+        "name": "grcmilk.cream",
+        "amount": 1000
+      },
+      "output_fluid": {
+        "comment": "Butter Milk",
+        "name": "grcmilk.buttermilk",
+        "amount": 500
+      },
+      "output_item": {
+        "comment": "Butter (Unsalted)",
+        "mod_id": "Growthcraft|Milk",
+        "name": "grcmilk.Butter",
+        "amount": 2,
+        "meta": 0
+      },
+      "churns": 16
+    }
   ]
 }
 ```
