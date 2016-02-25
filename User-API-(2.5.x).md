@@ -21,6 +21,9 @@ If you found an error or would like to make suggestions on how to improve the do
 >
 ## Fishtrap APIs
 * [Fish Trap Entries](#fish-trap-entries)
+>
+## Milk APIs
+* [Butter Churn Recipes](#butter-churn-recipes)
 
 ## Introduction
 From here on, basic understanding of how to write JSON files is needed, if you have no idea what JSON is, you probably shouldn't be reading this yet.
