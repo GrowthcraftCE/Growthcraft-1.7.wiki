@@ -18,13 +18,10 @@ If you found an error or would like to make suggestions on how to improve the do
 * [Heat Sources](#heat-sources)
 * [Pressing Recipes](#pressing-recipes)
 * [Yeast Generation](#yeast-generation)
- 
+
 ## Fishtrap APIs
 * [Fish Trap Entries](#fish-trap-entries)
- 
-## Milk APIs
-* [Butter Churn Recipes](#butter-churn-recipes)
- 
+
 ## Milk APIs
 * [Butter Churn Recipes](#butter-churn-recipes)
 
@@ -52,14 +49,14 @@ And no, we won't "catch" these errors, deal with them like decent users.
 Throughout this document, you will encounter certain common schemas types:
 
 ```
-BlockKeySchema { 
+BlockKeySchema {
   "comment": String,
   "mod_id": String,
   "name": String,
   "meta": Integer
 }
 
-ItemStackSchema { 
+ItemStackSchema {
   "comment": String,
   "mod_id": String,
   "name": String,
@@ -135,7 +132,7 @@ If you want, you can specify both, all items found will be registered for the re
 ## Bees Entries
 Valid Bee Box Bees may be added via the `$GRC_CONFIG/bees/bees.json`
 
-The JSON structure is [UserBeesEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/bees/user/UserBeesEntries.java) 
+The JSON structure is [UserBeesEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/bees/user/UserBeesEntries.java)
 
 ```
 UserBeeEntry {
@@ -172,7 +169,7 @@ UserBeesEntries {
 ## Flowers Entries
 Valid Bee Box flowers may be added via the `$GRC_CONFIG/bees/flowers.json`
 
-The JSON structure is [UserFlowersEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/bees/user/UserFlowersEntries.java) 
+The JSON structure is [UserFlowersEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/bees/user/UserFlowersEntries.java)
 
 ```
 UserFlowerEntry {
@@ -223,7 +220,7 @@ whether it be `"generic"` (uses canPlaceBlockAt to determine if the flower can b
 ## Brewing Recipes
 Brewing Recipes may be added via the `$GRC_CONFIG/cellar/brewing.json`
 
-The JSON structure is [UserBrewingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/brewing/user/UserBrewingRecipes.java) 
+The JSON structure is [UserBrewingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/brewing/user/UserBrewingRecipes.java)
 
 ```
 UserBrewingRecipe {
@@ -260,7 +257,7 @@ UserBrewingRecipes {
       "name": "grc.sake0",
       "amount": 20
     },
-    "residue": { 
+    "residue": {
       "mod_id": "minecraft",
       "name": "dye",
       "amount": 1,
@@ -275,7 +272,7 @@ UserBrewingRecipes {
 ## Fermenting Recipes
 Fermenting Recipes may be added via the `$GRC_CONFIG/cellar/fermenting.json`
 
-The JSON structure is [UserFermentingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/fermenting/user/UserFermentingRecipes.java) 
+The JSON structure is [UserFermentingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/fermenting/user/UserFermentingRecipes.java)
 
 **Note** Fermenting recipes will **IGNORE** any fluid `amount` specified. unless you specified zero, in which case the behaviour is undefined, to be safe just set it as 1 and leave it be.
 
@@ -320,14 +317,14 @@ UserFermentingRecipes {
 ## Heat Sources
 Heat sources may be added via the `$GRC_CONFIG/cellar/heatsources.json`
 
-The JSON structure is [UserHeatSourceEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/heatsource/user/UserHeatSourceEntries.java) 
+The JSON structure is [UserHeatSourceEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/heatsource/user/UserHeatSourceEntries.java)
 
 ```
 UserHeatSourceEntry {
   "comment": String,
   "mod_id": String,
   "block_name": String,
-  "states": Map<Integer, Float> { 
+  "states": Map<Integer, Float> {
     "metadata": Float
   }
 }
@@ -395,7 +392,7 @@ As of this writing (2016/01/30) the default entries are:
 ## Pressing Recipes
 Pressing Recipes may be added via the `$GRC_CONFIG/cellar/pressing.json`
 
-The JSON structure is [UserPressingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/pressing/user/UserPressingRecipes.java) 
+The JSON structure is [UserPressingRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/pressing/user/UserPressingRecipes.java)
 
 ```
 UserPressingRecipe {
@@ -425,7 +422,7 @@ UserPressingRecipes {
     },
     "fluid": { "name": "grc.appleCider0", "amount": 40 },
     "time": 40,
-    "residue": { 
+    "residue": {
       "mod_id": "minecraft",
       "name": "dye",
       "amount": 1,
@@ -440,7 +437,7 @@ UserPressingRecipes {
 
 Yeast items can be registered to biomes via the `$GRC_CONFIG/cellar/yeast.json`
 
-The JSON structure is [UserYeastEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/yeast/user/UserYeastEntries.java) 
+The JSON structure is [UserYeastEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/yeast/user/UserYeastEntries.java)
 
 ```
 UserYeastEntry {
@@ -497,7 +494,7 @@ As of (2015/11/21), these are the default entries
 
 Fish Trap entries can be registered via the `$GRC_CONFIG/fishtrap/entries.json`
 
-The JSON structure is [UserFishTrapEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/fishtrap/user/UserFishTrapEntries.java) 
+The JSON structure is [UserFishTrapEntries](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/fishtrap/user/UserFishTrapEntries.java)
 
 ```
 UserFishTrapEntry {
@@ -569,7 +566,7 @@ UserFishTrapEntries {
 ## Butter Churn Recipes
 Fish Trap entries can be registered via the `$GRC_CONFIG/milk/churn_recipes.json`
 
-The JSON structure is [UserChurnRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/milk/churn/user/UserChurnRecipes.java) 
+The JSON structure is [UserChurnRecipes](https://github.com/Alatyami/Growthcraft-1.7/blob/development/src/java/growthcraft/api/milk/churn/user/UserChurnRecipes.java)
 
 ```
 UserChurnRecipe {
