@@ -1,30 +1,30 @@
 This section displays the current Schemas for the User API (2.5.x) series.
 If you found an error or would like to make suggestions on how to improve the document, please open an issue.
 
-> # TOC
+# TOC
 ## General Information
 * [Troubleshoot](#troubleshoot)
 * [Timing](#timing)
 * [Common Schemas](#common-schemas)
 * [Item Key Schemas](#item-key-schemas)
->
+
 ## Bees APIs
 * [Bees Entries](#bees-entries)
 * [Flowers Entries](#flowers-entries)
->
+
 ## Cellar APIs
 * [Brewing Recipes](#brewing-recipes)
 * [Fermenting Recipes](#fermenting-recipes)
 * [Heat Sources](#heat-sources)
 * [Pressing Recipes](#pressing-recipes)
 * [Yeast Generation](#yeast-generation)
->
+ 
 ## Fishtrap APIs
 * [Fish Trap Entries](#fish-trap-entries)
->
+ 
 ## Milk APIs
 * [Butter Churn Recipes](#butter-churn-recipes)
->
+ 
 ## Milk APIs
 * [Butter Churn Recipes](#butter-churn-recipes)
 
