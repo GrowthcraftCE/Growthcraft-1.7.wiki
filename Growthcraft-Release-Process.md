@@ -22,6 +22,10 @@ After all of the pull requests have been merged into the development branch, the
 
 Tag the release. This is needed so the Travis-CI can push the artifacts back to github and place it into the correct release notes page.
 
+###Test the Release
+
+Using what was produced by Travis-CI and posted to the releases page, test to make sure the that module works.
+
 ###Uploading to Curse Forge
 
 1. Upload the growthcraft-[version]-bundled.jar first.
