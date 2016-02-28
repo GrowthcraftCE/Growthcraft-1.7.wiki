@@ -1,4 +1,4 @@
-#WIP: Growthcraft CE 2.4.x Release Notes
+#WIP: Growthcraft CE 2.5.0 Release Notes
 Release Date: TBD
 
 Commits: xxx
