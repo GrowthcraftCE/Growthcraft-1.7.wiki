@@ -19,6 +19,9 @@ If you found an error or would like to make suggestions on how to improve the do
 * [Pressing Recipes](#pressing-recipes)
 * [Yeast Generation](#yeast-generation)
 
+## Core APIs
+* [Vine Entries](#vine-entries)
+
 ## Fishtrap APIs
 * [Fish Trap Entries](#fish-trap-entries)
 
@@ -488,6 +491,62 @@ As of (2015/11/21), these are the default entries
     "biomes": ["MUSHROOM", "MAGICAL"]
   }
 ]
+```
+
+## Vine Entries
+
+Blocks that are treated as vines in Growthcraft can be defined here, any block defined here will be subject to the vine drop routines (dropping Grape or Hops, etc..)
+
+Vine entries can be registered via the `$GRC_CONFIG/core/vines.json`
+
+The JSON structure is [UserVineEntries](https://github.com/Growthcraft-CE/Growthcraft-1.7/blob/development/src/java/growthcraft/api/core/vines/user/UserVineEntries.java)
+
+```
+UserVineEntry {
+  "comment": String,
+  "block": BlockKeySchema
+}
+
+UserVineEntries {
+  "comment": String,
+  "data": Array<UserVineEntry>
+}
+```
+
+### Example
+```json
+{
+  "comment": "",
+  "data": [
+    {
+      "comment": "Vines",
+      "block": {
+        "comment": "Vines",
+        "mod_id": "minecraft",
+        "name": "vine",
+        "meta": 32767
+      }
+    },
+    {
+      "comment": "",
+      "block": {
+        "comment": "",
+        "mod_id": "BiomesOPlenty",
+        "name": "willow",
+        "meta": 32767
+      }
+    },
+    {
+      "comment": "",
+      "block": {
+        "comment": "",
+        "mod_id": "BiomesOPlenty",
+        "name": "ivy",
+        "meta": 32767
+      }
+    }
+  ]
+}
 ```
 
 ## Fish Trap Entries
