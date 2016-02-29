@@ -20,6 +20,7 @@ If you found an error or would like to make suggestions on how to improve the do
 * [Yeast Generation](#yeast-generation)
 
 ## Core APIs
+* [Fluid Dictionary](#fluid-dictionary)
 * [Vine Entries](#vine-entries)
 
 ## Fishtrap APIs
@@ -491,6 +492,47 @@ As of (2015/11/21), these are the default entries
     "biomes": ["MUSHROOM", "MAGICAL"]
   }
 ]
+```
+
+## Fluid Dictionary
+
+Growthcraft uses a built-in Fluid Dictionary for catergorizing and tagging fluids, user's may also tag external fluids for use in Growthcraft.
+
+Vine entries can be registered via the `$GRC_CONFIG/core/fluid_dictionary.json`
+
+The JSON structure is [UserFluidDictionaryEntries](https://github.com/GrowthcraftCE/Growthcraft-1.7/blob/development/src/java/growthcraft/api/core/fluids/user/UserFluidDictionaryEntries.java)
+
+```
+UserFluidDictionaryEntry {
+  "comment": String,
+  "fluid_name": String,
+  "tags": Array<String>,
+}
+
+UserFluidDictionaryEntries {
+  "comment": String,
+  "data": Array<UserFluidDictionaryEntry>
+}
+```
+
+### Examples
+
+```json
+{
+  "comment": "Example",
+  "data": [
+    {
+      "comment": "Some external Milk",
+      "fluid_name": "other_milk",
+      "tags": ["milk"]
+    },
+    {
+      "comment": "Some external Cider",
+      "fluid_name": "other_cider",
+      "tags": ["cider"]
+    }
+  ]
+}
 ```
 
 ## Vine Entries
