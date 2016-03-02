@@ -18,7 +18,11 @@ Growthcraft Cellar introduces brewery into Minecraft. This Mod allows the player
 |                    |                | 2 - Bayanus Yeast                      |
 |                    |                | 3 - Ethereal Yeast                     |
 |                    |                | 4 - Origin Yeast                       |
-|                    |                |                                        |
+
+#### Water Bag
+
+| Registered Name    | Name           | Sub-Items                              |
+| ------------------ | -------------- | -------------------------------------- |
 | grc.waterBag       | Water Bag      | 0  - Water Bag (White)                 |
 |                    |                | 1  - Water Bag (Orange)                |
 |                    |                | 2  - Water Bag (Magenta)               |
@@ -43,6 +47,13 @@ Growthcraft Cellar introduces brewery into Minecraft. This Mod allows the player
 | Registered Name    | Name           | Sub-Types                              |
 | ------------------ | -------------- | -------------------------------------- |
 | grc.fruitPress     | Fruit Press    |                                        |
+| grc.fruitPresser   | Fruit Presser  |                                        |
 | grc.brewKettle     | Brew Kettle    |                                        |
 | grc.fermentBarrel  | Ferment Barrel |                                        |
 | grc.fermentJar     | Ferment Jar    |                                        |
+
+
+### Structures
+
+#### Tavern
+
