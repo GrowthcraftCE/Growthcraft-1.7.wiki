@@ -43,6 +43,9 @@ Growthcraft Cellar introduces brewery into Minecraft. This Mod allows the player
 
 
 ### Blocks
+#### Fruit Press
+
+By combining five wooden planks, three Iron Ingots, and a piston you can create the Fruit Press. The Fruit Press is used for pressing items into wine or cider.
 
 | Registered Name    | Name           | Sub-Types                              |
 | ------------------ | -------------- | -------------------------------------- |
