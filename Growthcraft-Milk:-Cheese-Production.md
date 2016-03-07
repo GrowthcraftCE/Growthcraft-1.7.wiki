@@ -2,6 +2,8 @@
 
 # Recipes
 
+Salt is produced by taking saltwater from oceanic biomes by using a bucket or bottle, and placing it in a furnace. This will produce a bucket of salt. Salt can then be taken out of the bucket or bottle.
+
 ## Curd Procedure/Recipe:
 
 1. 5 buckets of Milk
