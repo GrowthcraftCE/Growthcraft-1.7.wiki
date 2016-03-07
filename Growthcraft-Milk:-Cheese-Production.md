@@ -24,7 +24,7 @@ All cheese recipes should activate automatically (so put your fancy sword away.)
 1. 1 Salt
 2. 1 Fruit (Apple or Growthcraft Grapes, anything that was registered as foodFuit)
 
-* **Emmentaler**
+* **Emmentaler/Swiss**
 1. 1 Salt
 2. 1 Wheat (cropWheat)
 
