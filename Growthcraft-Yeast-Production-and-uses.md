@@ -14,7 +14,7 @@ Note: Kumis from Milk is currently not on this list, but, it requires one to fer
 
 # Biome-specific yeast types
 
-Lager Yeast - Cold Biomes
-Ethereal Yeast - Magic Biomes
-Origin Yeast - Mushroom Biome
-Brewer's Yeast - All other biomes
+* Lager Yeast - Cold Biomes
+* Ethereal Yeast - Magic Biomes
+* Origin Yeast - Mushroom Biome
+* Brewer's Yeast - All other biomes
