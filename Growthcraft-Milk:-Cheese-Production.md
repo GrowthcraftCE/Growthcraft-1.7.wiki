@@ -16,31 +16,37 @@ Remove Whey from Vat using Bucket
 
 All cheese recipes should activate automatically (so put your fancy sword away.)
 
-Cheddar
+* Cheddar
 
 1 Salt
 1 Orange Dye (dyeOrange) OR 1 Pumpkin
-Gorgonzola
+
+* Gorgonzola
 
 1 Salt
 1 Fruit (Apple or Growthcraft Grapes, anything that was registered as foodFuit)
-Emmentaler
+
+* Emmentaler
 
 1 Salt
 1 Wheat (cropWheat)
-Appenzeller
+
+* Appenzeller
 
 1 Salt
 1 Bucket of Wine (any grape wine will suffice, anything tagged with "wine" via the FluidDictionary), Or 1 Bucket of Cider (any apple cider will suffice, anything tagged with "cider" via the FluidDictionary)
-Asiago
+
+* Asiago
 
 2 Salt
 1 Yellow Dye (dyeYellow)
-Parmesan
+
+* Parmesan
 
 1 Salt
 1 White Dye (dyeWhite)
-Monterey
+
+* Monterey
 
 1 Salt
 1 Red Dye (dyeRed)
