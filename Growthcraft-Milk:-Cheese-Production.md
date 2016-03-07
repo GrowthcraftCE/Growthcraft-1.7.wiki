@@ -4,13 +4,13 @@
 
 ## Curd Procedure/Recipe:
 
-5 buckets of Milk
-1 bottle of Rennet
-1 Starter Culture
-Whack Vat with Sword
-Watch for smoke particles
-Should turn into curds
-Remove Whey from Vat using Bucket
+1. 5 buckets of Milk
+1. 1 bottle of Rennet
+1. 1 Starter Culture
+1. Whack Vat with Sword
+1. Watch for smoke particles
+1. Should turn into curds
+1. Remove Whey from Vat using Bucket
 
 ## Cheese Recipes:
 
