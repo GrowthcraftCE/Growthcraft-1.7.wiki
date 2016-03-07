@@ -1,6 +1,6 @@
 [WIP]
 
-# Recipe:
+# Recipes
 
 ## Curd Procedure/Recipe:
 
