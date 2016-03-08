@@ -10,8 +10,16 @@ If you received a in your issue:
 
 Then your modpack has been approved, and will be added to the list below.
 
+```markdown
+[![Modpack Approved](https://raw.githubusercontent.com/GrowthcraftCE/Growthcraft-DesignDocs/master/imgs/GC_Modpack_Approved_128.png)](https://github.com/GrowthcraftCE/Growthcraft-1.7/wiki/Modpacks-with-Growthcraft#your-modpack-has-been-approved)
+```
+
 ## Modpacks
 ### Named
+* [Into the Otherworld](https://drive.google.com/open?id=1XCMvE9awu5EL51XiPGQLFOHO0VP8P92ybWuuoJUoZ5U)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/237)
+
 * [PWoT Island](https://docs.google.com/spreadsheets/d/15rsN8NmqyhcXAgpQGiodSIXNMClqJcuvaCz6PSZBkcI/edit#gid=0)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/211)
