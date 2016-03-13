@@ -245,32 +245,34 @@ UserBrewingRecipes {
 ### Example
 
 ```json
-[
-  {
-    "item": {
-      "mod_id": "Growthcraft|Rice",
-      "name": "grc.rice",
-      "amount": 1,
-      "meta": 0
-    },
-    "input_fluid": {
-      "name": "water",
-      "amount": 20
-    },
-    "output_fluid": {
-      "name": "grc.sake0",
-      "amount": 20
-    },
-    "residue": {
-      "mod_id": "minecraft",
-      "name": "dye",
-      "amount": 1,
-      "meta": 15,
-      "pomace": 0.3
-    },
-    "time": 20
-  }
-]
+{
+  "comment": "",
+  "data": [
+    {
+      "comment": "",
+      "item": {
+        "comment": "Brewers Yeast",
+        "mod_id": "Growthcraft|Cellar",
+        "name": "grc.yeast",
+        "amount": 1,
+        "meta": 0
+      },
+      "input_fluid": {
+        "comment": "Mead",
+        "name": "grc.honeymead0",
+        "amount": 1
+      },
+      "output_fluid": {
+        "comment": "Mead",
+        "name": "grc.honeymead1",
+        "amount": 1
+      },
+      "time": 24000
+    }
+  ]
+}
+```
+
 ```
 
 ## Fermenting Recipes
@@ -299,22 +301,27 @@ UserFermentingRecipes {
 
 ```json
 {
-  "item": {
-    "comment": "Brewers Yeast",
-    "mod_id": "Growthcraft|Cellar",
-    "name": "grc.yeast",
-    "meta": 0,
-    "amount": 1
-  },
-  "input_fluid": {
-    "name": "grc.sake0",
-    "amount": 1
-  },
-  "output_fluid": {
-    "name": "grc.sake1",
-    "amount": 1
-  },
-  "time": 12000
+  "comment": "",
+  "data": [
+    {
+      "item": {
+        "comment": "Brewers Yeast",
+        "mod_id": "Growthcraft|Cellar",
+        "name": "grc.yeast",
+        "meta": 0,
+        "amount": 1
+      },
+      "input_fluid": {
+        "name": "grc.sake0",
+        "amount": 1
+      },
+      "output_fluid": {
+        "name": "grc.sake1",
+        "amount": 1
+      },
+      "time": 12000
+    }
+  ]
 }
 ```
 
@@ -416,25 +423,28 @@ UserPressingRecipes {
 ### Example
 
 ```json
-[
-  {
-    "item": {
-       "mod_id": "minecraft",
-       "name": "apple",
-       "amount": 1,
-       "meta": 0
-    },
-    "fluid": { "name": "grc.appleCider0", "amount": 40 },
-    "time": 40,
-    "residue": {
-      "mod_id": "minecraft",
-      "name": "dye",
-      "amount": 1,
-      "meta": 15,
-      "pomace": 0.3
-    },
-  }
-]
+{
+  "comment": "",
+  "data": [
+    {
+      "item": {
+         "mod_id": "minecraft",
+         "name": "apple",
+         "amount": 1,
+         "meta": 0
+      },
+      "fluid": { "name": "grc.appleCider0", "amount": 40 },
+      "time": 40,
+      "residue": {
+        "mod_id": "minecraft",
+        "name": "dye",
+        "amount": 1,
+        "meta": 15,
+        "pomace": 0.3
+      },
+    }
+  ]
+}
 ```
 
 ## Yeast Generation
@@ -460,38 +470,42 @@ UserYeastEntries {
 ### Example
 
 As of (2015/11/21), these are the default entries
+
 ```json
-[
-  {
-    "item": {
-      "mod_id": "Growthcraft|Cellar",
-      "name": "grc.yeast",
-      "amount": 1,
-      "meta": 0
+{
+  "comment": "",
+  "data": [
+    {
+      "item": {
+        "mod_id": "Growthcraft|Cellar",
+        "name": "grc.yeast",
+        "amount": 1,
+        "meta": 0
+      },
+      "biomes": ["HOT", "SPARSE", "DENSE", "WET", "DRY", "SAVANNA", "CONIFEROUS", "JUNGLE", "SPOOKY",
+        "DEAD", "LUSH", "NETHER", "END", "OCEAN", "RIVER", "WATER", "MESA", "FOREST", "PLAINS", "MOUNTAIN",
+        "HILLS", "SWAMP", "SANDY", "SNOWY", "WASTELAND", "BEACH", "DESERT", "FROZEN"]
     },
-    "biomes": ["HOT", "SPARSE", "DENSE", "WET", "DRY", "SAVANNA", "CONIFEROUS", "JUNGLE", "SPOOKY",
-      "DEAD", "LUSH", "NETHER", "END", "OCEAN", "RIVER", "WATER", "MESA", "FOREST", "PLAINS", "MOUNTAIN",
-      "HILLS", "SWAMP", "SANDY", "SNOWY", "WASTELAND", "BEACH", "DESERT", "FROZEN"]
-  },
-  {
-    "item": {
-      "mod_id": "Growthcraft|Cellar",
-      "name": "grc.yeast",
-      "amount": 1,
-      "meta": 1
+    {
+      "item": {
+        "mod_id": "Growthcraft|Cellar",
+        "name": "grc.yeast",
+        "amount": 1,
+        "meta": 1
+      },
+      "biomes": ["COLD"]
     },
-    "biomes": ["COLD"]
-  },
-  {
-    "item": {
-      "mod_id": "Growthcraft|Cellar",
-      "name": "grc.yeast",
-      "amount": 1,
-      "meta": 3
-    },
-    "biomes": ["MUSHROOM", "MAGICAL"]
-  }
-]
+    {
+      "item": {
+        "mod_id": "Growthcraft|Cellar",
+        "name": "grc.yeast",
+        "amount": 1,
+        "meta": 3
+      },
+      "biomes": ["MUSHROOM", "MAGICAL"]
+    }
+  ]
+}
 ```
 
 ## Fluid Dictionary
