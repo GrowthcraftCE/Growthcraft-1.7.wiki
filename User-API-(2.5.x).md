@@ -14,6 +14,7 @@ If you found an error or would like to make suggestions on how to improve the do
 
 ## Cellar APIs
 * [Brewing Recipes](#brewing-recipes)
+* [Culturing Recipes](#culture-recipes)
 * [Fermenting Recipes](#fermenting-recipes)
 * [Heat Sources](#heat-sources)
 * [Pressing Recipes](#pressing-recipes)
@@ -273,6 +274,51 @@ UserBrewingRecipes {
 }
 ```
 
+## Culturing Recipes
+Culturing Recipes may be added via the `$GRC_CONFIG/cellar/culturing.json`
+
+The JSON structure is [UserCultureRecipes](https://github.com/GrowthcraftCE/Growthcraft-1.7/blob/development/src/java/growthcraft/api/cellar/culturing/user/UserCultureRecipes.java)
+
+```
+UserCultureRecipe {
+  "comment": String,
+  "input_fluid": FluidStackSchema,
+  "output_item": ItemKeySchema,
+  "required_heat": Float,
+  "time": Integer
+}
+
+UserCultureRecipes {
+  "comment": String,
+  "data": Array<UserCultureRecipe>
+}
+```
+
+### Example
+
+```json
+{
+  "comment": "",
+  "data": [
+    {
+      "comment": "",
+      "output_item": {
+        "comment": "Starter Culture",
+        "mod_id": "Growthcraft|Milk",
+        "name": "grcmilk.StarterCulture",
+        "amount": 1,
+        "meta": 0
+      },
+      "input_fluid": {
+        "comment": "Skim Milk",
+        "name": "grcmilk.skimmilk",
+        "amount": 250
+      },
+      "required_heat": 0.7,
+      "time": 200
+    }
+  ]
+}
 ```
 
 ## Fermenting Recipes
