@@ -21,4 +21,4 @@ After merge is completed, tag the latest commit to master with the new version.
 
 After Travis-CI build completes, check the release notes for jar's. 
 
-Upload the complete jar to CurseForge.
+Afterwards, upload the bundled build first. Then upload the complete build jar file.
