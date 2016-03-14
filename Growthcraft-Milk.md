@@ -1,12 +1,16 @@
-This module focuses around dairy, and dairy only.
+This module adds a new purpose for Milk.
 
-Kumis: A beverage created by fermenting milk, it has a very low alcohol content, comparable to small beer.
+## Butter Churn
+A device used for the creation of butter.
 
-Butter Churn: A device used for the creation of butter.
+## Kumis
+A beverage created by fermenting milk, it has a very low alcohol content, comparable to small beer.
 
-Butter: Created by putting milk in a churn, and stirring it for a bit, this can be used in a variety of food items.
+##Butter
+Created by putting milk in a churn, and stirring it for a bit, this can be used in a variety of food items.
 
-Cheese: Can be created from milk. However, this is a little bit complicated. First, one must create a cheese vat, and pour milk in it. The cheese vat requires a source of heat. Then, if desired, a starter culture of certain bacteria can be added, to give the cheese certain characteristics. Milk from certain mobs, such as Water Buffalo, can be used to make different forms of cheese. Some cheeses require secondary processes to gain their characteristics.
+##Cheese
+Can be created from milk. However, this is a little bit complicated. First, one must create a cheese vat, and pour milk in it. The cheese vat requires a source of heat. Then, if desired, a starter culture of certain bacteria can be added, to give the cheese certain characteristics. Milk from certain mobs, such as Water Buffalo, can be used to make different forms of cheese. Some cheeses require secondary processes to gain their characteristics.
 
 Cheese vat: A device, used for the creation of cheese.
 
