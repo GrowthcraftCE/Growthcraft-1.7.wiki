@@ -1,3 +1,5 @@
+[[images/rice/grc_rice_logo.png|alt=Growthcraft Rice]]
+
 This module adds a new crop, rice.
 
 #Content:

@@ -1,3 +1,3 @@
-[[images/bamboo/gc_bamboo_logo.png|alt=Growthcraft Bamboo]]
+[[images/bamboo/grc_bamboo_logo.png|alt=Growthcraft Bamboo]]
 
 [WIP]

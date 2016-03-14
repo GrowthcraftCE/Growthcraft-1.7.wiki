@@ -1,3 +1,5 @@
+[[images/bees/grc_bees_logo.png|alt=Growthcraft Bees]]
+
 # Obtaining bees
 Bees can be found on trees, in the form of hives. Breaking the hive will drop some empty honeycombs, plus some bees.
 
