@@ -22,7 +22,7 @@ Bonemeal can be applied to the apple to instantly advance it to its final stage.
 
 Apple Cider is a booze produced from apples.
 
-It restores 2 xhunger.png. It also applies Absorption I for 90 seconds and has a chance to induce/increase Tipsy by of 60%.
+It restores 2 ![](images/Hungerbar.png). It also applies Absorption I for 90 seconds and has a chance to induce/increase Tipsy by of 60%.
 
 Extended Apple Ciders have Absorption I that lasts for 240.3 seconds. Potent Apple Ciders have Absorption II that lasts for only 45 seconds.
 
