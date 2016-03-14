@@ -1,6 +1,8 @@
 [[images/rice/grc_rice_logo.png|alt=Growthcraft Rice]]
 
-**Growthcraft Rice** is a mod which adds a new crop; rice. Alongside it also comes a new brew type; sake. itemRice.png
+**Growthcraft Rice** is a mod which adds a new crop; rice. Alongside it also comes a new brew type; sake. Rice is found by bashing grass for seeds. Rice must then be planted in a specialized field known as a paddy. Paddies are created by using a shovel on tilled land, and then they must be filled with water.
+
+When fully grown, rice can then be harvested. 6 grains of rice will create onigiri, also known as rice balls. They may also be fermented into sake using the barrels.
 
 ## Farming
 Rice is obtained from tall grass drops, just like wheat seeds, only rarer. Unlike wheat, which has separate seed and produce, rice only has one item which acts as the seed and produce at the same time.
@@ -32,10 +34,3 @@ Extended Sake have Speed I and Jump Boost I that lasts for 480.6 seconds. Potent
 ## Production
 Sake is produced by mashing rice in the brew kettle and transferring them into fermenting barrels.
 
-#Content:
-
-Rice is found by bashing grass for seeds. Rice must then be planted in a specialized field known as a paddy. Paddies are created by using a shovel on tilled land, and then they must be filled with water.
-
-When fully grown, rice can then be harvested. 6 grains of rice will create onigiri, also known as rice balls. They may also be fermented into sake using the barrels.
-
-[WIP]
