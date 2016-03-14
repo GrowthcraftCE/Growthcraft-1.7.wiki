@@ -1,7 +1,5 @@
 Welcome to the Growthcraft-1.7 documentation wiki!
 
-Please note that we are still looking for a home for our user level wiki which would be like the FTB wiki with recipes.
+Growthcraft is a mod for Minecraft that aims at improving the agricultural, or farming, aspect of the game. The mod's improvements include, but are not limited to, addition of unique crops and fun ingame-hobbies.
 
-##Mod Scope
->Work In Progress
 
