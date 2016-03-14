@@ -11,7 +11,8 @@
 [Growthcraft Hops](Growthcraft-Hops)  
 [Growthcraft Milk](Growthcraft-Milk)  
 [Growthcraft Rice](Growthcraft-Rice)  
-[FAQ and Troubleshooting](FAQ---Troubleshooting) 
+[Growthcraft-Yeast-Production-and-uses](Growthcraft-Yeast-Production-and-uses) 
+[FAQ and Troubleshooting](FAQ---Troubleshooting)
 
 **API Documentation**
 
@@ -23,7 +24,7 @@
 [Module Contribution Guide](Module-Contribution-Guide)      
 [How-To Build Growthcraft](How-to-Build-Growthcraft)    
 
-**ModPack Documentation**
+**Modpack Documentation**
   
 [ModPacks with Growthcraft](Modpacks-with-Growthcraft)  
 
