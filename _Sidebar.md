@@ -9,10 +9,10 @@
 **[Growthcraft Milk](Growthcraft-Milk)**  
 **[Growthcraft Rice](Growthcraft-Rice)**  
   
-**[User API]()  
-**[Developer API]()    
-**[Module Contribution Guide]()      
-**[How-To Build Growthcraft]()    
-**[FAQ and Troubleshooting]()    
+**[User API](User-API-2.5.x)**  
+**[Developer API](Growthcraft-Developer-API-(2.4.x))**    
+**[Module Contribution Guide](Module-Contribution-Guide)**      
+**[How-To Build Growthcraft](How-to-Build-Growthcraft)**    
+**[FAQ and Troubleshooting](FAQ---Troubleshooting)**    
 **[ModPacks with Growthcraft](Modpacks-with-Growthcraft)**  
 
