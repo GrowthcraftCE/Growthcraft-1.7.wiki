@@ -1,6 +1,6 @@
 # Making yeast
 
-Making yeast is fairly simple to do. First, one must fill up a [[Culture-Jar|Culture Jar]] with young booze of any kind. This will, over time, cause the formation of brewer's yeast. This will also consume some of the fluid. In some biomes, you can get certain kinds of yeast, such as lager yeast, and ethereal yeast. You can also get another form of yeast, Bayanus Yeast, from breaking grapes, as a rare drop.
+Making yeast is fairly simple to do. First, one must fill up a [Culture Jar](Culture-Jar) with young booze of any kind. This will, over time, cause the formation of brewer's yeast. This will also consume some of the fluid. In some biomes, you can get certain kinds of yeast, such as lager yeast, and ethereal yeast. You can also get another form of yeast, Bayanus Yeast, from breaking grapes, as a rare drop.
 
 You can also take existing yeast, and place it into the jar to culture that type only, irregardless of the biome.
 
