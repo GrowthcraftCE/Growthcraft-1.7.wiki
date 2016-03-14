@@ -11,13 +11,15 @@
 [Growthcraft Hops](Growthcraft-Hops)  
 [Growthcraft Milk](Growthcraft-Milk)  
 [Growthcraft Rice](Growthcraft-Rice)  
-[Growthcraft-Yeast-Production-and-uses](Growthcraft-Yeast-Production-and-uses) 
 [FAQ and Troubleshooting](FAQ---Troubleshooting)
 
 **API Documentation**
 
 [User API](User-API-2.5.x)  
 [Developer API](Growthcraft-Developer-API-(2.4.x))    
+
+**Miscellaneous Documentation**
+[Growthcraft-Yeast-Production-and-uses](Growthcraft-Yeast-Production-and-uses) 
 
 **Dev Documentation**
 
