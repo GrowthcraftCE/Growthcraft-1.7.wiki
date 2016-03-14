@@ -1,6 +1,6 @@
 **[Growthcraft](Home)** 
 
-**InGame Documentation**
+**In-Game Documentation**
  
 [Growthcraft Apples](Growthcraft-Apples)  
 [Growthcraft Bamboo](Growthcraft-Bamboo)  
