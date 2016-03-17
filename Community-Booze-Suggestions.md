@@ -4,6 +4,6 @@ This page will contain all forms of booze that have been throw at us by the comm
 
 
 #Distillery stuff
-Rum - Sugar + Distillery
-Vodka - Potatoes + Distillery
-Moonshine - Triticeae + Distillery
+1. Rum - Sugar + Distillery
+1. Vodka - Potatoes + Distillery
+1. Moonshine - Triticeae + Distillery
