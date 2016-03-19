@@ -35,7 +35,7 @@ Flowers around bee boxes (inside a 5x5 area) will slowly spread (depending on th
 ### Harvest
 There are two ways to harvest the honey inside the combs (since you cannot eat them from the honeycombs): itemHoneyJar.png
 
-Right-clicking the bee box with a flower pot on hand and at least 6 filled honey combs on the box.
+Right-clicking the bee box with a flower pot on hand and at least 6 filled honey combs on the box. You can also use a bucket or a jar for this purpose.
 Crafting 6 filled honeycombs with a flower pot (you get empty honeycombs back):
 
 craft_honeyJar.png
