@@ -24,13 +24,13 @@ Green - 27 honeycomb slots. Only one honeycomb can fit per slot.
 
 Once the bee slot contains a bee, it will start producing honey (even if there are no honeycombs in the slots). The speed of the honey production is determined by the amount of grass blocks and flowers (either on grass or on flower pots) in a 5x5 area centered at the bee box. The number of bees in the box also adds up to the speed.
 
-Dyes can be used as "bonemeals" to hasten the honey production process. As of 1.6.4, only Pink and Magenta dyes can be used.
+Dyes can be used as "bonemeals" to hasten the honey production process. As of 1.6.4, only Pink and Magenta dyes can be used. This bonus increases the rate at which bees, honey, and flowers are produced.
 
 The bee box will fill the comb slots first with honeycomb (empty). If the slots are filled with honeycombs, the bee box will then proceed on filling the empty combs with honey. In addition to these, the bee box will also spawn another bee in the bee slot periodically. Remember, the box will always prioritize filling the comb slots first before anything else.
 
 Take note though that this only happens when the weather condition is sunny. Rain/Snow/Thunderstorms will stop honey production.
 
-Flowers around bee boxes (inside a 5x5 area) will slowly spread (depending on the same factors that affects honey production rate) into neighboring boxes. As of 1.6.4, only Roses and Dandelions will spread.
+Flowers around bee boxes (inside a 5x5 area) will slowly spread (depending on the same factors that affects honey production rate) into neighboring boxes. In 1.7.10, any flower can be made to spread via the user API.
 
 ### Harvest
 There are two ways to harvest the honey inside the combs (since you cannot eat them from the honeycombs): itemHoneyJar.png
