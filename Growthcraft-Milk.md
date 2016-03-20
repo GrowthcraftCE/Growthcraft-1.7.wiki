@@ -19,3 +19,31 @@ Starter Culture: Various bacteria used to start the fermentation of cheese. They
 Rennet: Various enzymes found in the stomachs of certain animals, it is obtained by killing cows and boiling their stomachs, or boiling thistle.
 
 Thistle: WIP
+
+## Fluids
+
+### Butter Milk
+
+### Cream
+
+### Kumis
+
+Fermented
+Fermented, Potent
+Extended, Fermented
+Hyper-extended, Fermented
+Fermented, Intoxicated
+
+### Milk
+
+### Milk Curds
+
+### Pasteurized Milk
+
+### Skim Milk
+
+### Rennet 
+
+### Vile Milk
+
+### Whey
