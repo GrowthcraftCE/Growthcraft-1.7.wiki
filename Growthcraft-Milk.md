@@ -20,6 +20,11 @@ Rennet: Various enzymes found in the stomachs of certain animals, it is obtained
 
 Thistle: WIP
 
+
+***
+
+
+
 ## Fluids
 
 ### Butter Milk
@@ -41,6 +46,8 @@ Fermented, Intoxicated
 ### Pasteurized Milk
 
 ### Skim Milk
+
+[[images/itempanel_icons_32/Skim Milk.png|alt=Skim Milk]] Skim milk is produced by placing a bucket of Milk into the Pancheon. 
 
 ### Rennet 
 
