@@ -55,6 +55,8 @@ Skim Milk can be placed into a heated culture jar to produce starter cultures ([
 
 ### Rennet 
 
+[[images/itempanel_icons_32/Rennet.png|alt=Rennet]] Rennet is produced by boiling Stomach with Water in the Brew Kettle. 
+
 ### Vile Milk
 
 ### Whey
