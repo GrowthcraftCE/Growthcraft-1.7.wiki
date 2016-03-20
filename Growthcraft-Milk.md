@@ -51,7 +51,7 @@ Fermented, Intoxicated
 [[images/itempanel_icons_32/Skim Milk.png|alt=Skim Milk]] Skim milk is produced by placing a bucket of Milk into the Pancheon. 
 
 #### Usage
-Skim Milk can be placed into a heated culture jar to produce starter cultures for making cheese.
+Skim Milk can be placed into a heated culture jar to produce starter cultures ([[images/itempanel_icons_16/Starter Culture.png|alt=Starter Culture]]) for making cheese.
 
 ### Rennet 
 
