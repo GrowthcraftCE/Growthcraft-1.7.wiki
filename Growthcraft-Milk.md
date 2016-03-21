@@ -21,7 +21,7 @@ Hyper-extended, Fermented
 Fermented, Intoxicated
 
 ### Milk
-[[images/itempanel_icons_32/Milk Bucket.png|alt=Milk Bucket]] 
+[[images/itempanel_icons_32/Milk.png|alt=Milk]] 
 
 ### Milk Curds
 
