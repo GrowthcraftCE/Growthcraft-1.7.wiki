@@ -1,25 +1,4 @@
-This module adds a new purpose for Milk.
-
-## Butter Churn
-A device used for the creation of butter.
-
-## Kumis
-A beverage created by fermenting milk, it has a very low alcohol content, comparable to small beer.
-
-##Butter
-Created by putting milk in a churn, and stirring it for a bit, this can be used in a variety of food items.
-
-##Cheese
-Can be created from milk. However, this is a little bit complicated. First, one must create a cheese vat, and pour milk in it. The cheese vat requires a source of heat. Then, if desired, a starter culture of certain bacteria can be added, to give the cheese certain characteristics. Milk from certain mobs, such as Water Buffalo, can be used to make different forms of cheese. Some cheeses require secondary processes to gain their characteristics.
-
-Cheese vat: A device, used for the creation of cheese.
-
-Starter Culture: Various bacteria used to start the fermentation of cheese. They can be created by putting milk in a fermentation jar.
-
-Rennet: Various enzymes found in the stomachs of certain animals, it is obtained by killing cows and boiling their stomachs, or boiling thistle.
-
-Thistle: WIP
-
+This module adds a new purpose for Milk. With this mod Milk becomes an actual fluid that you can use for various recipes and process it into useful items such as cheese, kumis, and butter.
 
 ***
 
@@ -42,6 +21,7 @@ Hyper-extended, Fermented
 Fermented, Intoxicated
 
 ### Milk
+[[images/itempanel_icons_32/Milk Bucket.png|alt=Milk Bucket]] 
 
 ### Milk Curds
 
@@ -62,3 +42,26 @@ Skim Milk can be placed into a heated culture jar to produce starter cultures ([
 ### Vile Milk
 
 ### Whey
+
+
+
+
+
+
+## Butter Churn
+A device used for the creation of butter.
+
+##Butter
+Created by putting milk in a churn, and stirring it for a bit, this can be used in a variety of food items.
+
+##Cheese
+Can be created from milk. However, this is a little bit complicated. First, one must create a cheese vat, and pour milk in it. The cheese vat requires a source of heat. Then, if desired, a starter culture of certain bacteria can be added, to give the cheese certain characteristics. Milk from certain mobs, such as Water Buffalo, can be used to make different forms of cheese. Some cheeses require secondary processes to gain their characteristics.
+
+Cheese vat: A device, used for the creation of cheese.
+
+Starter Culture: Various bacteria used to start the fermentation of cheese. They can be created by putting milk in a fermentation jar.
+
+Rennet: Various enzymes found in the stomachs of certain animals, it is obtained by killing cows and boiling their stomachs, or boiling thistle.
+
+Thistle: WIP
+
