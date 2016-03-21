@@ -33,6 +33,8 @@ Thistle: WIP
 
 ### Kumis
 
+[[images/itempanel_icons_32/Kumis Bucket.png|alt=Kumis Bucket]] Kumis is a fermented dairy beverage. It has a low alcohol content, comparable to a lite ale. When using Cow's Milk instead of the traditional mare's milk the recipe caps out around 4.5% ABV. Growthcraft Milk provides five variations of Kumis.
+
 Fermented
 Fermented, Potent
 Extended, Fermented
