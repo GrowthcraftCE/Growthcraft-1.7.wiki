@@ -1,14 +1,28 @@
+**WIP** This document is a WIP
+
 # TOC
 * [Core Registry](#core-registry)
   * [IEffect API](#ieffect-api)
   * [Effects Registry](#effects-registry)
+  * [Potion Effect Factory Registry](#potion-effect-factory-registry)
+  * [Fluid Dictionary](#fluid-dictionary)
+  * [Fluid Tags](#fluid-tags)
+  * [Vine Drop Registry](#vine-drop-registry)
 * [Bees Registry](#bees-registry)
 * [Cellar Registry](#cellar-registry)
   * [Booze API](#booze-api)
   * [Brewing Registry](#brewing-registry)
+  * [Culturing Registry](#culturing-registry)
   * [Fermenting Registry](#fermenting-registry)
+  * [Heat Source Registry](#heat-source-registry)
   * [Pressing Registry](#pressing-registry)
-* [Dairy Registry](#dairy-registry)
+  * [Yeast Registry](#yeast-registry)
+* [Milk Registry](#milk-registry)
+  * [Milk Fluid Tags](#milk-fluid-tags)
+  * [Cheese Press Registry](#cheese-press-registry)
+  * [Cheese Vat Registry](#cheese-vat-registry)
+  * [Churn Registry](#churn-registry)
+  * [Pancheon Registry](#churn-registry)
 * [Fishtrap Registry](#fishtrap-registry)
 
 ## Core Registry
@@ -219,8 +233,8 @@ boolean hasPressingRecipe(ItemStack src);
 **NOTE** `getPressingResult` and `hasPressingRecipe` **WILL IGNORE STACK SIZE**.
 You must enforce the proper stack size checks in your code, the registry is meant only for retrieval of these results without much interference checks.
 
-## Dairy Registry
-For the upcoming Growthcraft|Dairy module, you'll be able to add cheese, LOTS and LOTS of CHEESE!
+## Milk Registry
+
 
 ## Fishtrap Registry
 If you'd like to add new items to the Growthcraft|Fishtrap, this is the place to be.
