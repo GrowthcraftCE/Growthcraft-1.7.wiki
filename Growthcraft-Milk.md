@@ -67,7 +67,7 @@ Thistle: WIP
 
 ##Ice Cream:
 
-##Ice Cream:
+* **Plain Ice Cream**
 
 * Cream Bucket
 * Milk Bucket
