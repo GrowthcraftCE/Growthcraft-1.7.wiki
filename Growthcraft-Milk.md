@@ -74,7 +74,7 @@ Thistle: WIP
 * Sugar
 * Bowl
 
-* Chocolate:
+* **Chocolate**:
 
 
 
@@ -83,41 +83,41 @@ Thistle: WIP
 
 
 
-* Grape:
+* **Grape**:
 
 * Same as Ice Cream
 * Grapes (Ore: foodGrapes)
 
 
 
-* Apple:
+* **Apple**:
 
 * Same as Ice Cream
 * Grapes (Ore: foodApple)
 
 
 
-* Honey:
+* **Honey**:
 
 * Same as Ice Cream
 * Honey Drop (Ore: honeyDrop)
 
 
 
-* foodApple items from Growthcraft:
+* **foodApple items from Growthcraft**:
 * Apple
 
 
 
-* foodGrapes items from Growthcraft:
+* **foodGrapes items from Growthcraft**:
 * Grapes
-* honeyDrop items from Growthcraft:
+* **honeyDrop items from Growthcraft**:
 
 
 
 * Honey Jar
 * Honey Bucket
-* foodFruit items from Growthcraft:
+* **foodFruit items from Growthcraft**:
 
 
 
