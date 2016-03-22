@@ -65,3 +65,43 @@ Rennet: Various enzymes found in the stomachs of certain animals, it is obtained
 
 Thistle: WIP
 
+##Ice Cream:
+
+* Cream Bucket
+* Milk Bucket
+* Sugar
+* Bowl
+
+* Chocolate:
+
+* Same as Ice Cream
+* Cocoa Beans
+
+* Grape:
+
+* Same as Ice Cream
+* Grapes (Ore: foodGrapes)
+
+* Apple:
+
+* Same as Ice Cream
+* Grapes (Ore: foodApple)
+
+* Honey:
+
+* Same as Ice Cream
+* Honey Drop (Ore: honeyDrop)
+
+* foodApple items from Growthcraft:
+* Apple
+
+* foodGrapes items from Growthcraft:
+* Grapes
+* honeyDrop items from Growthcraft:
+
+* Honey Jar
+* Honey Bucket
+* foodFruit items from Growthcraft:
+
+* Apple
+* Grapes
