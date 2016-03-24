@@ -2,13 +2,29 @@ This module adds a new purpose for Milk. With this mod Milk becomes an actual fl
 
 ***
 
+## Items
 
+### Calf Stomach
+
+Stomach drops from baby cows. It is boiled in the Brew Kettle it produces Rennet.
+
+### Starter Culture
+
+Starter culture is integral to the cheese making process. It is crafted by placing skim milk in a heated culture jar.
+
+### Thistle
+
+Thistle is a flower that spreads like a mushroom. It spawns naturally on grass blocks in the extreme hills (and variants) biome. It is harvested using your hands. The thistle can be used as an alternative to calf stomach for making Rennet.
 
 ## Fluids
 
 ### Butter Milk
 
+Butter is a new drink.
+
 ### Cream
+
+Cream is used to make butter and ice cream.
 
 ### Kumis
 
@@ -21,13 +37,15 @@ Hyper-extended, Fermented
 Fermented, Intoxicated
 
 ### Milk
-[[images/itempanel_icons_32/Milk.png|alt=Milk]] 
+[[images/itempanel_icons_32/Milk.png|alt=Milk]] Milk can be used as a drink, in making cheese, butter, ice cream, and yogurt.
 
 ### Milk Curds
 
 ### Pasteurized Milk
 
 ### Skim Milk
+
+Skim milk is used as a drink and in making starter culture with the culture jar.
 
 #### Crafting 
 [[images/itempanel_icons_32/Skim Milk.png|alt=Skim Milk]] Skim milk is produced by placing a bucket of Milk into the Pancheon. 
@@ -37,12 +55,17 @@ Skim Milk can be placed into a heated culture jar to produce starter cultures ([
 
 ### Rennet 
 
-[[images/itempanel_icons_32/Rennet.png|alt=Rennet]] Rennet is produced by boiling Stomach with Water in the Brew Kettle. 
+[[images/itempanel_icons_32/Rennet.png|alt=Rennet]] Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle. 
+
+### Saltwater
+
+Satwater is used in the Brew Kettle to make Salt. You collect saltwater by scooping up the water in an Ocean Biome with a bottle or bucket.
 
 ### Vile Milk
 
 ### Whey
 
+Whey is drinkable and used while making ricotta cheese.
 
 
 
