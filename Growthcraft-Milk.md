@@ -4,9 +4,25 @@ This module adds a new purpose for Milk. With this mod Milk becomes an actual fl
 
 ## Items
 
+### Beeswax
+
+Beeswax is integral in sealing your cheese to preserve and age it. It is used to coat unaged Cheddar and Monterey cheese and comes in three different variants: Plain, Red, and Black.
+
+### Butter
+
+Butter is an edible item and comes in two variants unsalted and salted.
+
 ### Calf Stomach
 
 Stomach drops from baby cows. It is boiled in the Brew Kettle it produces Rennet.
+
+### Cheesecloth
+
+Cheesecloth is used to strain whey from curds during the cheese making process and it is needed when producing an unaged cheese wheel.
+
+### Ice Cream
+
+Ice cream is an edible item that comes in two variants: Plain and Chocolate.
 
 ### Starter Culture
 
@@ -15,6 +31,14 @@ Starter culture is integral to the cheese making process. It is crafted by placi
 ### Thistle
 
 Thistle is a flower that spreads like a mushroom. It spawns naturally on grass blocks in the extreme hills (and variants) biome. It is harvested using your hands. The thistle can be used as an alternative to calf stomach for making Rennet.
+
+### Yogurt
+
+Yogurt is an edible item.
+
+## Cheese
+
+There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenzeller, Asiago, Parmasan, Monterey, and Ricotta. Cheese is made by placing Milk, Starter Culture, Rennet into the Cheese Vat to produce Chees Curds. You can then take these curds to make a cheese variant.
 
 ## Fluids
 
