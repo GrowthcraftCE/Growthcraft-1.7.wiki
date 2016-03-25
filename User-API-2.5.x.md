@@ -392,7 +392,7 @@ UserHeatSourceEntries {
 }
 ```
 
-metadata is replaced with the Block's metadata, *OR* "-1", *OR* "32767", where the latter 2 are wildcards, any value less than 0 will be treated as a wildcard.
+`metadata` is replaced with the Block's metadata, *OR* "-1", *OR* "32767", where the latter 2 are wildcards, any value less than 0 will be treated as a wildcard.
 Due to the JSON format, all keys must be `Strings`, and so metadata is written as a `String` rather than its `Integer` format.
 
 ```
@@ -466,6 +466,12 @@ UserPressingRecipes {
 }
 ```
 
+`comment` any comment you like.
+`item` the item you wish to press.
+`fluid` the fluid created by pressing the `item`.
+`time` how long does the pressing take? (in ticks)
+`residue` residue produced by pressing the `item`.
+
 ### Example
 
 ```json
@@ -503,6 +509,7 @@ The JSON structure is [UserYeastEntries](https://github.com/GrowthcraftCE/Growth
 UserYeastEntry {
   "comment": String,
   "item": ItemKeySchema,
+  "weight": Integer,
   "biome_types": Array<String>,
   "biome_names": Array<String>
 }
@@ -513,42 +520,106 @@ UserYeastEntries {
 }
 ```
 
+`comment` anything you like, describe the item, or give it's localized name for easy identification.
+`item` is the ItemStack you wish to spawn in the yeast generator (usually a Culture Jar).
+`weight` when multiple yeast types are present in the given biome scopes, how likely is this yeast to spawn? higher values mean more frequent.
+`biome_types` a list of BiomeDictionary.Type.
+`biome_names` the unlocalized names of biomes you wish to spawn.
+
 ### Example
 
-As of (2015/11/21), these are the default entries
+As of (2016/03/25), these are the default entries:
 
 ```json
 {
-  "comment": "",
+  "comment": "Default Yeast Config v1.1.0",
   "data": [
     {
+      "comment": "Brewers yeast is the default yeast, which appears in all other biomes that are filled by the Lager or Ethereal",
       "item": {
+        "comment": "Brewers Yeast",
         "mod_id": "Growthcraft|Cellar",
         "name": "grc.yeast",
         "amount": 1,
         "meta": 0
       },
-      "biomes": ["HOT", "SPARSE", "DENSE", "WET", "DRY", "SAVANNA", "CONIFEROUS", "JUNGLE", "SPOOKY",
-        "DEAD", "LUSH", "NETHER", "END", "OCEAN", "RIVER", "WATER", "MESA", "FOREST", "PLAINS", "MOUNTAIN",
-        "HILLS", "SWAMP", "SANDY", "SNOWY", "WASTELAND", "BEACH", "DESERT", "FROZEN"]
+      "weight": 1,
+      "biome_types": [
+        "HOT",
+        "SPARSE",
+        "DENSE",
+        "WET",
+        "DRY",
+        "SAVANNA",
+        "CONIFEROUS",
+        "JUNGLE",
+        "SPOOKY",
+        "DEAD",
+        "LUSH",
+        "NETHER",
+        "END",
+        "OCEAN",
+        "RIVER",
+        "WATER",
+        "MESA",
+        "FOREST",
+        "PLAINS",
+        "MOUNTAIN",
+        "HILLS",
+        "SWAMP",
+        "SANDY",
+        "SNOWY",
+        "WASTELAND",
+        "BEACH",
+        "DESERT",
+        "FROZEN"
+      ],
+      "biome_names": []
     },
     {
+      "comment": "Ethereal yeast is found in MAGICAL biomes, because its special",
       "item": {
-        "mod_id": "Growthcraft|Cellar",
-        "name": "grc.yeast",
-        "amount": 1,
-        "meta": 1
-      },
-      "biomes": ["COLD"]
-    },
-    {
-      "item": {
+        "comment": "Origin Yeast",
         "mod_id": "Growthcraft|Cellar",
         "name": "grc.yeast",
         "amount": 1,
         "meta": 3
       },
-      "biomes": ["MUSHROOM", "MAGICAL"]
+      "weight": 10,
+      "biome_types": [
+        "MAGICAL"
+      ],
+      "biome_names": []
+    },
+    {
+      "comment": "Lager yeast is found in COLD biomes, think snow places!",
+      "item": {
+        "comment": "Lager Yeast",
+        "mod_id": "Growthcraft|Cellar",
+        "name": "grc.yeast",
+        "amount": 1,
+        "meta": 1
+      },
+      "weight": 10,
+      "biome_types": [
+        "COLD"
+      ],
+      "biome_names": []
+    },
+    {
+      "comment": "Origin yeast is found in MUSHROOM biomes.",
+      "item": {
+        "comment": "",
+        "mod_id": "Growthcraft|Cellar",
+        "name": "grc.yeast",
+        "amount": 1,
+        "meta": 4
+      },
+      "weight": 10,
+      "biome_types": [
+        "MUSHROOM"
+      ],
+      "biome_names": []
     }
   ]
 }
