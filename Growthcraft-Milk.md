@@ -87,7 +87,8 @@ Satwater is used in the Brew Kettle to make Salt. You collect saltwater by scoop
 
 ### Vile Milk
 
-[[images/itempanel_icons_32/Kumis Bucket_5.png|alt=Vile Milk Bucket]] All good things can turn bad.
+[[images/itempanel_icons_32/Kumis Bucket_5.png|alt=Vile Milk Bucket]] All good things can turn bad. Vile Milk has a percentage of a chance to inflict a harmful effect to those that consume it. Currently this is a creative only fluid.
+ 
 ### Whey
 
 Whey is drinkable and used while making ricotta cheese.
