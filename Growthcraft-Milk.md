@@ -14,7 +14,7 @@ Butter is an edible item and comes in two variants unsalted and salted.
 
 ### Calf Stomach
 
-Stomach drops from baby cows. It is boiled in the Brew Kettle it produces Rennet.
+[[images/itempanel_icons_32/Stomach.png|alt=Stomach]] Stomach drops from baby cows. It is boiled in the Brew Kettle it produces Rennet.
 
 ### Cheesecloth
 
