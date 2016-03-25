@@ -2,7 +2,13 @@ This module adds a new purpose for Milk. With this mod Milk becomes an actual fl
 
 ***
 
-## Items
+# Devices
+
+### Butter Churn
+
+The butter churn is used to make butter.
+
+# Items
 
 ### Beeswax
 
