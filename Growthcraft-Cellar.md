@@ -221,3 +221,6 @@ By combining five wooden planks, three Iron Ingots, and a piston you can create 
 | grc.fermentBarrel  | Ferment Barrel |                                        |
 | grc.fermentJar     | Ferment Jar    |                                        |
 
+# Brewing Chart
+
+https://dl.dropboxusercontent.com/u/3088107/growthcraft.png
