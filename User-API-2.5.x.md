@@ -393,6 +393,7 @@ UserHeatSourceEntries {
 ```
 
 `metadata` is replaced with the Block's metadata, *OR* "-1", *OR* "32767", where the latter 2 are wildcards, any value less than 0 will be treated as a wildcard.
+
 Due to the JSON format, all keys must be `Strings`, and so metadata is written as a `String` rather than its `Integer` format.
 
 ```
@@ -466,11 +467,11 @@ UserPressingRecipes {
 }
 ```
 
-`comment` any comment you like.
-`item` the item you wish to press.
-`fluid` the fluid created by pressing the `item`.
-`time` how long does the pressing take? (in ticks)
-`residue` residue produced by pressing the `item`.
+* `comment` any comment you like.
+* `item` the item you wish to press.
+* `fluid` the fluid created by pressing the `item`.
+* `time` how long does the pressing take? (in ticks)
+* `residue` residue produced by pressing the `item`.
 
 ### Example
 
@@ -520,11 +521,11 @@ UserYeastEntries {
 }
 ```
 
-`comment` anything you like, describe the item, or give it's localized name for easy identification.
-`item` is the ItemStack you wish to spawn in the yeast generator (usually a Culture Jar).
-`weight` when multiple yeast types are present in the given biome scopes, how likely is this yeast to spawn? higher values mean more frequent.
-`biome_types` a list of BiomeDictionary.Type.
-`biome_names` the unlocalized names of biomes you wish to spawn.
+* `comment` anything you like, describe the item, or give it's localized name for easy identification.
+* `item` is the ItemStack you wish to spawn in the yeast generator (usually a Culture Jar).
+* `weight` when multiple yeast types are present in the given biome scopes, how likely is this yeast to spawn? higher values mean more frequent.
+* `biome_types` a list of BiomeDictionary.Type.
+* `biome_names` the unlocalized names of biomes you wish to spawn.
 
 ### Example
 
