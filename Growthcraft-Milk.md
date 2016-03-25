@@ -13,6 +13,27 @@ The butter churn is used to make butter. The churn is crafted using one stick (S
 | P | | P |
 | P | P | P |
 
+### Cheese Press
+
+The cheese press is created with five Iron Ingots (I), a chest (C), and three wooden planks (P).
+
+|  I  |  I  |  I  |
+| --- | --- | --- |
+|  I  |  C  |  I  |
+|  P  |  P  |  P  |
+
+### Cheese Vat
+
+The cheese vat is used for making various cheese items. It is crafted by placing a cauldron in a crafting grid.
+
+### Pancheon
+
+The pancheon is used to produce Skim Milk and Cream. It is crafted by combining five Clay Balls in a crafting table.
+
+|  C  |     |  C  |
+| --- | --- | --- |
+|  C  |  C  |  C  |
+|     |     |     |
 
 # Items
 
