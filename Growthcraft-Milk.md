@@ -10,7 +10,7 @@ Beeswax is integral in sealing your cheese to preserve and age it. It is used to
 
 ### Butter
 
-Butter is an edible item and comes in two variants unsalted and salted.
+Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_16/Butter Churn.png|alt=Butter Churn]]. 
 
 ### Calf Stomach
 
@@ -44,7 +44,7 @@ There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenz
 
 ### Butter Milk
 
-Butter is a new drink.
+Butter milk is a new drink.
 
 ### Cream
 
@@ -98,9 +98,6 @@ Whey is drinkable and used while making ricotta cheese.
 
 ## Butter Churn
 A device used for the creation of butter.
-
-##Butter
-Created by putting milk in a churn, and stirring it for a bit, this can be used in a variety of food items.
 
 ##Cheese
 Can be created from milk. However, this is a little bit complicated. First, one must create a cheese vat, and pour milk in it. The cheese vat requires a source of heat. Then, if desired, a starter culture of certain bacteria can be added, to give the cheese certain characteristics. Milk from certain mobs, such as Water Buffalo, can be used to make different forms of cheese. Some cheeses require secondary processes to gain their characteristics.
