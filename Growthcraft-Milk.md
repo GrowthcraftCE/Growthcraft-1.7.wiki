@@ -10,7 +10,7 @@ Beeswax is integral in sealing your cheese to preserve and age it. It is used to
 
 ### Butter
 
-Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_16/Butter Churn.png|alt=Butter Churn]]. 
+Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_32/Butter Churn.png|alt=Butter Churn]]. 
 
 ### Calf Stomach
 
