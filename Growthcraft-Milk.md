@@ -43,7 +43,7 @@ Beeswax is integral in sealing your cheese to preserve and age it. It is used to
 
 ### Butter
 
-Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_32/Butter Churn.png|alt=Butter Churn]]. 
+Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_32/Butter Churn.png|alt=Butter Churn]].
 
 ### Calf Stomach
 
@@ -104,15 +104,15 @@ Fermented, Intoxicated
 
 Skim milk is used as a drink and in making starter culture with the culture jar.
 
-#### Crafting 
-[[images/itempanel_icons_32/Skim Milk.png|alt=Skim Milk]] Skim milk is produced by placing a bucket of Milk into the Pancheon. 
+#### Crafting
+[[images/itempanel_icons_32/Skim Milk.png|alt=Skim Milk]] Skim milk is produced by placing a bucket of Milk into the Pancheon.
 
 #### Usage
 Skim Milk can be placed into a heated culture jar to produce starter cultures ([[images/itempanel_icons_16/Starter Culture.png|alt=Starter Culture]]) for making cheese.
 
-### Rennet 
+### Rennet
 
-[[images/itempanel_icons_32/Rennet.png|alt=Rennet]] Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle. 
+[[images/itempanel_icons_32/Rennet.png|alt=Rennet]] Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle.
 
 ### Saltwater
 
@@ -121,19 +121,16 @@ Satwater is used in the Brew Kettle to make Salt. You collect saltwater by scoop
 ### Vile Milk
 
 [[images/itempanel_icons_32/Kumis Bucket_5.png|alt=Vile Milk Bucket]] All good things can turn bad. Vile Milk has a percentage of a chance to inflict a harmful effect to those that consume it. Currently this is a creative only fluid.
- 
+
 ### Whey
 
 Whey is drinkable and used while making ricotta cheese.
 
 
-
-
-
 ## Butter Churn
 A device used for the creation of butter.
 
-##Cheese
+## Cheese
 Can be created from milk. However, this is a little bit complicated. First, one must create a cheese vat, and pour milk in it. The cheese vat requires a source of heat. Then, if desired, a starter culture of certain bacteria can be added, to give the cheese certain characteristics. Milk from certain mobs, such as Water Buffalo, can be used to make different forms of cheese. Some cheeses require secondary processes to gain their characteristics.
 
 Cheese vat: A device, used for the creation of cheese.
@@ -144,61 +141,46 @@ Rennet: Various enzymes found in the stomachs of certain animals, it is obtained
 
 Thistle: WIP
 
-##Ice Cream:
+## Ice Cream:
 
 * **Plain Ice Cream**
-
-* Cream Bucket
-* Milk Bucket
-* Sugar
-* Bowl
+	* Cream Bucket
+	* Milk Bucket
+	* Sugar
+	* Bowl
 
 * **Chocolate**:
-
-
-
-* Same as Ice Cream
-* Cocoa Beans
-
-
+	* Same as Ice Cream
+	* Cocoa Beans
 
 * **Grape**:
-
-* Same as Ice Cream
-* Grapes (Ore: foodGrapes)
-
-
+	* Same as Ice Cream
+	* Grapes (Ore: foodGrapes)
 
 * **Apple**:
-
-* Same as Ice Cream
-* Grapes (Ore: foodApple)
-
-
+	* Same as Ice Cream
+	* Grapes (Ore: foodApple)
 
 * **Honey**:
+	* Same as Ice Cream
+	* Honey Drop (Ore: honeyDrop)
 
-* Same as Ice Cream
-* Honey Drop (Ore: honeyDrop)
-
+* **Watermelon**:
+	* Same as Ice Cream
+	* Melon (Ore: foodMelon)
 
 
 * **foodApple items from Growthcraft**:
-* Apple
-
-
+	* Apple
 
 * **foodGrapes items from Growthcraft**:
-* Grapes
+	* Grapes
+
 * **honeyDrop items from Growthcraft**:
+	* Honey Jar
+	* Honey Bucket
 
-
-
-* Honey Jar
-* Honey Bucket
 * **foodFruit items from Growthcraft**:
-
-
-
-* Apple
-* Grapes
+	* Apple
+	* Grapes
+	* Melon
