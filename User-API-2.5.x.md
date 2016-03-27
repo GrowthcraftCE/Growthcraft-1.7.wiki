@@ -47,8 +47,7 @@ Growthcraft WILL skip any invalid items, blocks, entries to the best of its abil
 If you think something is broken, or missing, try setting the "debug" option in `$GRC_CONFIG/*.conf` and watching the console output, where * is the module you wish to debug.
 
 ## Timing
-Growthcraft will load all User config files during **PRE-INIT**, all registration will be done **POST-INIT**, this means your game will **FAIL** early, if your config files have syntax or structural errors.
-And no, we won't "catch" these errors, deal with them like decent users.
+Growthcraft will load some config files during **INIT** and some during *POST-INIT**, this is done to ensure all items, blocks and compatibility layers have been initialized and registered.
 
 ## Common Schemas
 Throughout this document, you will encounter certain common schemas types:
