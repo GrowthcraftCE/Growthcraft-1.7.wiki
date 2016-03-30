@@ -73,6 +73,23 @@ Yogurt is an edible item.
 
 There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenzeller, Asiago, Parmasan, Monterey, and Ricotta. Cheese is made by placing Milk, Starter Culture, Rennet into the Cheese Vat to produce Chees Curds. You can then take these curds to make a cheese variant.
 
+> Killerjdog51  
+> 1. Player places Vat over heat source  
+> 2. Player fills Vat with 5 buckets of Milk  
+> 3. Player places 1 starter culture into Vat  
+> 4. Player places 1 bottle of Rennet into Vat (You could use a bucket but then you'd waste like 666 milibuckets)  
+> 5. Player right clicks Vat with sword (This is either to break up the curds or to stir it, not sure which but its required)  
+> 6. Wait for liquid in Vat to turn green, this is Whey fluid  
+> 7. Player extracts Whey fluid from Vat with bucket (You could use bottles but that will leave 1 milibucket of whey left, & visually not good)  
+> 8. Player inserts cheese ingredients into Vat. (for Cheddar just put in a salt and orange dye)  
+> 9. Player waits for Vat to change color again (in this case with Cheddar it will turn an orange-ish yellow color)  
+> 10. Player right clicks Vat with Cheese Cloth to extract Cheese Curds (this should completely drain the vat, unless you used bottles for whey, uh oh)  
+> 11. Player hangs Cheese curds under block (this will drain the curds)  
+> 12. Player right clicks curds when done draining and should pop off  
+> 13. Player places drained curds into cheese press and presses down  
+> 14. After about 2 minutes or so the curds will be done, you can unpress the cheese press and right click with your hand to have unaged cheese block  
+> 15. Place unaged cheese block on ground, after about 2 minutes will change texture and be ready (unless its Cheddar or Monterey, in that case you have to wax the cheese after placing it on the ground)
+
 ## Fluids
 
 ### Butter Milk
