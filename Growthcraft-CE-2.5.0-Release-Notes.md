@@ -1,10 +1,10 @@
 #Growthcraft CE 2.5.0 Release Notes
 Release Date: March 29, 2016
 
-Commits: xxx
-Changed Files: xxx
+Commits: 250+  
+Changed Files: 1198  
 
-... 
+***
 
 This release introduces a new module, Growthcraft Milk! Growthcraft Milk adds additional uses for Milk by being alble to make various cheeses, yogurt, and ice cream. 
 
