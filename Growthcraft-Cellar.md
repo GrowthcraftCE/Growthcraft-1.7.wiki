@@ -223,4 +223,4 @@ By combining five wooden planks, three Iron Ingots, and a piston you can create 
 
 # Brewing Chart
 
-https://dl.dropboxusercontent.com/u/3088107/growthcraft.png
+https://dl.dropboxusercontent.com/u/3088107/growthcraft.png (does not include kumis currently)
