@@ -24,7 +24,7 @@ The cheese press is created with five Iron Ingots (I), a chest (C), and three wo
 
 ### Cheese Vat
 
-The cheese vat is used for making various cheese items. It is crafted by placing a cauldron in a crafting grid.
+The cheese vat is used for making various cheese items. It is crafted by placing a Brew Kettle in a crafting grid.
 
 ### Pancheon
 
@@ -47,7 +47,7 @@ Butter is an edible item and comes in two variants unsalted and salted. It is pr
 
 ### Calf Stomach
 
-[[images/itempanel_icons_32/Stomach.png|alt=Stomach]] Stomach drops from baby cows. It is boiled in the Brew Kettle it produces Rennet.
+[[images/itempanel_icons_32/Stomach.png|alt=Stomach]] Stomach drops from baby cows. It is boiled in the Brew Kettle to produce Rennet.
 
 ### Cheesecloth
 
@@ -55,7 +55,7 @@ Cheesecloth is used to strain whey from curds during the cheese making process a
 
 ### Ice Cream
 
-Ice cream is an edible item that comes in two variants: Plain and Chocolate.
+Ice cream is an edible item that comes in lots of variants.
 
 ### Starter Culture
 
@@ -133,7 +133,7 @@ Skim Milk can be placed into a heated culture jar to produce starter cultures ([
 
 ### Saltwater
 
-Satwater is used in the Brew Kettle to make Salt. You collect saltwater by scooping up the water in an Ocean Biome with a bottle or bucket.
+Saltwater is used in the Brew Kettle to make Salt. You collect saltwater by scooping up the water in an Ocean Biome with a bottle or bucket. The buckets/bottles of Salt Water can also be used in a furnace to produce a Salt Bucket/Bottle, which can be the salt itself.
 
 ### Vile Milk
 
@@ -156,7 +156,7 @@ Starter Culture: Various bacteria used to start the fermentation of cheese. They
 
 Rennet: Various enzymes found in the stomachs of certain animals, it is obtained by killing cows and boiling their stomachs, or boiling thistle.
 
-Thistle: WIP
+Thistle: An alternative way to produce rennet, can be found at Extreme Hills biomes (and its modded variants) and is used just like the stomachs at rennet process.
 
 ## Ice Cream:
 
