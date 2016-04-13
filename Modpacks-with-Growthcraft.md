@@ -16,6 +16,10 @@ Then your modpack has been approved, and will be added to the list below.
 
 ## Modpacks
 ### Named
+* [Swisscrafting.ch](http://www.technicpack.net/modpack/swisscraftingch.823079/mods)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/309)
+
 * [Into the Otherworld](https://drive.google.com/open?id=1XCMvE9awu5EL51XiPGQLFOHO0VP8P92ybWuuoJUoZ5U)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/237)
