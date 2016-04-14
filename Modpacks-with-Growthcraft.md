@@ -85,6 +85,11 @@ Then your modpack has been approved, and will be added to the list below.
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/62)
 
 ### * Names are Unknown, they will be listed by Author
+
+* [WarmFlames](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/310)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/310)
+
 * [SpeedySpy52](https://docs.google.com/spreadsheets/d/1Mpbp9HUoob63up8GIu34Cam-GPuggZTM1eR3g5MT56Y)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/290)
