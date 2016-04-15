@@ -16,6 +16,10 @@ Then your modpack has been approved, and will be added to the list below.
 
 ## Modpacks
 ### Named
+* [Icarus Evolved](http://www.technicpack.net/modpack/icarus-evolved.835725/permissions)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/316)
+
 * [Swisscrafting.ch](http://www.technicpack.net/modpack/swisscraftingch.823079/mods)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/309)
