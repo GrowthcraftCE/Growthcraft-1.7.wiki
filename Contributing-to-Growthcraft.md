@@ -3,8 +3,8 @@ _Welcome, eventually this document will contain all that you need to contribute 
 
 ##Setting Up Your Environment
 
-### Linux Setup
-Clone and setup current development branch
+### Linux
+Clone and initialise current development branch
 ```
 git clone https://github.com/GrowthcraftCE/Growthcraft-1.7.git
 cd Growthcraft-1.7
@@ -12,12 +12,12 @@ git submodule init
 git submodule update
 ```
 
-Download and setup Forge and other dependencies
+Let Gradle download and set up Forge and other dependencies
 ```
 ./gradlew setupDecompWorkspace
 ```
 
-For Eclipse users
+Setup IDE as Eclipse
 ```
 ./gradlew eclipse
 ```
@@ -26,6 +26,7 @@ Or IntelliJ
 ```
 ./gradlew ideaModule
 ```
+---
 
 ###Download Forge
 
