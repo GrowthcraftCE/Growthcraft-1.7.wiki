@@ -2,6 +2,10 @@
 So, Growthcraft isn't working correctly for you?
 This guide here will help you with some frequent problems that arise.
 
+## IllegalStateException
+`com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was BEGIN_ARRAY at line 1 column 2`
+Remove your `config/growthcraft/**/*.json` config files, (this means from all .json files under the growthcraft config directory)
+
 ## NoSuchMethodErrors
 `java.lang.NoSuchMethodError: net.minecraft.item.ItemStack.getItem()Lnet/minecraft/item/Item;`
 
