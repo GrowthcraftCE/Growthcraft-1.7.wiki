@@ -11,7 +11,17 @@ Before making any kind of cheese you are going to need to make a Pancheon, Cultu
 
 The Pancheon is used to seperate the cream from milk to produce Skim Milk. This is done by right clicking a bucket of milk on the Pancheon. After the Pancheon processes the Milk, you will have two bottles of Skim Milk and one bottle of Cream. You will need the skim milk for making cheese, save the Cream for making butter.
 
+### Crafting
+
 [[images/milk/crafting-pancheon.png|alt=Pancheon]]
+
+## Starter Culture
+
+Next we need to make Starter Culture. This is done by taking the Skim Milk from our Pancheon and placing it into a Culture Jar. In order to process the Skim Milk we have to place a heat source under the jar (Netherrack, Nitor). 
+
+### Crafting
+
+[[images/milk/crafting-culture-jar.png|alt=Culture Jar]] 
 
 ## Cheese Vat
 
