@@ -11,7 +11,7 @@ Before making any kind of cheese you are going to need to make a Pancheon, Cultu
 
 The Pancheon is used to seperate the cream from milk to produce Skim Milk. This is done by right clicking a bucket of milk on the Pancheon. After the Pancheon processes the Milk, you will have two bottles of Skim Milk and one bottle of Cream. You will need the skim milk for making cheese, save the Cream for making butter.
 
-[[images/milk/crafting-panceon.jpg|alt=Pancheon]]
+[[images/milk/crafting-pancheon.png|alt=Pancheon]]
 
 ## Cheese Vat
 
