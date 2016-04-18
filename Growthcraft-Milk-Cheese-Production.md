@@ -23,6 +23,8 @@ Next we need to make Starter Culture. This is done by taking the Skim Milk from 
 
 [[images/milk/crafting-culture-jar.png|alt=Culture Jar]] 
 
+[[images/milk/crafting-starter-culture.png|alt=Starter Culture]] 
+
 ## Cheese Vat
 
 The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table.
