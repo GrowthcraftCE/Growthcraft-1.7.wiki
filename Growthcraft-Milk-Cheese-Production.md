@@ -1,10 +1,45 @@
 [WIP]
+# Cheese Production
+
+In order to get started with making cheese using the Growthcraft Milk module, you will need a Cheese Vat, some starter culture, and some rennet. With these three basic components you will be off to a good start in making some good, well aged, cheeses that you can share with others.
+
+# Getting Started
+
+Before making any kind of cheese you are going to need to make a Pancheon, Culture Jar, and a Cheese Vat. 
+
+## Pancheon 
+
+The Pancheon is used to seperate the cream from milk to produce Skim Milk. This is done by right clicking a bucket of milk on the Pancheon. After the Pancheon processes the Milk, you will have two bottles of Skim Milk and one bottle of Cream. You will need the skim milk for making cheese, save the Cream for making butter.
+
+[[images/milk/crafting-panceon.jpg|alt=Pancheon]]
+
+## Cheese Vat
+
+The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table.
+
+
+
+## Rennet
+
+
+
+## Curd Procedure/Recipe:
+
+Cheese is made from curds. To get started, you will need to master the art of making curds. To make curds, you add Milk (5 Buckets), starter culture, and a bottle of Rennet to the Cheese Vat. 
+
+
+
+
+
+
+
 
 # Recipes
 
 Salt is produced by taking saltwater from oceanic biomes by using a bucket or bottle, and placing it in a furnace. This will produce a bucket or bottle of salt. Salt can then be taken out of the bucket or bottle.
 
-## Curd Procedure/Recipe:
+
+
 
 1. 5 buckets of Milk
 1. 1 bottle of Rennet
