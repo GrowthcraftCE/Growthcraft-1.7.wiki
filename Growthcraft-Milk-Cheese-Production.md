@@ -25,45 +25,19 @@ Next we need to make Starter Culture. This is done by taking the Skim Milk from 
 
 [[images/milk/crafting-starter-culture.png|alt=Starter Culture]] 
 
-## Cheese Vat
-
-The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table.
-
-
-
 ## Rennet
 
+Another key ingredient to making cheese is Rennet. Rennet is a complex of enzymes produced in the stomachs of ruminant animals. Rennet is what actually curdles the casien in the Milk to make chesse. Rennet is made using the Brew Kettle by combining water with a Stomach. Stomach is found by killing calves. One stomach will make a bucket of Rennet.
 
+## Cheese Vat
 
-## Curd Procedure/Recipe:
+The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. Add five buckets of Milk and one bucket of Milk to the Cheese Vat. Using a sword, right click the Cheese Vat to stir the mixture and start the process. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. next you will need to add Salt and the coresponding ingredient to make the style of cheese that you want.
 
-Cheese is made from curds. To get started, you will need to master the art of making curds. To make curds, you add Milk (5 Buckets), starter culture, and a bottle of Rennet to the Cheese Vat. 
-
-
-
-
-
-
-
-
-# Recipes
+### Recipes
 
 Salt is produced by taking saltwater from oceanic biomes by using a bucket or bottle, and placing it in a furnace. This will produce a bucket or bottle of salt. Salt can then be taken out of the bucket or bottle.
 
-
-
-
-1. 5 buckets of Milk
-1. 1 bottle of Rennet
-1. 1 Starter Culture
-1. Whack Vat with Sword
-1. Watch for smoke particles
-1. Should turn into curds
-1. Remove Whey from Vat using Bucket
-
-## Cheese Recipes:
-
-All cheese recipes should activate automatically (so put your fancy sword away.)
+### Cheese Recipes:
 
 * **Cheddar**
 1. 1 Salt
