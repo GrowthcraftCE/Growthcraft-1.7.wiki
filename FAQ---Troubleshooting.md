@@ -51,8 +51,8 @@ For more information, see at [Updating from 2.4.x to 2.5.x](#updating-from-2.4.x
 `java.lang.NoSuchMethodError: net.minecraft.item.ItemStack.getItem()Lnet/minecraft/item/Item;`
 
 Question, are YOU using the individual jars?
-	* YES?, remove the `api` jar. The API is already included with the `core`.
-	* NO?, try running your setup with Growthcraft ALONE. If the problem persists, please report this on the Growthcraft github issue tracker.
+* YES?, remove the `api` jar. The API is already included with the `core`.
+* NO?, try running your setup with Growthcraft ALONE. If the problem persists, please report this on the Growthcraft github issue tracker.
 
 ## Brew Time, Brew Yield etc... aren't changing after changing settings in the growthcraft/*.cfg
 
