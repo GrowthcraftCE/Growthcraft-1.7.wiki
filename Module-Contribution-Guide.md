@@ -3,7 +3,7 @@
 ## Summary
 This is a guide to show you how to submit an idea for a new module in Growthcraft. This is the process we would like you to follow. If you would like us to bring your idea to fruition, then we would like you to take these following steps:
 
-Warning: WIP
+**Warning: WIP**
 #Steps
 1. Get an idea.
 2. Write down your ideas somewhere on your computer.
