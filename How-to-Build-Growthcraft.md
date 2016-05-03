@@ -9,7 +9,7 @@ This document is a WIP, and may be riddled with errors.
 git clone https://github.com/GrowthcraftCE/Growthcraft-1.7.git --recursive
 cd Growthcraft-1.7
 # if you already had a copy its a good idea to update the git submodules
-git submodules update --init
+git submodule update --init
 # afterwards you can run gradle, if you have gradle installed on your system:
 gradle build
 # if you don't:
