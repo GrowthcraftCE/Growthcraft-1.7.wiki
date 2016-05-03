@@ -28,6 +28,14 @@
 ## Core Registry
 While the CoreRegistry doesn't offer much right off the bat, it is meant as a core/base for other modules and offers common functionality for the other modules.
 
+The API is accesible via:
+
+```java
+import growthcraft.api.core.CoreRegistry;
+
+CoreRegistry.instance();
+```
+
 ### IEffect API
 If you'd like to create new item effects, then you can leverage Growthcraft's IEffect API in your project, or if you'd like to extend Growthcraft with new effects.
 The main interface is `IEffect`, it has 4 methods:
@@ -104,6 +112,14 @@ The BeesRegistry allows you to manipulate the Growthcraft|Bees side of things, s
 ## Cellar Registry
 If you want to make booze, brew up something, ferment something, or in general mess around with the Growthcraft|Cellar, then you are looking into the CellarRegistry.
 
+The API is accessible via:
+
+```java
+import growthcraft.api.cellar.CellarRegistry;
+
+CellarRegistry.instance();
+```
+
 ### Booze API
 So, you would like to add some nice booze to the Growthcraft registry, fear not its not that hard!
 
@@ -124,7 +140,7 @@ br.registerBooze(yourBooze);
 ```
 
 That's it your done.
-HOWEVER, ensure that your booze is registered to the Forge fluid regisry first, or else, ALL HELL **WILL** BREAK LOOSE.
+HOWEVER, ensure that your booze is registered to the Forge fluid registry first, or else, ALL HELL **WILL** BREAK LOOSE.
 Growthcraft will fail with an exception, we refuse to register any fluid that isn't in the FluidRegistry.
 
 So you've registered your booze, and you'd like to leverage the rest of the API.
@@ -133,7 +149,7 @@ When you register a Booze, you also get a BoozeEntry (which automatically gives 
 
 ```java
 final BoozeEntry be = br.getBoozeEntry(booze);
-final BoozeEffect beff = be.getEffect();
+final BoozeEffect boozeEffect = be.getEffect();
 // Note you can also fetch the effect directly using br.getEffect(booze);
 ```
 
@@ -142,7 +158,7 @@ A BoozeEffect is composed of 2 effects, the first being the `EffectTipsy` which 
 ```java
 final EffectList effectList = beff.getEffects();
 
-// BoozeEffect also offers some convience methods for creating special PotionEffect entries
+// BoozeEffect also offers some convenience methods for creating special PotionEffect entries
 beff.addPotionEntry(potionInstance, time, level);
 // This adds a new EffectAddPotionEffect using a BoozePotionEffectFactory
 ```
@@ -201,10 +217,28 @@ For example, `Growthcraft|Nether` has Vile Slop, which is considered a `POISONED
 All in, the Booze API is only 1 layer of the Growthcraft Cellar APIs.
 
 ### Brewing Registry
-TODO
+
+The API is accessible via:
+
+```java
+import growthcraft.api.cellar.CellarRegistry;
+// optional if you want to grab the registry instance
+import growthcraft.api.cellar.brewing.IBrewingRegistry;
+
+final IBrewingRegistry brewingRegistry = CellarRegistry.instance().brewing();
+```
 
 ### Fermenting Registry
-TODO
+
+The API is accessible via:
+
+```java
+import growthcraft.api.cellar.CellarRegistry;
+// optional if you want to grab the registry instance
+import growthcraft.api.cellar.fermenting.IFermentingRegistry;
+
+final IFermentingRegistry brewingRegistry = CellarRegistry.instance().brewing();
+```
 
 ### Pressing Registry
 
@@ -219,10 +253,22 @@ final IPressingRegistry reg = CellarRegistry.instance().pressing();
 
 `IPressingRegistry` has 3 methods
 
-```java
-// New recipes are added via this method
-void addPressingRecipe(ItemStack src, FluidStack result, int time, Residue residue);
+`addRecipe` Adds new recipes to the registry
 
+```java
+/**
+ * Add a new Pressing Recipe
+ *
+ *
+ * @param inputItem - an ItemStack, or ANY IMultiItemStack (OreItemStacks, MultiItemStacks)
+ * @param result - the output fluid
+ * @param time - how long does the item press in ticks
+ * @param residue - optional residue produced by the press
+ */
+void addRecipe(@Nonnull Object inputItem, @Nonnull FluidStack result, int time, @Nullable Residue residue);
+```
+
+```java
 // You obtain a pressing recipe result using this method
 PressingResult getPressingResult(ItemStack src);
 
@@ -235,6 +281,23 @@ You must enforce the proper stack size checks in your code, the registry is mean
 
 ## Milk Registry
 
+The API is accessible via:
 
-## Fishtrap Registry
+```java
+import growthcraft.api.milk.MilkRegistry;
+
+MilkRegistry.instance();
+```
+
+### Cheese Vat Registry
+This
+## Fish-trap Registry
 If you'd like to add new items to the Growthcraft|Fishtrap, this is the place to be.
+
+The API is accessible via:
+
+```java
+import growthcraft.api.fishtrap.FishTrapRegistry;
+
+FishTrapRegistry.instance();
+```
