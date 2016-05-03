@@ -259,7 +259,6 @@ final IPressingRegistry reg = CellarRegistry.instance().pressing();
 /**
  * Add a new Pressing Recipe
  *
- *
  * @param inputItem - an ItemStack, or ANY IMultiItemStack (OreItemStacks, MultiItemStacks)
  * @param result - the output fluid
  * @param time - how long does the item press in ticks
@@ -269,15 +268,21 @@ void addRecipe(@Nonnull Object inputItem, @Nonnull FluidStack result, int time, 
 ```
 
 ```java
-// You obtain a pressing recipe result using this method
-PressingResult getPressingResult(ItemStack src);
+/**
+ * @param src - the input item stack
+ * @return recipe if found or null
+ */
+PressingRecipe getPressingRecipe(ItemStack src);
+```
+**NOTE** getPressingRecipe will fail if the given stack size is smaller than the recipe item.
 
-// You can check if there is a pressing recipe available for this ItemStack
+```java
+/**
+ * @param src - the input item stack
+ * @return true, a recipe exists; otherwise false
+ */
 boolean hasPressingRecipe(ItemStack src);
 ```
-
-**NOTE** `getPressingResult` and `hasPressingRecipe` **WILL IGNORE STACK SIZE**.
-You must enforce the proper stack size checks in your code, the registry is meant only for retrieval of these results without much interference checks.
 
 ## Milk Registry
 
