@@ -21,9 +21,8 @@
 
 **API Documentation**
 
-[User API (2.5.x)](User-API-2.5.x)
-
-[User API (2.6.x)](User-API-2.6.x)
+[User API (2.5.x)](User-API-2.5.x)  
+[User API (2.6.x)](User-API-2.6.x)  
 [Developer API](Growthcraft-Developer-API-(2.5.x))
 
 **Dev Documentation**
