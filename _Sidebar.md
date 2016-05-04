@@ -3,19 +3,15 @@
 **In-Game Documentation**
  
 [Growthcraft Apples](Growthcraft-Apples)  
-
 [Growthcraft Bamboo](Growthcraft-Bamboo)  
-
 [Growthcraft Bees](Growthcraft-Bees)  
-
 [Growthcraft Cellar](Growthcraft-Cellar)  
-
+  [Growthcraft Cellar - Yeast](Growthcraft-Yeast-Production-and-uses)  
 [Growthcraft Fishtrap](Growthcraft-Fishtrap)  
 [Growthcraft Grapes](Growthcraft-Grapes)  
 [Growthcraft Hops](Growthcraft-Hops)  
 [Growthcraft Milk](Growthcraft-Milk)  
-[Growthcraft Rice](Growthcraft-Rice)  
-[Growthcraft Yeast](Growthcraft-Yeast-Production-and-uses)   
+[Growthcraft Rice](Growthcraft-Rice)     
 
 [FAQ and Troubleshooting](FAQ---Troubleshooting)
 
