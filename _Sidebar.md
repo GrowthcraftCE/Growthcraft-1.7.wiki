@@ -3,9 +3,13 @@
 **In-Game Documentation**
  
 [Growthcraft Apples](Growthcraft-Apples)  
+
 [Growthcraft Bamboo](Growthcraft-Bamboo)  
+
 [Growthcraft Bees](Growthcraft-Bees)  
+
 [Growthcraft Cellar](Growthcraft-Cellar)  
+
 [Growthcraft Fishtrap](Growthcraft-Fishtrap)  
 [Growthcraft Grapes](Growthcraft-Grapes)  
 [Growthcraft Hops](Growthcraft-Hops)  
@@ -18,6 +22,7 @@
 **API Documentation**
 
 [User API (2.5.x)](User-API-2.5.x)
+
 [User API (2.6.x)](User-API-2.6.x)
 [Developer API](Growthcraft-Developer-API-(2.5.x))
 
