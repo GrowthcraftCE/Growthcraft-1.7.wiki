@@ -26,7 +26,6 @@ Once the bee slot contains a bee, it will start producing honey (even if there a
 
 Dyes can be used as "bonemeals" to hasten the honey production process. As of 1.6.4, only Pink and Magenta dyes can be used. This bonus increases the rate at which bees, honey, and flowers are produced.
 
-
 The bee box will fill the comb slots first with honeycomb (empty). If the slots are filled with honeycombs, the bee box will then proceed on filling the empty combs with honey. In addition to these, the bee box will also spawn another bee in the bee slot periodically. Remember, the box will always prioritize filling the comb slots first before anything else.
 
 Take note though that this only happens when the weather condition is sunny. Rain/Snow/Thunderstorms will stop honey production.
