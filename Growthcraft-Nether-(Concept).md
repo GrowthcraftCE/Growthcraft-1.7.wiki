@@ -1,4 +1,4 @@
-The Nether, despite too hot for most plants from the overworld, is home to its own assortment of "plants" that can be cultivated:
+The Nether, despite too hot for most plants from the overworld, is home to its own assortment of "plants" that can be cultivated: [DEFUNCT]
 
 #Contents#
 
