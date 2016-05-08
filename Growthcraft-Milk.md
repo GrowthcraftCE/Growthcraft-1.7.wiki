@@ -90,6 +90,12 @@ There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenz
 > 14. After about 2 minutes or so the curds will be done, you can unpress the cheese press and right click with your hand to have unaged cheese block  
 > 15. Place unaged cheese block on ground, after about 2 minutes will change texture and be ready (unless its Cheddar or Monterey, in that case you have to wax the cheese after placing it on the ground)
 
+### Ricotta Cheese
+The ricotta cheese process is an abbreviated version of the regular cheese process.
+1. Use whey instead of milk.
+2. Skip the cheese ingredients step and go straight to straining it out with the cheese cloth.
+3. After pressing your drained ricotta curds, you do not age them. Instead, craft it with four wooden bowls to produce four ricotta bowls.
+
 ## Fluids
 
 ### Butter Milk
