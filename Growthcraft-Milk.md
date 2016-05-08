@@ -92,9 +92,10 @@ There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenz
 
 ### Ricotta Cheese
 The ricotta cheese process is an abbreviated version of the regular cheese process.
+
 1. Use whey instead of milk.
-2. Skip the cheese ingredients step and go straight to straining it out with the cheese cloth.
-3. After pressing your drained ricotta curds, you do not age them. Instead, craft it with four wooden bowls to produce four ricotta bowls.
+1. Skip the cheese ingredients step and go straight to straining it out with the cheese cloth.
+1. After pressing your drained ricotta curds, you do not age them. Instead, craft it with four wooden bowls to produce four ricotta bowls.
 
 ## Fluids
 
@@ -133,6 +134,8 @@ Skim milk is used as a drink and in making starter culture with the culture jar.
 #### Usage
 Skim Milk can be placed into a heated culture jar to produce starter cultures ([[images/itempanel_icons_16/Starter Culture.png|alt=Starter Culture]]) for making cheese.
 
+Skim Milk can also be placed in bottles for drinking. Drinking Skim Milk removes negative effects (like vanilla Milk) and heals a small amount of hunger and saturation. With fantasy effects enabled, Skim Milk provides a Speed boost.
+
 ### Rennet
 
 [[images/itempanel_icons_32/Rennet.png|alt=Rennet]] Rennet is produced by boiling Stomach or thistle with Water in the Brew Kettle.
@@ -146,7 +149,6 @@ Saltwater is used in the Brew Kettle to make Salt. You collect saltwater by scoo
 [[images/itempanel_icons_32/Kumis Bucket_5.png|alt=Vile Milk Bucket]] All good things can turn bad. Vile Milk has a percentage of a chance to inflict a harmful effect to those that consume it. Currently this is a creative only fluid.
 
 ### Whey
-
 Whey is drinkable and used while making ricotta cheese.
 
 
