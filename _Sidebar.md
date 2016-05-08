@@ -1,5 +1,7 @@
 **[Growthcraft](Home)** 
 
+[General Information](General Information)  
+
 **In-Game Documentation**
  
 [Growthcraft Apples](Growthcraft-Apples)  
