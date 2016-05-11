@@ -18,14 +18,21 @@ Only naturally generated apple leaves (through apple saplings) can bear apples. 
 
 Bonemeal can be applied to the apple to instantly advance it to its final stage.
 
-## Apple Cider
+## Booze
+### Apple Cider
 
 Apple Cider is a booze produced from apples.
 
-It restores 2 ![](images/Hungerbar.png). It also applies Absorption I for 90 seconds and has a chance to induce/increase Tipsy by of 60%.
+| ID | Name          | Tags                   | Food Stats     | Tipsy           | Effects                                                | Preparation Method                                                                 |
+| -- | ------------- | ---------------------- | ---------------| --------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| 0  | Apple Juice   | Young                  | ![][hungerbar] | n/a             | n/a                                                    | ![][apple] > ![][mech-press]                                                       |
+| 1  | Apple Cider   | Fermented              | ![][hungerbar] | (0:45) @ 4.5%   | Absorption I (1:30)                                    | Ferment `Young` Apple Cider WITH Brewers Yeast OR Netherwart                       |
+| 2  | Apple Cider   | Fermented, Potent      | ![][hungerbar] | (0:45) @ 8.0%   | Absorption II (:45)                                    | Ferment `Fermented` Apple Cider WITH Glowstone Dust                                |
+| 3  | Apple Cider   | Fermented, Extended    | ![][hungerbar] | (0:45) @ 4.5%   | Absorption I (4:00)                                    | Ferment `Fermented` Apple Cider WITH Redstone Dust                                 |
+| 4  | Silken Nectar | Fermented, Magical     | ![][hungerbar] | (0:45) @ 4.5%   | <Random Positive Buff> I (10:00)                       | Ferment `Fermented` Apple Cider WITH Ethereal Yeast                                |
+| 5  | Apple Cider   | Fermented, Intoxicated | ![][hungerbar] | (0:45) @ 11.25% | (80%) Absorption III (1:30) OR (20%) Wither III (1:30) | Ferment `Fermented, Potent` OR `Fermented, Extended` Apple Cider WITH Origin Yeast |
+| 6  | Apple Cider   | Fermented, Poisoned    | ![][hungerbar] | (0:45) @ 4.5%   | Poison I (1:30)                                        | Ferment ANY Apple Cider WITH Netherrash                                            |
 
-Extended Apple Ciders have Absorption I that lasts for 240.3 seconds. Potent Apple Ciders have Absorption II that lasts for only 45 seconds.
-
-## Production
-
-Apple cider is produced by pressing apples in the fruit press and transferring them to fermenting barrels.
+[apple]: images/itempanel_icons_16/apple.png "Apple"
+[mech-press]: images/itempanel_icons_32/mechanical_press.png "Mechanical Press"
+[hungerbar]: images/Hungerbar.png "Hungerbar"
