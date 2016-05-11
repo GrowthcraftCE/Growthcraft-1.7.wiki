@@ -23,15 +23,25 @@ Bonemeal can be applied to the apple to instantly advance it to its final stage.
 
 Apple Cider is a booze produced from apples.
 
-ID | Name          | Tags                   | Food Stats     | Tipsy           | Effects                                                | Preparation Method
--- | ------------- | ---------------------- | ---------------| --------------- | ------------------------------------------------------ | ----------------------------------------------------------------------------------
-0  | Apple Juice   | Young                  | ![][hungerbar] | n/a             | n/a                                                    | ![][apple] > ![][mech-press]
-1  | Apple Cider   | Fermented              | ![][hungerbar] | (0:45) @ 4.5%   | Absorption I (1:30)                                    | Ferment `Young` Apple Cider WITH Brewers Yeast OR Netherwart
-2  | Apple Cider   | Fermented, Potent      | ![][hungerbar] | (0:45) @ 8.0%   | Absorption II (:45)                                    | Ferment `Fermented` Apple Cider WITH Glowstone Dust
-3  | Apple Cider   | Fermented, Extended    | ![][hungerbar] | (0:45) @ 4.5%   | Absorption I (4:00)                                    | Ferment `Fermented` Apple Cider WITH Redstone Dust
-4  | Silken Nectar | Fermented, Magical     | ![][hungerbar] | (0:45) @ 4.5%   | <Random Positive Buff> I (10:00)                       | Ferment `Fermented` Apple Cider WITH Ethereal Yeast
-5  | Apple Cider   | Fermented, Intoxicated | ![][hungerbar] | (0:45) @ 11.25% | (80%) Absorption III (1:30) OR (20%) Wither III (1:30) | Ferment `Fermented, Potent` OR `Fermented, Extended` Apple Cider WITH Origin Yeast
-6  | Apple Cider   | Fermented, Poisoned    | ![][hungerbar] | (0:45) @ 4.5%   | Poison I (1:30)                                        | Ferment ANY Apple Cider WITH Netherrash
+| ID | Name          | Tags                   | Preparation Method                                                                 |
+| -- | ------------- | ---------------------- | ---------------------------------------------------------------------------------- |
+| 0  | Apple Juice   | Young                  | ![][apple] > ![][mech-press]                                                       |
+| 1  | Apple Cider   | Fermented              | Ferment `Young` Apple Cider WITH Brewers Yeast OR Netherwart                       |
+| 2  | Apple Cider   | Fermented, Potent      | Ferment `Fermented` Apple Cider WITH Glowstone Dust                                |
+| 3  | Apple Cider   | Fermented, Extended    | Ferment `Fermented` Apple Cider WITH Redstone Dust                                 |
+| 4  | Silken Nectar | Fermented, Magical     | Ferment `Fermented` Apple Cider WITH Ethereal Yeast                                |
+| 5  | Apple Cider   | Fermented, Intoxicated | Ferment `Fermented, Potent` OR `Fermented, Extended` Apple Cider WITH Origin Yeast |
+| 6  | Apple Cider   | Fermented, Poisoned    | Ferment ANY Apple Cider WITH Netherrash                                            |
+
+| ID | Name          | Tipsy           | Effects                                                | Food Stats     |
+| -- | ------------- | --------------- | ------------------------------------------------------ | ---------------|
+| 0  | Apple Juice   | n/a             | n/a                                                    | ![][hungerbar] |
+| 1  | Apple Cider   | (0:45) @ 4.5%   | Absorption I (1:30)                                    | ![][hungerbar] |
+| 2  | Apple Cider   | (0:45) @ 8.0%   | Absorption II (:45)                                    | ![][hungerbar] |
+| 3  | Apple Cider   | (0:45) @ 4.5%   | Absorption I (4:00)                                    | ![][hungerbar] |
+| 4  | Silken Nectar | (0:45) @ 4.5%   | <Random Positive Buff> I (10:00)                       | ![][hungerbar] |
+| 5  | Apple Cider   | (0:45) @ 11.25% | (80%) Absorption III (1:30) OR (20%) Wither III (1:30) | ![][hungerbar] |
+| 6  | Apple Cider   | (0:45) @ 4.5%   | Poison I (1:30)                                        | ![][hungerbar] |
 
 [apple]: images/itempanel_icons_16/apple.png "Apple"
 [mech-press]: images/itempanel_icons_32/mechanical_press.png "Mechanical Press"
