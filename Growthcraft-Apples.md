@@ -35,7 +35,7 @@ Apple Cider is a booze produced from apples.
 
 | ID | Name          | Tipsy           | Effects                                                | Food Stats     |
 | -- | ------------- | --------------- | ------------------------------------------------------ | ---------------|
-| 0  | Apple Juice   | n/a             | n/a                                                    | ![][hungerbar] |
+| 0  | Apple Juice   | n/a             | n/a                                                    |  |
 
 | 1  | Apple Cider   | (0:45) @ 4.5%   | Absorption I (1:30)                                    | ![][hungerbar] |
 | 2  | Apple Cider   | (0:45) @ 8.0%   | Absorption II (:45)                                    | ![][hungerbar] |
