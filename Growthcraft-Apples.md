@@ -23,20 +23,19 @@ Bonemeal can be applied to the apple to instantly advance it to its final stage.
 
 Apple Cider is a booze produced from apples.
 
-| ID | Name          | Tags                   | Preparation Method                                                                 |
-| -- | ------------- | ---------------------- | ---------------------------------------------------------------------------------- |
-| 0  | Apple Juice   | Young                  | ![][apple] > ![][mech-press]                                                       |
-| 1  | Apple Cider   | Fermented              | Ferment `Young` Apple Cider WITH Brewers Yeast OR Netherwart                       |
-| 2  | Apple Cider   | Fermented, Potent      | Ferment `Fermented` Apple Cider WITH Glowstone Dust                                |
-| 3  | Apple Cider   | Fermented, Extended    | Ferment `Fermented` Apple Cider WITH Redstone Dust                                 |
-| 4  | Silken Nectar | Fermented, Magical     | Ferment `Fermented` Apple Cider WITH Ethereal Yeast                                |
-| 5  | Apple Cider   | Fermented, Intoxicated | Ferment `Fermented, Potent` OR `Fermented, Extended` Apple Cider WITH Origin Yeast |
-| 6  | Apple Cider   | Fermented, Poisoned    | Ferment ANY Apple Cider WITH Netherrash                                            |
+| ID | Name          | Tags                   |
+| -- | ------------- | ---------------------- |
+| 0  | Apple Juice   | Young                  |
+| 1  | Apple Cider   | Fermented              |
+| 2  | Apple Cider   | Fermented, Potent      |
+| 3  | Apple Cider   | Fermented, Extended    |
+| 4  | Silken Nectar | Fermented, Magical     |
+| 5  | Apple Cider   | Fermented, Intoxicated |
+| 6  | Apple Cider   | Fermented, Poisoned    |
 
 | ID | Name          | Tipsy           | Effects                                                | Food Stats     |
 | -- | ------------- | --------------- | ------------------------------------------------------ | ---------------|
 | 0  | Apple Juice   | n/a             | n/a                                                    | ![][hungerbar] |
-
 | 1  | Apple Cider   | (0:45) @ 4.5%   | Absorption I (1:30)                                    | ![][hungerbar] |
 | 2  | Apple Cider   | (0:45) @ 8.0%   | Absorption II (:45)                                    | ![][hungerbar] |
 | 3  | Apple Cider   | (0:45) @ 4.5%   | Absorption I (4:00)                                    | ![][hungerbar] |
