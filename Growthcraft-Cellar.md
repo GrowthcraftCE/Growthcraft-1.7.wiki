@@ -145,17 +145,17 @@ The Brewer is a villager which sells booze for emeralds. It spawns alongside its
 
 | Sells | Price |
 | ----- |:-----:|
-| iconitemAppleCiderpng.pngApple Cider| iconitemEmerald.pngx 1-2 |
-| iconitemAppleCiderpng.pngPotent Apple Cider| iconitemEmerald.pngx 2-3 |
-| iconitemAppleCiderpng.pngExtended Apple Cider| iconitemEmerald.pngx 2-3 |
-| iconitemGrapeWine.pngGrape Wine| iconitemEmerald.pngx 1-2 |
-| iconitemGrapeWine.pngPotent Grape Wine| iconitemEmerald.pngx 2-3 |
-| iconitemGrapeWine.pngExtended Grape Wine| iconitemEmerald.pngx 2-3 |
-| iconitemAle.pngAle| iconitemEmerald.pngx 1-2 |
-| iconitemAle.pngPotent Ale| iconitemEmerald.pngx 2-3 |
-| iconitemAle.pngExtended Ale| iconitemEmerald.pngx 2-3 |
-| iconitemSake.pngSake| iconitemEmerald.pngx 1-2 |
-| iconitemSake.pngPotent Sake| iconitemEmerald.pngx 2-3 |
+| iconitemAppleCiderpng.pngApple Cider | iconitemEmerald.pngx 1-2 |
+| iconitemAppleCiderpng.pngPotent Apple Cider | iconitemEmerald.pngx 2-3 |
+| iconitemAppleCiderpng.pngExtended Apple Cider | iconitemEmerald.pngx 2-3 |
+| iconitemGrapeWine.pngGrape Wine | iconitemEmerald.pngx 1-2 |
+| iconitemGrapeWine.pngPotent Grape Wine | iconitemEmerald.pngx 2-3 |
+| iconitemGrapeWine.pngExtended Grape Wine | iconitemEmerald.pngx 2-3 |
+| iconitemAle.pngAle | iconitemEmerald.pngx 1-2 |
+| iconitemAle.pngPotent Ale | iconitemEmerald.pngx 2-3 |
+| iconitemAle.pngExtended Ale | iconitemEmerald.pngx 2-3 |
+| iconitemSake.pngSake | iconitemEmerald.pngx 1-2 |
+| iconitemSake.pngPotent Sake | iconitemEmerald.pngx 2-3 |
 | iconitemSake.pngExtended Sake | iconitemEmerald.pngx 2-3 |
 | iconitemMead.pngMead | iconitemEmerald.pngx 1-2 |
 | iconitemMead.pngPotent Mead | iconitemEmerald.pngx 2-3 |
