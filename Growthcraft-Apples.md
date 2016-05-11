@@ -23,9 +23,9 @@ Bonemeal can be applied to the apple to instantly advance it to its final stage.
 
 Apple Cider is a booze produced from apples.
 
-| A | B |
-| - | - |
-| 0 | 1 |
+| A | B | 
+| - | - | 
+| 0 | 1 | 
 
 | ID | Name          | Tags                   |
 | -- | ------------- | ---------------------- |
