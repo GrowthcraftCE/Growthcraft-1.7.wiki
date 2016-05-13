@@ -22,7 +22,7 @@ Bonemeal can be applied to the apple to instantly advance it to its final stage.
 ### Apple Cider
 
 | ID | Name          | Tipsy           | Effects                                                | Food Stats      | Tags                   | Preparation Method                                                                 |
-| -- | ------------- | --------------- | ------------------------------------------------------ | --------------- | ---------------------- | ---------------------------------------------------------------------------------- |
+| --- | ------------- | --------------- | ------------------------------------------------------ | --------------- | ---------------------- | ---------------------------------------------------------------------------------- |
 | 0  | Apple Juice   | n/a             | n/a                                                    | ![][hungerbar]  | Young                  | ![][apple] > ![][mech-press]                                                       |
 | 1  | Apple Cider   | (0:45) @ 4.5%   | Absorption I (1:30)                                    | ![][hungerbar]  | Fermented              | Ferment `Young` Apple Cider WITH Brewers Yeast OR Netherwart                       |
 | 2  | Apple Cider   | (0:45) @ 8.0%   | Absorption II (:45)                                    | ![][hungerbar]  | Fermented, Potent      | Ferment `Fermented` Apple Cider WITH Glowstone Dust                                |
