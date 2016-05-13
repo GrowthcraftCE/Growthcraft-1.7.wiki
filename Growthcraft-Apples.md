@@ -21,16 +21,22 @@ Bonemeal can be applied to the apple to instantly advance it to its final stage.
 ## Booze
 ### Apple Cider
 
-| ID  | Name          | Tipsy           | Effects                                                | Food Stats      | Tags                   | Preparation Method                                                                 |
-| --- | ------------- | --------------- | ------------------------------------------------------ | --------------- | ---------------------- | ---------------------------------------------------------------------------------- |
-| 0   | Apple Juice   | n/a             | n/a                                                    | ![][hungerbar]  | Young                  | ![][apple] > ![][mech-press]                                                       |
-| 1   | Apple Cider   | (0:45) @ 4.5%   | Absorption I (1:30)                                    | ![][hungerbar]  | Fermented              | Ferment `Young` Apple Cider WITH Brewers Yeast OR Netherwart                       |
-| 2   | Apple Cider   | (0:45) @ 8.0%   | Absorption II (:45)                                    | ![][hungerbar]  | Fermented, Potent      | Ferment `Fermented` Apple Cider WITH Glowstone Dust                                |
-| 3   | Apple Cider   | (0:45) @ 4.5%   | Absorption I (4:00)                                    | ![][hungerbar]  | Fermented, Extended    | Ferment `Fermented` Apple Cider WITH Redstone Dust                                 |
-| 4   | Silken Nectar | (0:45) @ 4.5%   | <Random Positive Buff> I (10:00)                       | ![][hungerbar]  | Fermented, Magical     | Ferment `Fermented` Apple Cider WITH Ethereal Yeast                                |
-| 5   | Apple Cider   | (0:45) @ 11.25% | (80%) Absorption III (1:30) OR (20%) Wither III (1:30) | ![][hungerbar]  | Fermented, Intoxicated | Ferment `Fermented, Potent` OR `Fermented, Extended` Apple Cider WITH Origin Yeast |
-| 6   | Apple Cider   | (0:45) @ 4.5%   | Poison I (1:30)                                        | ![][hungerbar]  | Fermented, Poisoned    | Ferment ANY Apple Cider WITH Netherrash                                            |
+| ID  | Name          | Tipsy           | Effects                                                | Food Stats      | Tags                   | Preparation Method                                                                      |
+| --- | ------------- | --------------- | ------------------------------------------------------ | --------------- | ---------------------- | --------------------------------------------------------------------------------------- |
+| 0   | Apple Juice   | n/a             | n/a                                                    | ![][hungerbar]  | Young                  | ![][apple] > ![][mech-press]                                                            |
+| 1   | Apple Cider   | (0:45) @ 4.5%   | Absorption I (1:30)                                    | ![][hungerbar]  | Fermented              | Ferment `Young` Apple Cider WITH ![][brewers-yeast] OR ![][nether-wart]                 |
+| 2   | Apple Cider   | (0:45) @ 8.0%   | Absorption II (:45)                                    | ![][hungerbar]  | Fermented, Potent      | Ferment `Fermented` Apple Cider WITH ![][glowstone-dust]                                |
+| 3   | Apple Cider   | (0:45) @ 4.5%   | Absorption I (4:00)                                    | ![][hungerbar]  | Fermented, Extended    | Ferment `Fermented` Apple Cider WITH ![][redstone-dust]                                 |
+| 4   | Silken Nectar | (0:45) @ 4.5%   | `<Random Positive Buff>` I (10:00)                     | ![][hungerbar]  | Fermented, Magical     | Ferment `Fermented` Apple Cider WITH ![][ethereal-yeast]                                |
+| 5   | Apple Cider   | (0:45) @ 11.25% | (80%) Absorption III (1:30) OR (20%) Wither III (1:30) | ![][hungerbar]  | Fermented, Intoxicated | Ferment `Fermented, Potent` OR `Fermented, Extended` Apple Cider WITH ![][origin-yeast] |
+| 6   | Apple Cider   | (0:45) @ 4.5%   | Poison I (1:30)                                        | ![][hungerbar]  | Fermented, Poisoned    | Ferment ANY Apple Cider WITH Netherrash                                                 |
 
 [apple]: images/itempanel_icons_16/apple.png "Apple"
-[mech-press]: images/itempanel_icons_32/mechanical_press.png "Mechanical Press"
+[brewers-yeast]: images/itempanel_icons_16/brewers_yeast.png "Brewers Yeast"
+[ethereal-yeast]: images/itempanel_icons_16/ethereal_yeast.png "Ethereal Yeast"
+[glowstone-dust]: images/itempanel_icons_16/glowstone_dust.png "Glowstone Dust"
 [hungerbar]: images/Hungerbar.png "Hungerbar"
+[mech-press]: images/itempanel_icons_32/mechanical_press.png "Mechanical Press"
+[nether-wart]: images/itempanel_icons_16/nether_wart.png "Nether Wart"
+[origin-yeast]: images/itempanel_icons_16/origin_yeast.png "Origin Yeast"
+[redstone-dust]: images/itempanel_icons_16/redstone.png "Redstone"
