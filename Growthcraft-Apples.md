@@ -31,12 +31,12 @@ Bonemeal can be applied to the apple to instantly advance it to its final stage.
 | 5   | Apple Cider   | (0:45) @ 11.25% | (80%) Absorption III (1:30) OR (20%) Wither III (1:30) | ![][hungerbar]  | Fermented, Intoxicated | Ferment `Fermented, Potent` OR `Fermented, Extended` Apple Cider WITH ![][origin-yeast] |
 | 6   | Apple Cider   | (0:45) @ 4.5%   | Poison I (1:30)                                        | ![][hungerbar]  | Fermented, Poisoned    | Ferment ANY Apple Cider WITH Netherrash                                                 |
 
-[apple]: images/itempanel_icons_16/apple.png "Apple"
-[brewers-yeast]: images/itempanel_icons_16/brewers_yeast.png "Brewers Yeast"
-[ethereal-yeast]: images/itempanel_icons_16/ethereal_yeast.png "Ethereal Yeast"
-[glowstone-dust]: images/itempanel_icons_16/glowstone_dust.png "Glowstone Dust"
+[apple]: images/itempanel_icons_32/apple.png "Apple"
+[brewers-yeast]: images/itempanel_icons_32/brewers_yeast.png "Brewers Yeast"
+[ethereal-yeast]: images/itempanel_icons_32/ethereal_yeast.png "Ethereal Yeast"
+[glowstone-dust]: images/itempanel_icons_32/glowstone_dust.png "Glowstone Dust"
 [hungerbar]: images/Hungerbar.png "Hungerbar"
 [mech-press]: images/itempanel_icons_32/mechanical_press.png "Mechanical Press"
-[nether-wart]: images/itempanel_icons_16/nether_wart.png "Nether Wart"
-[origin-yeast]: images/itempanel_icons_16/origin_yeast.png "Origin Yeast"
-[redstone-dust]: images/itempanel_icons_16/redstone.png "Redstone"
+[nether-wart]: images/itempanel_icons_32/nether_wart.png "Nether Wart"
+[origin-yeast]: images/itempanel_icons_32/origin_yeast.png "Origin Yeast"
+[redstone-dust]: images/itempanel_icons_32/redstone.png "Redstone"
