@@ -43,11 +43,11 @@ Beeswax is integral in sealing your cheese to preserve and age it. It is used to
 
 ### Butter
 
-Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_32/Butter_Churn.png|alt=Butter Churn]].
+Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_32/butter_churn.png|alt=Butter Churn]].
 
 ### Calf Stomach
 
-[[images/itempanel_icons_32/Stomach.png|alt=Stomach]] Stomach drops from baby cows. It is boiled in the Brew Kettle to produce Rennet.
+[[images/itempanel_icons_32/stomach.png|alt=Stomach]] Stomach drops from baby cows. It is boiled in the Brew Kettle to produce Rennet.
 
 ### Cheesecloth
 
