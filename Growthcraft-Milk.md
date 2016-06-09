@@ -43,7 +43,7 @@ Beeswax is integral in sealing your cheese to preserve and age it. It is used to
 
 ### Butter
 
-Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_32/Butter Churn.png|alt=Butter Churn]].
+Butter is an edible item and comes in two variants unsalted and salted. It is produced by placing Milk into a Butter Churn [[images/itempanel_icons_32/Butter_Churn.png|alt=Butter Churn]].
 
 ### Calf Stomach
 
@@ -109,7 +109,7 @@ Cream is used to make butter and ice cream.
 
 ### Kumis
 
-[[images/itempanel_icons_32/Kumis Bucket.png|alt=Kumis Bucket]] Kumis is a fermented dairy beverage. It has a low alcohol content, comparable to a lite ale. When using Cow's Milk instead of the traditional mare's milk the recipe caps out around 4.5% ABV. Growthcraft Milk provides five variations of Kumis.
+[[images/itempanel_icons_32/Kumis_Bucket.png|alt=Kumis Bucket]] Kumis is a fermented dairy beverage. It has a low alcohol content, comparable to a lite ale. When using Cow's Milk instead of the traditional mare's milk the recipe caps out around 4.5% ABV. Growthcraft Milk provides five variations of Kumis.
 
 Fermented
 Fermented, Potent
@@ -129,10 +129,10 @@ Fermented, Intoxicated
 Skim milk is used as a drink and in making starter culture with the culture jar.
 
 #### Crafting
-[[images/itempanel_icons_32/Skim Milk.png|alt=Skim Milk]] Skim milk is produced by placing a bucket of Milk into the Pancheon.
+[[images/itempanel_icons_32/Skim_Milk.png|alt=Skim Milk]] Skim milk is produced by placing a bucket of Milk into the Pancheon.
 
 #### Usage
-Skim Milk can be placed into a heated culture jar to produce starter cultures ([[images/itempanel_icons_16/Starter Culture.png|alt=Starter Culture]]) for making cheese.
+Skim Milk can be placed into a heated culture jar to produce starter cultures ([[images/itempanel_icons_16/Starter_Culture.png|alt=Starter Culture]]) for making cheese.
 
 Skim Milk can also be placed in bottles for drinking. Drinking Skim Milk removes negative effects (like vanilla Milk) and heals a small amount of hunger and saturation. With fantasy effects enabled, Skim Milk provides a Speed boost.
 
@@ -146,7 +146,7 @@ Saltwater is used in the Brew Kettle to make Salt. You collect saltwater by scoo
 
 ### Vile Milk
 
-[[images/itempanel_icons_32/Kumis Bucket_5.png|alt=Vile Milk Bucket]] All good things can turn bad. Vile Milk has a percentage of a chance to inflict a harmful effect to those that consume it. Currently this is a creative only fluid.
+[[images/itempanel_icons_32/Kumis_Bucket_5.png|alt=Vile Milk Bucket]] All good things can turn bad. Vile Milk has a percentage of a chance to inflict a harmful effect to those that consume it. Currently this is a creative only fluid.
 
 ### Whey
 Whey is drinkable and used while making ricotta cheese.
