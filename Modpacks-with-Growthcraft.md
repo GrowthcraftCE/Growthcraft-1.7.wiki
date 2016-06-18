@@ -1,4 +1,5 @@
 A list of modpacks which include Growthcraft.
+
 All modpacks list here have been granted permission, and their links will will lead to their github project pages, project pages, OR their mod list.
 
 If you would like to have a change to your modpack link, name, etc. Please open an [issue](https://github.com/Alatyami/Growthcraft-1.7/issues), it will be fixed. 
@@ -10,12 +11,18 @@ If you received a in your issue:
 
 Then your modpack has been approved, and will be added to the list below.
 
+
+This is here because (@IceDragon200) is a lazy dragon.
 ```markdown
 [![Modpack Approved](https://raw.githubusercontent.com/GrowthcraftCE/Growthcraft-DesignDocs/master/imgs/GC_Modpack_Approved_128.png)](https://github.com/GrowthcraftCE/Growthcraft-1.7/wiki/Modpacks-with-Growthcraft#your-modpack-has-been-approved)
 ```
 
 ## Modpacks
 ### Named
+* [Magic Theory 2] (http://modlister.com/user/Shadows_of_Fire)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/384)
+
 * [Total Penumbra] (http://pastebin.com/X04amVh2)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/383)
