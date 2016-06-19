@@ -32,9 +32,11 @@ Another key ingredient to making cheese is Rennet. Rennet is a complex of enzyme
 
 ## Cheese Vat
 
-The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. Add five buckets of Milk and one bottle of Rennet to the Cheese Vat. Using a sword, right click the Cheese Vat to stir the mixture and start the process. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. Next you will need to add Salt, Starter Culture, and the corresponding ingredient to make the style of cheese that you want. 
+The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. Add five buckets of Milk and one bottle of Rennet to the Cheese Vat. Add two Start Culture by right-clicking the vat with the Starter Culture in hand. Using a sword, right click the Cheese Vat to stir the mixture and start the process. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. Next you will need to add Salt, Starter Culture, and the corresponding ingredient to make the style of cheese that you want. 
 
 ### Salt
+
+[[images\itempanel_icons_32\salt.png]] Salt can be obtained by filling a bucket in an Ocean Biome and drying it in a furnace. Note: By default obtaining Salt Water Buckets is disabled. You can enable it via the Growthcraft Core configuration file.
 
 ## Drying Your Cheese
 
