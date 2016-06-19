@@ -1,6 +1,6 @@
 # Cheese Production
 
-Version: Growthcraft 2.6.2
+_Growthcraft 2.6.2_
 
 In order to get started with making cheese using the Growthcraft Milk module, you will need a Cheese Vat, some starter culture, and some rennet. With these three basic components you will be off to a good start in making some good, well aged, cheeses that you can share with others.
 
