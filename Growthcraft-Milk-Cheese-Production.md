@@ -36,7 +36,7 @@ The Cheese Vat is used to make the curd required for making your cheese. To make
 
 ### Salt
 
-[[images\itempanel_icons_32\salt.png|alt=Salt]] Salt can be obtained by filling a bucket in an Ocean Biome and drying it in a furnace. Note: By default obtaining Salt Water Buckets is disabled. You can enable it via the Growthcraft Core configuration file.
+[[images/itempanel_icons_32/salt.png|alt=Salt]] Salt can be obtained by filling a bucket in an Ocean Biome and drying it in a furnace. Note: By default obtaining Salt Water Buckets is disabled. You can enable it via the Growthcraft Core configuration file.
 
 ## Drying Your Cheese
 
