@@ -1,6 +1,6 @@
 # Cheese Production
 
-Growthcraft 2.5.2
+Growthcraft 2.6.2
 
 In order to get started with making cheese using the Growthcraft Milk module, you will need a Cheese Vat, some starter culture, and some rennet. With these three basic components you will be off to a good start in making some good, well aged, cheeses that you can share with others.
 
@@ -32,14 +32,13 @@ Another key ingredient to making cheese is Rennet. Rennet is a complex of enzyme
 
 ## Cheese Vat
 
-The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. Add five buckets of Milk and one bucket of Milk to the Cheese Vat. Using a sword, right click the Cheese Vat to stir the mixture and start the process. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. Next you will need to add Salt, Starter Culture, and the coresponding ingredient to make the style of cheese that you want. 
+The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. Add five buckets of Milk and one bottle of Rennet to the Cheese Vat. Using a sword, right click the Cheese Vat to stir the mixture and start the process. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. Next you will need to add Salt, Starter Culture, and the corresponding ingredient to make the style of cheese that you want. 
 
 ### Salt
 
 ## Drying Your Cheese
 
 After the cheese vat is done mixing your cheese, you will need to use a cheese cloth to extract the cheese. The undrained cheese will then need to be hung to dry. It doesn't take long for it to change colors. 
-
 
 ### Recipes
 
