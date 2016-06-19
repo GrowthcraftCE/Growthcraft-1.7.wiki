@@ -46,6 +46,14 @@ After the cheese vat is done mixing your cheese, you will need to use a cheese c
 
 The Cheese Press is used to press out the remaining moisture from your cheese. After you place your cheese in the press you will need to use a Sword to activate it or use a lever. After the press has completed, you will have an unwaxed version of your cheese.
 
+## Beeswax
+
+Beeswax is used to seal Cheddar and Monterey cheese. Beeswax comes from Growthcraft Bees and is made from nine empty honey combs in a crafting table. It can be dyed with red or black. You apply the wax by placing the cheese down and then right clicking it with the wax. Do not try and move it while it is still aging.
+
+## Aged Cheese
+
+After your cheese has aged, you can slice it by right clicking it.
+
 ### Recipes
 
 Salt is produced by taking saltwater from oceanic biomes by using a bucket or bottle, and placing it in a furnace. This will produce a bucket or bottle of salt. Salt can then be taken out of the bucket or bottle.
@@ -56,24 +64,8 @@ Salt is produced by taking saltwater from oceanic biomes by using a bucket or bo
 | ------ | ----------- |
 | Chedder | 1 x Salt, 1 x Starter Culture, 1 x Orange Dye |
 | Gorgonzola | Salt, Fruit (Apple or Growthcraft Grapes, anything that was registered as foodFuit) |
-
-
-* **Emmentaler/Swiss**
-1. 1 Salt
-2. 1 Wheat (cropWheat)
-
-* **Appenzeller**
-1. 1 Salt
-2. 1 Bucket of Wine (any grape wine will suffice, anything tagged with "wine" via the FluidDictionary), Or 1 Bucket of Cider (any apple cider will suffice, anything tagged with "cider" via the FluidDictionary)
-
-* **Asiago**
-1. 2 Salt
-2. 1 Yellow Dye (dyeYellow)
-
-* **Parmesan**
-1. 1 Salt
-2. 1 White Dye (dyeWhite)
-
-* **Monterey**
-1. 1 Salt
-2. 1 Red Dye (dyeRed)
+| Emmentaler/Swiss | 1 Salt, 1 Wheat (cropWheat) |
+| Appenzeller | 1 Salt, 1 Bucket of Wine (any grape wine will suffice, anything tagged with "wine" via the FluidDictionary), Or 1 Bucket of Cider (any apple cider will suffice, anything tagged with "cider" via the FluidDictionary) |
+| Asiago | 2 Salt, 1 Yellow Dye (dyeYellow) |
+| Parmesan | 1 Salt, 1 White Dye (dyeWhite) |
+| Monterey | 1 Salt, 1 Red Dye (dyeRed) |
