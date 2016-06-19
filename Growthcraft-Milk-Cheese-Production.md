@@ -32,7 +32,7 @@ Another key ingredient to making cheese is Rennet. Rennet is a complex of enzyme
 
 ## Cheese Vat
 
-The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. Add five buckets of Milk and one bottle of Rennet to the Cheese Vat. Add two Start Culture by right-clicking the vat with the Starter Culture in hand. Using a sword, right click the Cheese Vat to stir the mixture and start the process. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. Next you will need to add Salt, Starter Culture, and the corresponding ingredient to make the style of cheese that you want. 
+The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. Add five buckets of Milk and one bottle of Rennet to the Cheese Vat. Add one Start Culture by right-clicking the vat with the Starter Culture in hand. Using a sword, right click the Cheese Vat to stir the mixture and start the process. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. Next you will need to add Salt, Starter Culture, and the corresponding ingredient to make the style of cheese that you want. It is important to not click to fast as there are three inventory slots and if you double click or your click is not registered, the vat will not working correctly.
 
 ### Salt
 
@@ -40,7 +40,11 @@ The Cheese Vat is used to make the curd required for making your cheese. To make
 
 ## Drying Your Cheese
 
-After the cheese vat is done mixing your cheese, you will need to use a cheese cloth to extract the cheese. The undrained cheese will then need to be hung to dry. It doesn't take long for it to change colors. 
+After the cheese vat is done mixing your cheese, you will need to use a cheese cloth to extract the cheese by right clicking the Vat with your cloth in hand. Then you will need to hang the resulting curds by attaching it to the underside of block. You will immediately see the moisture draining from it. It doesn't take long for it to change colors. After the curds have dried and changed colors remove it by right clicking it and place it into the Cheese Press.
+
+## Pressing Your Cheese
+
+The Cheese Press is used to press out the remaining moisture from your cheese. After you place your cheese in the press you will need to use a Sword to activate it or use a lever. After the press has completed, you will have an unwaxed version of your cheese.
 
 ### Recipes
 
@@ -50,8 +54,7 @@ Salt is produced by taking saltwater from oceanic biomes by using a bucket or bo
 
 | Cheese | Ingredients |
 | ------ | ----------- |
-| Chedder | 1 x Salt
-1 x Orange Dye |
+| Chedder | 1 x Salt, 1 x Starter Culture, 1 x Orange Dye |
 | Gorgonzola | Salt, Fruit (Apple or Growthcraft Grapes, anything that was registered as foodFuit) |
 
 
