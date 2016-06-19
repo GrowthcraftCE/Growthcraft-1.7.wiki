@@ -50,7 +50,8 @@ Salt is produced by taking saltwater from oceanic biomes by using a bucket or bo
 
 | Cheese | Ingredients |
 | ------ | ----------- |
-| Chedder | Salt, Orange Dye |
+| Chedder | 1 x Salt
+1 x Orange Dye |
 | Gorgonzola | Salt, Fruit (Apple or Growthcraft Grapes, anything that was registered as foodFuit) |
 
 
