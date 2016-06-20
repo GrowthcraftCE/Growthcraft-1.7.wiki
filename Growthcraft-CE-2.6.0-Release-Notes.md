@@ -1,8 +1,17 @@
+## 2.6.2 Fixes / New Features
+Pull Request: [2.6.2 Changes](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/386)
+Release Date: Pending
+* #385 - Fixed Cellar tiles crashing during a gui sync
 
+## 2.6.1 Fixes / New Features
+Pull Request: [2.6.1 Changes](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/376)
+Release Date: June 12, 2016
+* Fixed Booze young variants reducing saturation (they should have increased it instead)
+* #375 - Fixed all cellar devices (Ferment Barrel, Brew Kettle, Culture Jar, Fruit Press) guis, fluid amounts over 65535 would cause wrap-around and other odd bugs.
 
-[Release PR](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/307)
-
-## Fixes / New Features
+## 2.6.0 Fixes / New Features
+Pull Request: [Release PR](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/307)
+Release Date: June 5, 2016
 * #306 - Salt Bucket duplication bug
 * #311 - Thistle spread logic was broken
 * #322 - Critical bug with `FluidHandler` blocks causing a refresh when nothing changed
