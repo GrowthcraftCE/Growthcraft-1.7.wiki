@@ -61,7 +61,7 @@ After your cheese has aged, you can slice it by right clicking it.
 | Cheese | Ingredients |
 | ------ | ----------- |
 | Chedder | 1 x Salt, 1 x Starter Culture, 1 x Orange Dye |
-| Gorgonzola | Salt, Fruit (Apple or Growthcraft Grapes, anything that was registered as foodFuit) |
+| Gorgonzola | 1 x Salt, 1 x Fruit (Apple or Growthcraft Grapes, anything that was registered as foodFuit) |
 | Emmentaler/Swiss | 1 Salt, 1 Wheat (cropWheat) |
 | Appenzeller | 1 Salt, 1 Bucket of Wine (any grape wine will suffice, anything tagged with "wine" via the FluidDictionary), Or 1 Bucket of Cider (any apple cider will suffice, anything tagged with "cider" via the FluidDictionary) |
 | Asiago | 2 Salt, 1 Yellow Dye (dyeYellow) |
