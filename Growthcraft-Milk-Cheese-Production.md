@@ -32,7 +32,9 @@ Another key ingredient to making cheese is Rennet. Rennet is a complex of enzyme
 
 ## Cheese Vat
 
-The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. Add five buckets of Milk and one bottle of Rennet to the Cheese Vat. Add one Start Culture by right-clicking the vat with the Starter Culture in hand. Using a sword, right click the Cheese Vat to stir the mixture and start the process. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. Next you will need to add Salt, Starter Culture, and the corresponding ingredient to make the style of cheese that you want. It is important to not click to fast as there are three inventory slots and if you double click or your click is not registered, the vat will not working correctly.
+The Cheese Vat is used to make the curd required for making your cheese. To make the cheese vat place a Brew Kettle into a crafting table. 
+
+To start making cheese you will need to make Milk Curds. This is done by adding five buckets of Milk, one bottle of Rennet, and one Starter Culture. Using a sword, right click the Cheese Vat to cut the curds and start the process of making the mixture into Milk Curds. As soon as the fluid turns green, you can extract the Whey with a bucket, which is a waste product. You will now have Milk Curds in the Cheese Vat. Next you will need to add Salt, and the corresponding ingredient to make the style of cheese that you want. It is important to not click to fast as there are three inventory slots and if you double click or your click is not registered, the vat will not work correctly.
 
 ### Salt
 
