@@ -52,7 +52,7 @@ Beeswax is used to seal Cheddar and Monterey cheese. Beeswax comes from Growthcr
 
 ## Aged Cheese
 
-After your cheese has aged, you can slice it by right clicking it.
+In order for your cheese to be edible, you must age it. You age cheese by placing down. After a couple of minutes you will have an aged version of your cheese. After your cheese has aged, you can slice it by right clicking it to produce 64 edible slices of cheese.
 
 ### Recipes
 
