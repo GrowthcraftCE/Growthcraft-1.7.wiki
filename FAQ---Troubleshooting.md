@@ -89,6 +89,9 @@ Added in 2.5.0's development is a config option to disable the Discard button.
 
 First up, we've tried my utmost hardest to make that class as bulletproof as possible since its used for ALL the Growthcraft Registry items. In the case that it DOES fail, it means it was used in a way not meant to be (passing a null ItemStack, or a ItemStack with an invalid item etc..), in that case ItemKey will play it safe and fail immediately, nothing is messier than a gameplay error caused by the Registries
 
+## Minecraft crashes with an error pointed at a Villager ID.
+
+You need to change the "Brewer ID" in the cellar.conf file to the new default of 6677 instead of the old default of 10.
 
 ## Why does Growthcraft crash on startup instead of just erroring in some cases?
 
