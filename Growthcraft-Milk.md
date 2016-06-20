@@ -71,7 +71,7 @@ Yogurt is an edible item.
 
 ## Cheese
 
-There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenzeller, Asiago, Parmasan, Monterey, and Ricotta. Cheese is made by placing Milk, Starter Culture, Rennet into the Cheese Vat to produce Chees Curds. You can then take these curds to make a cheese variant.
+There are eight different variants to cheese: Cheddar, Gorgonzola, Swiss, Appenzeller, Asiago, Parmasan, Monterey, and Ricotta. Cheese is made by placing Milk, Starter Culture, Rennet into the Cheese Vat to produce Cheese Curds. You can then take these curds to make a cheese variant. For more information you can follow our [detailed walkthrough](Growthcraft-Milk-Cheese-Production.md) or the abreviated steps below.
 
 > Killerjdog51  
 > 1. Player places Vat over heat source  
