@@ -62,10 +62,13 @@ In order for your cheese to be edible, you must age it. You age cheese by placin
 
 | Cheese | Ingredients |
 | ------ | ----------- |
+| Appenzeller | 1 x Salt, 1 x Bucket of Wine or 1 Bucket of Cider |
+| Asiago | 2 x Salt, 1 x Yellow Dye |
 | Chedder | 1 x Salt, 1 x Starter Culture, 1 x Orange Dye |
-| Gorgonzola | 1 x Salt, 1 x Fruit (Apple or Growthcraft Grapes, anything that was registered as foodFuit) |
-| Emmentaler/Swiss | 1 Salt, 1 Wheat (cropWheat) |
-| Appenzeller | 1 Salt, 1 Bucket of Wine (any grape wine will suffice, anything tagged with "wine" via the FluidDictionary), Or 1 Bucket of Cider (any apple cider will suffice, anything tagged with "cider" via the FluidDictionary) |
-| Asiago | 2 Salt, 1 Yellow Dye (dyeYellow) |
-| Parmesan | 1 Salt, 1 White Dye (dyeWhite) |
-| Monterey | 1 Salt, 1 Red Dye (dyeRed) |
+| Gorgonzola | 1 x Salt, 1 x Fruit (foodFruit) |
+| Monterey | 1 x Salt, 1 x Red Dye (dyeRed) |
+| Parmesan | 1 x Salt, 1 x White Dye (dyeWhite) |
+| Swiss | 1 x Salt, 1 x Wheat |
+
+
+
