@@ -2,6 +2,7 @@
 Pull Request: [2.6.2 Changes](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/386)
 Release Date: Pending
 * #385 - Fixed Cellar tiles crashing during a gui sync
+* Added new config option for controlling thistle world gen spawn rate (on worldgen)
 
 ## 2.6.1 Fixes / New Features
 Pull Request: [2.6.1 Changes](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/376)
