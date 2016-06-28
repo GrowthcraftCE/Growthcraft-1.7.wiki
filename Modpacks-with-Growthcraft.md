@@ -19,7 +19,11 @@ This is here because (@IceDragon200) is a lazy dragon.
 
 ## Modpacks
 ### Named
-* [Magic Theory 2] (http://modlister.com/user/Shadows_of_Fire)
+* [Dr_Teath](http://modlister.com/user/Dr_Teath)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/391)
+
+* [Magic Theory 2](http://modlister.com/user/Shadows_of_Fire)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/384)
 
