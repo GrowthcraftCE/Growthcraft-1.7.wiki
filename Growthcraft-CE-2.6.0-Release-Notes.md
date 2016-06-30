@@ -4,6 +4,8 @@ Release Date: Pending
 * #385 - Fixed Cellar tiles crashing during a gui sync
 * Added new config option for controlling thistle world gen spawn rate (on worldgen)
 * Reduce Thistle Spread Range (it is now only 1 block in each direction)
+* Removed Thistle world gen logging
+* Shifted some logs up from INFO to DEBUG
 
 ## 2.6.1 Fixes / New Features
 Pull Request: [2.6.1 Changes](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/376)  
