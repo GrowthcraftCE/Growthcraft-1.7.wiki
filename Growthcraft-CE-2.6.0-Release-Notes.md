@@ -6,6 +6,9 @@ Release Date: Pending
 * Reduce Thistle Spread Range (it is now only 1 block in each direction)
 * Removed Thistle world gen logging
 * Shifted some logs up from INFO to DEBUG
+* Thistle can now be toggled via config option
+* Thistle worldgen can now be toggled via config option
+* More logging level changes (moved several info level logs to debug)
 
 ## 2.6.1 Fixes / New Features
 Pull Request: [2.6.1 Changes](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/376)  
