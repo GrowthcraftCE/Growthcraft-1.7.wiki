@@ -9,6 +9,13 @@ Release Date: Pending
 * Thistle can now be toggled via config option
 * Thistle worldgen can now be toggled via config option
 * More logging level changes (moved several info level logs to debug)
+* Added Thistle Seed Item
+* Thistle now grows in stages and will spawn as seedlings
+* Thistle is evil
+* Added Thistle to listAllseed  and en_US localization (Thanks @Sunconure11)
+* Updated Thistle Seed texture with one from Mangoose on the forums
+* Disabled NEI handlers indefinitely due to [#387](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/387)
+
 
 ## 2.6.1 Fixes / New Features
 Pull Request: [2.6.1 Changes](https://github.com/GrowthcraftCE/Growthcraft-1.7/pull/376)  
