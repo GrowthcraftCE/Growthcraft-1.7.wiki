@@ -19,6 +19,10 @@ This is here because (@IceDragon200) is a lazy dragon.
 
 ## Modpacks
 ### Named
+* [PDYV](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/407)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/407)
+
 * [Dr_Teath](http://modlister.com/user/Dr_Teath)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/391)
