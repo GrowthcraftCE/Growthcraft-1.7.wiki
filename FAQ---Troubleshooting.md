@@ -14,6 +14,14 @@ These configs **MUST** be in sync with the `server` and `client` to work correct
 
 Always test your modpacks, and check configs, possibly redeploying or re-installing the pack from scratch to ensure it works correctly.
 
+## Minecraft crashes with some error related to AppleCore
+Something like this?
+```
+java.lang.NoSuchFieldError: dispatcher
+at growthcraft.core.integration.AppleCore.validateGrowthTick_AC(AppleCore.java:34)
+at growthcraft.core.integration.AppleCore.validateGrowthTick(AppleCore.java:40)
+```
+Update your copy of `Apple Core` to 1.3.x or later
 
 ## Updating from 2.4.x to 2.5.x
 
