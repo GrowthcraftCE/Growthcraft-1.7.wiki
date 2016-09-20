@@ -19,6 +19,10 @@ This is here because (@IceDragon200) is a lazy dragon.
 
 ## Modpacks
 ### Named
+* [H.A.W.R.D (Hardcore Adventuring With Relative Difficulty)](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/412#issuecomment-248214248)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/412)
+
 * [PDYV](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/407)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/407)
