@@ -10,7 +10,6 @@ Around line 5, increment the version value in the Image Shield link.
 ## Update the version in gradle.properties
 
 
-
 ## Commit version updates.
 
 ## Wait for Travis build to complete.
