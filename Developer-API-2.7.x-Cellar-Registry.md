@@ -1,4 +1,5 @@
-## Cellar Registry
+# Cellar Registry
+
 If you want to make booze, brew up something, ferment something, or in general mess around with the Growthcraft|Cellar, then you are looking into the CellarRegistry.
 
 The API is accessible via:
@@ -9,7 +10,8 @@ import growthcraft.api.cellar.CellarRegistry;
 CellarRegistry.instance();
 ```
 
-### Booze API
+## Booze API
+
 So, you would like to add some nice booze to the Growthcraft registry, fear not its not that hard!
 
 All you need is `Growthcraft` (as in the the Growthcraft `core`) and `Growthcraft|Cellar` to get started.
@@ -105,7 +107,7 @@ For example, `Growthcraft|Nether` has Vile Slop, which is considered a `POISONED
 
 All in, the Booze API is only 1 layer of the Growthcraft Cellar APIs.
 
-### Brewing Registry
+## Brewing Registry
 
 The API is accessible via:
 
@@ -117,7 +119,7 @@ import growthcraft.api.cellar.brewing.IBrewingRegistry;
 final IBrewingRegistry brewingRegistry = CellarRegistry.instance().brewing();
 ```
 
-### Fermenting Registry
+## Fermenting Registry
 
 The API is accessible via:
 
@@ -129,7 +131,7 @@ import growthcraft.api.cellar.fermenting.IFermentingRegistry;
 final IFermentingRegistry brewingRegistry = CellarRegistry.instance().brewing();
 ```
 
-### Pressing Registry
+## Pressing Registry
 
 Adding new recipes for the Fruit Press is done via the Pressing Registry, accessible via:
 

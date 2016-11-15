@@ -1,5 +1,5 @@
+# Core Registry
 
-## Core Registry
 While the CoreRegistry doesn't offer much right off the bat, it is meant as a core/base for other modules and offers common functionality for the other modules.
 
 The API is accesible via:
@@ -10,7 +10,8 @@ import growthcraft.api.core.CoreRegistry;
 CoreRegistry.instance();
 ```
 
-### IEffect API
+## IEffect API
+
 If you'd like to create new item effects, then you can leverage Growthcraft's IEffect API in your project, or if you'd like to extend Growthcraft with new effects.
 The main interface is `IEffect`, it has 4 methods:
 
@@ -68,7 +69,8 @@ myAwesomeEffect.apply(world, entity, world.rand, null);
 
 Doesn't matter if `myAwesomeEffect`, is `EffectNull` or `EffectUberAwesomeThingThatWouldBringYourServerToItsKnees`.
 
-### Effects Registry
+## Effects Registry
+
 In order to reload serialized effects, all effects are registered here:
 
 ```java
