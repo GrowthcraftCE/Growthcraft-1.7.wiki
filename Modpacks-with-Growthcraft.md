@@ -19,6 +19,10 @@ This is here because (@IceDragon200) is a lazy dragon.
 
 ## Modpacks
 ### Named
+* [Not Your Typical Modpack](http://www.technicpack.net/modpack/wills-unstable-stuff.895934)
+ 
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/433)
+
 * [H.A.W.R.D (Hardcore Adventuring With Relative Difficulty)](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/412#issuecomment-248214248)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/412)
