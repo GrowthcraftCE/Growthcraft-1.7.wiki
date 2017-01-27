@@ -117,6 +117,10 @@ This is here because (@IceDragon200) is a lazy dragon.
 
 ### * Names are Unknown, they will be listed by Author
 
+* [BeansyPup](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/435)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/435)
+
 * [WarmFlames](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/310)
 
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/310)
