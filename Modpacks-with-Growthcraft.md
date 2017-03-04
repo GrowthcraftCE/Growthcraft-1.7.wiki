@@ -19,6 +19,10 @@ This is here because (@IceDragon200) is a lazy dragon.
 
 ## Modpacks
 ### Named
+* [TechFarm](https://www.technicpack.net/modpack/techfarm-pack.626213)
+
+  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/438)
+
 * [Not Your Typical Modpack](http://www.technicpack.net/modpack/wills-unstable-stuff.895934)
  
   Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/433)
