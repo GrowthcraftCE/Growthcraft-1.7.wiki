@@ -19,139 +19,143 @@ This is here because (@IceDragon200) is a lazy dragon.
 
 ## Modpacks
 ### Named
+* [CraftMine](https://www.technicpack.net/modpack/craftmine.3370)
+
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/439)
+
 * [TechFarm](https://www.technicpack.net/modpack/techfarm-pack.626213)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/438)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/438)
 
 * [Not Your Typical Modpack](http://www.technicpack.net/modpack/wills-unstable-stuff.895934)
  
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/433)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/433)
 
 * [H.A.W.R.D (Hardcore Adventuring With Relative Difficulty)](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/412#issuecomment-248214248)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/412)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/412)
 
 * [PDYV](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/407)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/407)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/407)
 
 * [Dr_Teath](http://modlister.com/user/Dr_Teath)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/391)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/391)
 
 * [Magic Theory 2](http://modlister.com/user/Shadows_of_Fire)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/384)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/384)
 
 * [Total Penumbra] (http://pastebin.com/X04amVh2)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/383)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/383)
 
 * [Icarus Evolved](http://www.technicpack.net/modpack/icarus-evolved.835725/permissions)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/316)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/316)
 
 * [Swisscrafting.ch](http://www.technicpack.net/modpack/swisscraftingch.823079/mods)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/309)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/309)
 
 * [Into the Otherworld](https://drive.google.com/open?id=1XCMvE9awu5EL51XiPGQLFOHO0VP8P92ybWuuoJUoZ5U)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/237)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/237)
 
 * [PWoT Island](https://docs.google.com/spreadsheets/d/15rsN8NmqyhcXAgpQGiodSIXNMClqJcuvaCz6PSZBkcI/edit#gid=0)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/211)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/211)
 
 * [Bevo's Tech Pack Reborn](https://www.atlauncher.com/pack/BevosTechPack)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/203)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/203)
 
 * [Spilled Juice](https://www.atlauncher.com/pack/SpilledJuice)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/199)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/199)
 
 * [The Feed the Creeper Pack](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/196)
   
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/196)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/196)
 
 * [EnderGrowth](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/185)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/185)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/185)
 
 * [Botanic Adventures](http://sandbox.devnull.name/minecraft/MCUpdater/botanicadv/dev-mods.html)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/166)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/166)
 
 * [Interchange](https://docs.google.com/spreadsheets/d/1RruPGkLy4y2dLPN0s6kZQ4DP5buQCA7vKZ_ME2gQbs4/edit?usp=sharing)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/162)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/162)
 
 * [Project Pear](http://docs.google.com/spreadsheets/d/1MpN4Hp8ey0AQtOkfzz4eMX25SizyNOYakVuVvDYjhAQ/edit?usp=sharing)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/155)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/155)
 
 * [Tame the World](http://forum.feed-the-beast.com/threads/1-7-10-tame-the-world-magic-and-tech-exploration-and-pain.127218/)
   
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/148)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/148)
 
 * [ProjectRETv8](https://github.com/BakermanLP/ProjectRETv8) 
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/127)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/127)
 
 * [Back to Basics 2](https://github.com/MyM-ModpackTeam/B2B)
   
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/86)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/86)
 
 * [Complexity](https://docs.google.com/spreadsheets/d/1yExCzGrqqdEXioG_94wx7h4M9PxfQ6-ZV6C8Vmntb70/edit#gid=0)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/120)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/120)
 
 * [Mechanical Haven](https://github.com/Spydog123/Mechanical-Haven)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/64)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/64)
 
 * [Ultimate HarvestCraft](http://www.technicpack.net/modpack/ultimate-harvestcraft.566785)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/63)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/63)
 
 * [Compitum Magia](http://www.technicpack.net/modpack/compitum-magia.647447)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/62)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/62)
 
 ### * Names are Unknown, they will be listed by Author
 
 * [Anna131313262](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/437)
   
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/437)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/437)
 
 * [BeansyPup](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/435)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/435)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/435)
 
 * [WarmFlames](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/310)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/310)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/310)
 
 * [SpeedySpy52](https://docs.google.com/spreadsheets/d/1Mpbp9HUoob63up8GIu34Cam-GPuggZTM1eR3g5MT56Y)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/290)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/290)
 
 * [LTornadoGaming](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/287)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/287)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/287)
 
 * [Ravin890](https://docs.google.com/spreadsheets/d/1hjUU7aHuc1bl9mysIfQtMYFeeV4WHuyOOSeQeAJAxfs/edit?usp=sharing)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/204)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/204)
 
 * [Cealian](http://pastebin.com/N2Jw70gw)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/83)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/83)
 
 * [spannerman79](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/57)
 
-  Request [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/57)
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/57)
 
 
 
