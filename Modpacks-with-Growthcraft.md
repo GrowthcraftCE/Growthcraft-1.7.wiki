@@ -19,6 +19,10 @@ This is here because (@IceDragon200) is a lazy dragon.
 
 ## Modpacks
 ### Named
+* [Frustration](https://www.technicpack.net/modpack/fustration)
+
+  Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/440)
+
 * [CraftMine](https://www.technicpack.net/modpack/craftmine.3370)
 
   Requested [here](https://github.com/GrowthcraftCE/Growthcraft-1.7/issues/439)
