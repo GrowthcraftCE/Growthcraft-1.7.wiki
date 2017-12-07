@@ -67,4 +67,4 @@
 
 ## Netherwart and Brewer's Yeast beverages:
 
-Same as default
+Same as default brewing
